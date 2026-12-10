@@ -1,0 +1,30 @@
+{
+  "locale": "sw-KE",
+  "translator": "afrislm-0.8b-q8",
+  "model": "TranslatePsy-AfriSLM-0.8B Q8_0",
+  "modelSrc": "~/.qvac/models/8571bdd28c51f74d_TranslatePsy-AfriSLM-0.8B-Q8_0-imat.gguf",
+  "sdk": "@qvac/sdk 0.26.0",
+  "api": "translate()",
+  "from": "sw",
+  "to": "en",
+  "settings": {
+    "load": {
+      "ctxSize": 2048,
+      "device": "gpu",
+      "reasoningBudget": 0
+    },
+    "generation": "TranslatePsy family params applied by translate(): temp 0, top_k 1, top_p 1, repeat_penalty 1, predict 256, seed 0, reasoning budget 0; model card prompt"
+  },
+  "rows": 336,
+  "heldoutCases": 336,
+  "complete": true,
+  "loadMs": 1119,
+  "medianMs": 39,
+  "p90Ms": 56,
+  "meanMs": 41,
+  "peakRssGB": 1.64,
+  "peakSwapAddedGB": 0,
+  "wallS": 15,
+  "finishedAt": "2026-12-09T04:52:15.542Z",
+  "error": null
+}

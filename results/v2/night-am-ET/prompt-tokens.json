@@ -1,0 +1,25 @@
+{
+  "model": "~/.qvac/models/f3560e7c7d301dc6_botpsy-0.8b-q8_0.gguf",
+  "rowsMeasured": 20,
+  "systemTokens": {
+    "context": 1402,
+    "compact": 358,
+    "note": "prompt tokens with a 1-character user message, minus the same without a system message"
+  },
+  "rowTokens": {
+    "context": {
+      "median": 1481.5,
+      "max": 1586,
+      "min": 1462
+    },
+    "compact": {
+      "median": 437.5,
+      "max": 542,
+      "min": 418
+    }
+  },
+  "ratio": {
+    "system": 0.255,
+    "rowMedian": 0.295
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "builtAt": "2026-12-09T07:33:21.411Z",
+  "prompt": "compact",
+  "params": {
+    "SW_TARGET": 400,
+    "EN_SHARE": 0.2,
+    "NO_TOOL": 40,
+    "VAL_SHARE": 0.1,
+    "SYNTH_MAX": 0
+  },
+  "forbidden": {
+    "ids": 519,
+    "texts": 882
+  },
+  "translation": {
+    "translator": "TranslatePsy-AfriSLM-0.8B Q8_0",
+    "candidateRows": 2828,
+    "sentences": 2828,
+    "medianSentenceMs": 56,
+    "wallS": 207
+  },
+  "swReal": {
+    "available": 1907,
+    "drops": {
+      "notJudged": 4170,
+      "unmapped": 5386,
+      "forbidden": 0,
+      "duplicate": 51
+    },
+    "fit": 1716,
+    "val": 191,
+    "byTool": {
+      "set_alarm": 75,
+      "play_music": 222,
+      "get_time": 108,
+      "get_weather": 256,
+      "get_news": 103,
+      "web_search": 188,
+      "list_events": 230,
+      "create_event": 194,
+      "play_radio": 93,
+      "find_recipe": 103,
+      "get_route": 75,
+      "send_email": 151,
+      "read_email": 109
+    }
+  },
+  "synthetic": {
+    "translated": 2828,
+    "survived": 1891,
+    "survivalPct": 66.9,
+    "dropReasons": {
+      "time not found in the sentence": 43,
+      "song_name not found in the sentence": 60,
+      "artist_name not found in the sentence": 25,
+      "music_genre not found in the sentence": 36,
+      "duplicate of another training request": 144,
+      "equals a held-out or dev request": 3,
+      "news_topic not found in the sentence": 52,
+      "untranslated": 36,
+      "place_name not found in the sentence": 43,
+      "date not found in the sentence": 47,
+      "time_zone not found in the sentence": 10,
+      "length ratio": 5,
+      "event_name not found in the sentence": 273,
+      "radio_name not found in the sentence": 88,
+      "food_type not found in the sentence": 35,
+      "transport_type not found in the sentence": 3,
+      "person not found in the sentence": 20,
+      "email_address not found in the sentence": 8,
+      "relation not found in the sentence": 6
+    },
+    "survivedByTool": {
+      "play_music": 196,
+      "get_time": 109,
+      "set_alarm": 56,
+      "get_weather": 257,
+      "get_news": 75,
+      "web_search": 524,
+      "list_events": 153,
+      "create_event": 60,
+      "play_radio": 16,
+      "find_recipe": 87,
+      "get_route": 98,
+      "send_email": 146,
+      "read_email": 114
+    },
+    "selected": 1511,
+    "selectedByTool": {
+      "create_event": 60,
+      "find_recipe": 87,
+      "get_news": 75,
+      "get_route": 98,
+      "get_time": 109,
+      "get_weather": 170,
+      "list_events": 153,
+      "play_music": 196,
+      "play_radio": 16,
+      "read_email": 114,
+      "send_email": 146,
+      "set_alarm": 56,
+      "web_search": 231
+    },
+    "selectedNewRequests": 571,
+    "selectedSecondRenderings": 940,
+    "valueForms": {
+      "title:translated": 56,
+      "date:translated": 295,
+      "time:translated": 73,
+      "title:original": 4,
+      "dish:original": 45,
+      "dish:translated": 42,
+      "topic:translated": 47,
+      "topic:original": 28,
+      "destination:translated": 21,
+      "destination:original": 77,
+      "mode:translated": 45,
+      "place:translated": 19,
+      "place:original": 151,
+      "event:translated": 39,
+      "event:original": 2,
+      "artist:original": 96,
+      "genre:original": 56,
+      "song:original": 31,
+      "genre:translated": 25,
+      "station:original": 16,
+      "sender:original": 92,
+      "sender:translated": 22,
+      "to:original": 106,
+      "to:translated": 40
+    }
+  },
+  "enReal": {
+    "available": 2817,
+    "selected": 817,
+    "target": 817,
+    "byTool": {
+      "create_event": 63,
+      "find_recipe": 63,
+      "get_news": 63,
+      "get_route": 63,
+      "get_time": 63,
+      "get_weather": 63,
+      "list_events": 63,
+      "play_music": 63,
+      "play_radio": 63,
+      "read_email": 63,
+      "send_email": 63,
+      "set_alarm": 63,
+      "web_search": 61
+    }
+  },
+  "noTool": {
+    "available": 40,
+    "selected": 40,
+    "replies": [
+      "Kitendawili: nyumba yangu haina mlango. Jibu: yai.",
+      "Kitendawili: kila niendapo ananifuata. Jibu: kivuli.",
+      "Kitendawili: popo mbili zavuka mto. Jibu: macho.",
+      "Kitendawili: kamba yangu ndefu lakini haifungi kuni. Jibu: njia."
+    ]
+  },
+  "fit": {
+    "rows": 4079,
+    "bySource": {
+      "sw-real": 1714,
+      "sw-synthetic": 1508,
+      "en-real": 817,
+      "sw-no-tool": 40
+    },
+    "byTool": {
+      "get_time": 269,
+      "web_search": 458,
+      "list_events": 423,
+      "get_news": 231,
+      "set_alarm": 186,
+      "play_music": 459,
+      "get_weather": 463,
+      "create_event": 296,
+      "send_email": 345,
+      "read_email": 275,
+      "play_radio": 163,
+      "find_recipe": 243,
+      "get_route": 228,
+      "no_tool": 40
+    },
+    "swByTool": {
+      "get_time": 206,
+      "web_search": 397,
+      "list_events": 360,
+      "get_news": 168,
+      "set_alarm": 123,
+      "play_music": 396,
+      "get_weather": 400,
+      "create_event": 233,
+      "send_email": 282,
+      "read_email": 212,
+      "play_radio": 100,
+      "find_recipe": 180,
+      "get_route": 165,
+      "no_tool": 40
+    },
+    "enSharePct": 20,
+    "syntheticSharePct": 37
+  },
+  "val": {
+    "rows": 191,
+    "bySource": {
+      "sw-real": 191
+    }
+  },
+  "lengthCap": {
+    "maxTokens": 480,
+    "medianTokens": 412,
+    "maxTokensBefore": 524,
+    "maxTokensAfter": 474,
+    "dropped": [
+      {
+        "id": "massive-9109",
+        "source": "sw-real",
+        "tokens": 481
+      },
+      {
+        "id": "massive-8488",
+        "source": "sw-real",
+        "tokens": 488
+      },
+      {
+        "id": "synth-13179",
+        "source": "sw-synthetic",
+        "tokens": 524
+      },
+      {
+        "id": "synth-15071",
+        "source": "sw-synthetic",
+        "tokens": 504
+      },
+      {
+        "id": "synth-13091",
+        "source": "sw-synthetic",
+        "tokens": 484
+      }
+    ]
+  }
+}

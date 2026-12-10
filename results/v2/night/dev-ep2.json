@@ -1,0 +1,4700 @@
+{
+  "label": "dev-ep2",
+  "locale": "sw-KE",
+  "split": "dev",
+  "prompt": "compact",
+  "think": 0,
+  "adapter": "adapters/botpsy-sw-night-2026-12-09-1220-ep2.gguf",
+  "model": "~/.qvac/models/f3560e7c7d301dc6_botpsy-0.8b-q8_0.gguf",
+  "dataFile": "data/sw-KE/dev.jsonl",
+  "partial": false,
+  "settings": {
+    "temperature": 0,
+    "seed": 7,
+    "predict": 384,
+    "reasoningBudget": 0,
+    "parallelToolCalls": true,
+    "ctxSize": 4096
+  },
+  "systemPrompt": "You are a helpful assistant in a phone app. Requests may be written in a language other than English: understand them in that language. The app resolves the user's location, contacts, dates and times on its own, so do not ask for optional details. Call the right tool with what the user said: copy argument values word for word from the request, and leave out optional arguments the user did not give. If no tool fits, answer briefly.\n\nTools (* marks a required argument):\nset_alarm(time*: string, date: string): set an alarm\nget_weather(place: string, date: string): weather forecast\ncreate_event(title*: string, date: string, time: string): add an event or reminder to the calendar\nlist_events(date: string, event: string): list calendar events\nplay_music(artist: string, song: string, genre: string): play music\nplay_radio(station*: string): play a radio station\nsend_email(to*: string): write an email to a person, relation or email address\nread_email(sender*: string): read emails from a person or relation\nget_time(place*: string): current time in a place or time zone\nget_route(destination*: string, mode: string): directions or traffic to a place; mode is the means of transport\nget_news(topic*: string): latest news on a topic\nweb_search(query*: string): search the web for a fact; query is the whole question\nfind_recipe(dish*: string): recipe or cooking advice for a food\n\nTo call a tool, reply only with the call. Example for \"weather in Paris\":\n<tool_call>\n<function=get_weather>\n<parameter=place>\nParis\n</parameter>\n</function>\n</tool_call>",
+  "toolsPassed": "none: the tools are in the prompt text, answer parsed by lib/toolparse.mjs",
+  "parser": {
+    "what": "parseToolCalls() of @qvac/inference (qwen35 dialect), loaded from the installed SDK",
+    "inferenceVersion": "0.26.0",
+    "sdkVersion": "0.26.0"
+  },
+  "startedAt": "2026-12-09T16:26:47.084Z",
+  "cases": [
+    {
+      "id": "massive-8039",
+      "massive_id": "8039",
+      "lang": "sw",
+      "category": "create_event",
+      "request": "tafadhali niwekee ukumbusho wa kwenda kazi baada ya dakika kumi",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "kwenda kazi",
+            "time": "dakika kumi"
+          }
+        }
+      ],
+      "ms": 192,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "kwaenda ya dakika",
+            "time": "kumi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nkwaenda ya dakika\n</parameter>\n<parameter=time>\nkumi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 392,
+      "generatedTokens": 40,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "title: expected \"kwenda kazi\", got \"kwaenda ya dakika\""
+      ],
+      "notesStrict": [
+        "create_event: title: expected \"kwenda kazi\", got \"kwaenda ya dakika\"; time: expected \"dakika kumi\", got \"kumi\"",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-8373",
+      "massive_id": "8373",
+      "lang": "sw",
+      "category": "create_event",
+      "request": "arifa mpya ya mkutano baada ya masaa mawili",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mkutano",
+            "time": "masaa mawili"
+          }
+        }
+      ],
+      "ms": 208,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mkutano",
+            "date": "baada ya masaa mawili"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nmkutano\n</parameter>\n<parameter=date>\nbaada ya masaa mawili\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 44,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "time: missing (expected \"masaa mawili\")",
+        "date: \"baada ya masaa mawili\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "create_event: time: missing (expected \"masaa mawili\"); date: not said by the user, got \"baada ya masaa mawili\"",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-7530",
+      "massive_id": "7530",
+      "lang": "sw",
+      "category": "create_event",
+      "request": "tafadhali ongeza mkutano wangu unaofuata",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mkutano"
+          }
+        }
+      ],
+      "ms": 182,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mkutano",
+            "date": "wa"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nmkutano\n</parameter>\n<parameter=date>\nwa\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 385,
+      "generatedTokens": 37,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: \"wa\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "create_event: date: not said by the user, got \"wa\"",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-8848",
+      "massive_id": "8848",
+      "lang": "sw",
+      "category": "create_event",
+      "request": "tafadhali niambie nichukue mwamvuli yangu maana kutakuwa na joto sana leo",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "nichukue mwamvuli yangu",
+            "date": "leo"
+          }
+        }
+      ],
+      "ms": 134,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "leo"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nleo\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 396,
+      "generatedTokens": 24,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "create_event: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-9190",
+      "massive_id": "9190",
+      "lang": "sw",
+      "category": "create_event",
+      "request": "nikumbushe baada ya saa moja kuhusu mkutano wangu",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mkutano",
+            "time": "saa moja"
+          }
+        }
+      ],
+      "ms": 230,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mkutano",
+            "date": "leo",
+            "time": "saa moja"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nmkutano\n</parameter>\n<parameter=date>\nleo\n</parameter>\n<parameter=time>\nsaa moja\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 386,
+      "generatedTokens": 50,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: \"leo\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "create_event: date: not said by the user, got \"leo\"",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-8953",
+      "massive_id": "8953",
+      "lang": "sw",
+      "category": "create_event",
+      "request": "nifahamishe kuhusu mkutano jumanne",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mkutano",
+            "date": "jumanne"
+          }
+        }
+      ],
+      "ms": 138,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mkutano"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nmkutano\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 382,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: missing (expected \"jumanne\")"
+      ],
+      "notesStrict": [
+        "create_event: date: missing (expected \"jumanne\")",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-7893",
+      "massive_id": "7893",
+      "lang": "sw",
+      "category": "create_event",
+      "request": "tafadhali nipatie sasisha ya uchaguzi kila dakika thelathini",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "uchaguzi",
+            "time": "dakika thelathini"
+          }
+        }
+      ],
+      "ms": 192,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "uchaguzi",
+            "time": "kila dakika"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nuchaguzi\n</parameter>\n<parameter=time>\nkila dakika\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 390,
+      "generatedTokens": 40,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "time: expected \"dakika thelathini\", got \"kila dakika\""
+      ],
+      "notesStrict": [
+        "create_event: time: expected \"dakika thelathini\", got \"kila dakika\"",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-7034",
+      "massive_id": "7034",
+      "lang": "sw",
+      "category": "create_event",
+      "request": "weka ukumbusho wa likizo mwezi ujao",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "likizo",
+            "date": "mwezi ujao"
+          }
+        }
+      ],
+      "ms": 144,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mwezi ujao"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nmwezi ujao\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 384,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "title: expected \"likizo\", got \"mwezi ujao\"",
+        "date: missing (expected \"mwezi ujao\")"
+      ],
+      "notesStrict": [
+        "create_event: title: expected \"likizo\", got \"mwezi ujao\"; date: missing (expected \"mwezi ujao\")",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-10041",
+      "massive_id": "10041",
+      "lang": "sw",
+      "category": "find_recipe",
+      "request": "nitatengeza vipi mandazi",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "mandazi"
+          }
+        }
+      ],
+      "ms": 159,
+      "calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "nitatengeza vipi mandazi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=web_search>\n<parameter=query>\nnitatengeza vipi mandazi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 378,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: web_search"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): web_search"
+      ]
+    },
+    {
+      "id": "massive-10157",
+      "massive_id": "10157",
+      "lang": "sw",
+      "category": "find_recipe",
+      "request": "nitafutie resipe ya spaghetti",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "spaghetti"
+          }
+        }
+      ],
+      "ms": 137,
+      "calls": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "spaghetti"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=find_recipe>\n<parameter=dish>\nspaghetti\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 377,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-10186",
+      "massive_id": "10186",
+      "lang": "sw",
+      "category": "find_recipe",
+      "request": "nafaa kuchoma kifua cha kuku kwa mda gani",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "kifua cha kuku"
+          }
+        }
+      ],
+      "ms": 137,
+      "calls": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "kifu"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=find_recipe>\n<parameter=dish>\nkifu\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 384,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [
+        "dish: expected \"kifua cha kuku\", got \"kifu\""
+      ],
+      "notesStrict": [
+        "find_recipe: dish: expected \"kifua cha kuku\", got \"kifu\"",
+        "unmatched predicted call(s): find_recipe"
+      ]
+    },
+    {
+      "id": "massive-10162",
+      "massive_id": "10162",
+      "lang": "sw",
+      "category": "find_recipe",
+      "request": "leta resipe ya nyama ya kuku",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "nyama ya kuku"
+          }
+        }
+      ],
+      "ms": 147,
+      "calls": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "nyama ya kuku"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=find_recipe>\n<parameter=dish>\nnyama ya kuku\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 379,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-9996",
+      "massive_id": "9996",
+      "lang": "sw",
+      "category": "find_recipe",
+      "request": "nini chakula yenye mapenzi ya kupika juu ya tarehe",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "yenye mapenzi"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "juni"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\njuni\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 25,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-10152",
+      "massive_id": "10152",
+      "lang": "sw",
+      "category": "find_recipe",
+      "request": "tafuta resipe ya kuunda keki",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "keki"
+          }
+        }
+      ],
+      "ms": 137,
+      "calls": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "keki"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=find_recipe>\n<parameter=dish>\nkeki\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 380,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-10195",
+      "massive_id": "10195",
+      "lang": "sw",
+      "category": "find_recipe",
+      "request": "mapishi ya nyama ya kaa",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "nyama ya kaa"
+          }
+        }
+      ],
+      "ms": 133,
+      "calls": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "kaa"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=set_alarm>\n<parameter=time>\nkaa\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 378,
+      "generatedTokens": 25,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: set_alarm"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): set_alarm"
+      ]
+    },
+    {
+      "id": "massive-10070",
+      "massive_id": "10070",
+      "lang": "sw",
+      "category": "find_recipe",
+      "request": "naoka aje kiazi",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "kiazi"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "kazi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=find_recipe>\n<parameter=dish>\nkazi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 376,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "dish: expected \"kiazi\", got \"kazi\""
+      ],
+      "notesStrict": [
+        "find_recipe: dish: expected \"kiazi\", got \"kazi\"",
+        "unmatched predicted call(s): find_recipe"
+      ]
+    },
+    {
+      "id": "massive-3471",
+      "massive_id": "3471",
+      "lang": "sw",
+      "category": "get_news",
+      "request": "pata habari za sasa ya kufungwa kwa serikali",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "kufungwa kwa serikali"
+          }
+        }
+      ],
+      "ms": 147,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "serikali"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\nserikali\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 386,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: send_email"
+      ],
+      "notesStrict": [
+        "get_news: not called",
+        "unmatched predicted call(s): send_email"
+      ]
+    },
+    {
+      "id": "massive-1295",
+      "massive_id": "1295",
+      "lang": "sw",
+      "category": "get_news",
+      "request": "nataka habari kuhusu tuzo za groove",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "tuzo za groove"
+          }
+        }
+      ],
+      "ms": 148,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "tuzo za groove"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\ntuzo za groove\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 381,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-2757",
+      "massive_id": "2757",
+      "lang": "sw",
+      "category": "get_news",
+      "request": "kuna habari gani kwenye siasa",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "siasa"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "siasa"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\nsiasa\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 382,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-3865",
+      "massive_id": "3865",
+      "lang": "sw",
+      "category": "get_news",
+      "request": "nini matokeo ya michezo miwili ya ucl",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "michezo miwili ya ucl"
+          }
+        }
+      ],
+      "ms": 164,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "michezo miwili ya ucl"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nmichezo miwili ya ucl\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 386,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "get_news: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-387",
+      "massive_id": "387",
+      "lang": "sw",
+      "category": "get_news",
+      "request": "nijulishe wakati kuna habari zaidi kuhusu brexit",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "brexit"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "brexit"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\nbrexit\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 385,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-2992",
+      "massive_id": "2992",
+      "lang": "sw",
+      "category": "get_news",
+      "request": "mambo muhimu ya hivi karibuni ya teknolojia",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "teknolojia"
+          }
+        }
+      ],
+      "ms": 148,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "teknolojia"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\nteknolojia\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 384,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-708",
+      "massive_id": "708",
+      "lang": "sw",
+      "category": "get_news",
+      "request": "nani anaongoza katika mashindano ya formula one kwa hivi sasa",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "formula one"
+          }
+        }
+      ],
+      "ms": 203,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mashindano ya formula one",
+            "date": "misho"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nmashindano ya formula one\n</parameter>\n<parameter=date>\nmisho\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 388,
+      "generatedTokens": 43,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: create_event"
+      ],
+      "notesStrict": [
+        "get_news: not called",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-6493",
+      "massive_id": "6493",
+      "lang": "sw",
+      "category": "get_news",
+      "request": "habari za burudani",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "burudani"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "burudani"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\nburudani\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 376,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-12168",
+      "massive_id": "12168",
+      "lang": "sw",
+      "category": "get_route",
+      "request": "hali ya trafiki iko vipi katika mtaa wa tom mboya street",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "tom mboya street"
+          }
+        }
+      ],
+      "ms": 162,
+      "calls": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "mtaa wa tom mboya street"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_route>\n<parameter=destination>\nmtaa wa tom mboya street\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 389,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": [
+        "get_route: destination: expected \"tom mboya street\", got \"mtaa wa tom mboya street\"",
+        "unmatched predicted call(s): get_route"
+      ]
+    },
+    {
+      "id": "massive-12345",
+      "massive_id": "12345",
+      "lang": "sw",
+      "category": "get_route",
+      "request": "nairobi kuna mosongamano wa magari ya hali ya juu",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "nairobi"
+          }
+        }
+      ],
+      "ms": 139,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "hiiu"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nhiiu\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 385,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "get_route: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-12318",
+      "massive_id": "12318",
+      "lang": "sw",
+      "category": "get_route",
+      "request": "niambie hali ya trafiki kutoka hapa hadi nyumbani",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "nyumbani"
+          }
+        }
+      ],
+      "ms": 142,
+      "calls": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "nyumbani"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_route>\n<parameter=destination>\nnyumbani\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-12810",
+      "massive_id": "12810",
+      "lang": "sw",
+      "category": "get_route",
+      "request": "msongamano wa magari ohio sasa iko vipi",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "ohio"
+          }
+        }
+      ],
+      "ms": 137,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ohio"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nohio\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 383,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "get_route: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-12484",
+      "massive_id": "12484",
+      "lang": "sw",
+      "category": "get_route",
+      "request": "gari la moshi inaondoka saa ngapi kuelekea chicago",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "chicago",
+            "mode": "gari la moshi"
+          }
+        }
+      ],
+      "ms": 139,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "chicago"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nchicago\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 385,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_time"
+      ],
+      "notesStrict": [
+        "get_route: not called",
+        "unmatched predicted call(s): get_time"
+      ]
+    },
+    {
+      "id": "massive-12136",
+      "massive_id": "12136",
+      "lang": "sw",
+      "category": "get_route",
+      "request": "je ni njia ipi bora kuelekea kenya",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "kenya"
+          }
+        }
+      ],
+      "ms": 177,
+      "calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "je ni njia ipi bora kuelekea kenya"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=web_search>\n<parameter=query>\nje ni njia ipi bora kuelekea kenya\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 383,
+      "generatedTokens": 37,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: web_search"
+      ],
+      "notesStrict": [
+        "get_route: not called",
+        "unmatched predicted call(s): web_search"
+      ]
+    },
+    {
+      "id": "massive-12317",
+      "massive_id": "12317",
+      "lang": "sw",
+      "category": "get_route",
+      "request": "hali ya trafiki kutoka kazini kwenda nyumbani",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "nyumbani"
+          }
+        }
+      ],
+      "ms": 139,
+      "calls": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "nyumbani"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_route>\n<parameter=destination>\nnyumbani\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 384,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-12185",
+      "massive_id": "12185",
+      "lang": "sw",
+      "category": "get_route",
+      "request": "kituo cha gari la moshi kiko wapi",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "kituo cha gari la moshi"
+          }
+        }
+      ],
+      "ms": 174,
+      "calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "kituo cha gari la moshi kiko wapi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=web_search>\n<parameter=query>\nkituo cha gari la moshi kiko wapi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 382,
+      "generatedTokens": 36,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: web_search"
+      ],
+      "notesStrict": [
+        "get_route: not called",
+        "unmatched predicted call(s): web_search"
+      ]
+    },
+    {
+      "id": "massive-6120",
+      "massive_id": "6120",
+      "lang": "sw",
+      "category": "get_time",
+      "request": "hujambo olly saa ngapi huko nairobi",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "nairobi"
+          }
+        }
+      ],
+      "ms": 137,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "nairobi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nnairobi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 382,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-4582",
+      "massive_id": "4582",
+      "lang": "sw",
+      "category": "get_time",
+      "request": "wakati ni tofauti huko kisumu",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "kisumu"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "kisumu"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nkisumu\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 381,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-3287",
+      "massive_id": "3287",
+      "lang": "sw",
+      "category": "get_time",
+      "request": "ni saa ngapi laikipia",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "laikipia"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "laikipia"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nlaikipia\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 377,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-229",
+      "massive_id": "229",
+      "lang": "sw",
+      "category": "get_time",
+      "request": "ni saa ngapi huko las vegas",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "las vegas"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "las vegas"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nlas vegas\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 378,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-3652",
+      "massive_id": "3652",
+      "lang": "sw",
+      "category": "get_time",
+      "request": "ni saa ngapi huko orlando florida",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "orlando florida"
+          }
+        }
+      ],
+      "ms": 139,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "orlando florida"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\norlando florida\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 379,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-1312",
+      "massive_id": "1312",
+      "lang": "sw",
+      "category": "get_time",
+      "request": "niambie saa ya sasa katika nakuru",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "nakuru"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "nakuru"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nnakuru\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 381,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-5672",
+      "massive_id": "5672",
+      "lang": "sw",
+      "category": "get_time",
+      "request": "ni saa ngapi huko tokyo japan",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "tokyo japan"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "tokyo japan"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\ntokyo japan\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 380,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-2112",
+      "massive_id": "2112",
+      "lang": "sw",
+      "category": "get_time",
+      "request": "nipe saa za nairobi",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "nairobi"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "nairobi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nnairobi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 376,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-4046",
+      "massive_id": "4046",
+      "lang": "sw",
+      "category": "get_weather",
+      "request": "ni aina gani ya hali ya hewa ninaweza kutarajia leo",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "leo"
+          }
+        }
+      ],
+      "ms": 132,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "leo"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nleo\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 388,
+      "generatedTokens": 24,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-1223",
+      "massive_id": "1223",
+      "lang": "sw",
+      "category": "get_weather",
+      "request": "habari ya hali ya hewa ya jumanne iko aje",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "jumanne"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "jumanne"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\njumanne\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 386,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-2558",
+      "massive_id": "2558",
+      "lang": "sw",
+      "category": "get_weather",
+      "request": "niambie hali ya hewa huko miami florida",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "miami florida"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "miami florida"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nmiami florida\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 383,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-3613",
+      "massive_id": "3613",
+      "lang": "sw",
+      "category": "get_weather",
+      "request": "je leo ni siku ya jua",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "leo"
+          }
+        }
+      ],
+      "ms": 128,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "leo"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nleo\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 378,
+      "generatedTokens": 24,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-5182",
+      "massive_id": "5182",
+      "lang": "sw",
+      "category": "get_weather",
+      "request": "bado kutakuwa na upepo alhamisi",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "alhamisi"
+          }
+        }
+      ],
+      "ms": 137,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "alhamisi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nalhamisi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 382,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-4291",
+      "massive_id": "4291",
+      "lang": "sw",
+      "category": "get_weather",
+      "request": "je mimi nitahitaji kuleta mwavuli kazini leo",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "leo"
+          }
+        }
+      ],
+      "ms": 173,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "leo"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nleo\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 386,
+      "generatedTokens": 24,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-6169",
+      "massive_id": "6169",
+      "lang": "sw",
+      "category": "get_weather",
+      "request": "angalia ripoti ya hali ya hewa ya wiki hii",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "wiki hii"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "ya wiki hii"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nya wiki hii\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 384,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": [
+        "get_weather: date: expected \"wiki hii\", got \"ya wiki hii\"",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-5142",
+      "massive_id": "5142",
+      "lang": "sw",
+      "category": "get_weather",
+      "request": "tafadhali unaweza kuniambia ni nini utabiri wa hali ya hewa ya wiki hii",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "wiki hii"
+          }
+        }
+      ],
+      "ms": 144,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "ya wiki hii"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nya wiki hii\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 396,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": [
+        "get_weather: date: expected \"wiki hii\", got \"ya wiki hii\"",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-6948",
+      "massive_id": "6948",
+      "lang": "sw",
+      "category": "list_events",
+      "request": "nina mikutano mingapi wiki hii",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "wiki hii",
+            "event": "mikutano"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "event": "mikutano"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=event>\nmikutano\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 380,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: missing (expected \"wiki hii\")"
+      ],
+      "notesStrict": [
+        "list_events: date: missing (expected \"wiki hii\")",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-6932",
+      "massive_id": "6932",
+      "lang": "sw",
+      "category": "list_events",
+      "request": "ratiba yangu ya tukio la kesho ni gani",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "kesho"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "kesho"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nkesho\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 384,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-7782",
+      "massive_id": "7782",
+      "lang": "sw",
+      "category": "list_events",
+      "request": "ratiba ya leo ikoje",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ya leo"
+          }
+        }
+      ],
+      "ms": 129,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "leo"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nleo\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 377,
+      "generatedTokens": 24,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "list_events: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-7244",
+      "massive_id": "7244",
+      "lang": "sw",
+      "category": "list_events",
+      "request": "mechi itaanza lini",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "event": "mechi"
+          }
+        }
+      ],
+      "ms": 133,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "machi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nmachi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 376,
+      "generatedTokens": 25,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "list_events: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-9136",
+      "massive_id": "9136",
+      "lang": "sw",
+      "category": "list_events",
+      "request": "mikutano yoyote ijumaa",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ijumaa"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "event": "mikutano"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=event>\nmikutano\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 379,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: missing (expected \"ijumaa\")",
+        "event: \"mikutano\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "list_events: date: missing (expected \"ijumaa\"); event: not said by the user, got \"mikutano\"",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-7373",
+      "massive_id": "7373",
+      "lang": "sw",
+      "category": "list_events",
+      "request": "angalia harusi kwenye kalenda",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "event": "harusi"
+          }
+        }
+      ],
+      "ms": 132,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "harusi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nharusi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 379,
+      "generatedTokens": 25,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: create_event"
+      ],
+      "notesStrict": [
+        "list_events: not called",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-8072",
+      "massive_id": "8072",
+      "lang": "sw",
+      "category": "list_events",
+      "request": "nina tarehe ijumaa",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ijumaa"
+          }
+        }
+      ],
+      "ms": 132,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "tarehe"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\ntarehe\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 377,
+      "generatedTokens": 25,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: create_event"
+      ],
+      "notesStrict": [
+        "list_events: not called",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-7523",
+      "massive_id": "7523",
+      "lang": "sw",
+      "category": "list_events",
+      "request": "nini tulipata katika mkutano uliofanyika jana",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "jana",
+            "event": "mkutano"
+          }
+        }
+      ],
+      "ms": 139,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "event": "mkutano"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=event>\nmkutano\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: missing (expected \"jana\")"
+      ],
+      "notesStrict": [
+        "list_events: date: missing (expected \"jana\")",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-6490",
+      "massive_id": "6490",
+      "lang": "sw",
+      "category": "no_tool",
+      "request": "utani unaokejeli",
+      "expected": [],
+      "ms": 114,
+      "calls": [],
+      "content": "Kitendawili: popo mbili zavuka mto. Jibu: macho.",
+      "rawAnswer": "Kitendawili: popo mbili zavuka mto. Jibu: macho.",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 376,
+      "generatedTokens": 20,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-1257",
+      "massive_id": "1257",
+      "lang": "sw",
+      "category": "no_tool",
+      "request": "nitafute utani bora zaidi cha kubisha hodi kwenye mtandao",
+      "expected": [],
+      "ms": 121,
+      "calls": [],
+      "content": "Kitendawili: kila niendapo ananifuata. Jibu: kivuli.",
+      "rawAnswer": "Kitendawili: kila niendapo ananifuata. Jibu: kivuli.",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 391,
+      "generatedTokens": 21,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-4775",
+      "massive_id": "4775",
+      "lang": "sw",
+      "category": "no_tool",
+      "request": "niambie utani nzuri",
+      "expected": [],
+      "ms": 114,
+      "calls": [],
+      "content": "Kitendawili: popo mbili zavuka mto. Jibu: macho.",
+      "rawAnswer": "Kitendawili: popo mbili zavuka mto. Jibu: macho.",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 377,
+      "generatedTokens": 20,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-11333",
+      "massive_id": "11333",
+      "lang": "sw",
+      "category": "play_music",
+      "request": "panga na ucheze nyimbo zote diamond",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "diamond"
+          }
+        }
+      ],
+      "ms": 137,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "diamond"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\ndiamond\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 382,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-2643",
+      "massive_id": "2643",
+      "lang": "sw",
+      "category": "play_music",
+      "request": "cheza adele",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "adele"
+          }
+        }
+      ],
+      "ms": 156,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "adele"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nadele\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 374,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-1192",
+      "massive_id": "1192",
+      "lang": "sw",
+      "category": "play_music",
+      "request": "nahitaji kusikiliza nakupenda malaika wa miriam makeba sasa",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "miriam makeba",
+            "song": "nakupenda malaika"
+          }
+        }
+      ],
+      "ms": 150,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "miriam makeba"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nmiriam makeba\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 389,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "song: missing (expected \"nakupenda malaika\")"
+      ],
+      "notesStrict": [
+        "play_music: song: missing (expected \"nakupenda malaika\")",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-4003",
+      "massive_id": "4003",
+      "lang": "sw",
+      "category": "play_music",
+      "request": "ni ya saa ya kusikiliza nyimbo za otile brown",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "otile brown"
+          }
+        }
+      ],
+      "ms": 180,
+      "calls": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa ya kusikiliza nyimbo za otile brown"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=set_alarm>\n<parameter=time>\nsaa ya kusikiliza nyimbo za otile brown\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 385,
+      "generatedTokens": 37,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: set_alarm"
+      ],
+      "notesStrict": [
+        "play_music: not called",
+        "unmatched predicted call(s): set_alarm"
+      ]
+    },
+    {
+      "id": "massive-2701",
+      "massive_id": "2701",
+      "lang": "sw",
+      "category": "play_music",
+      "request": "sawa google cheza muziki wa rock",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "rock"
+          }
+        }
+      ],
+      "ms": 137,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "rock"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nrock\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 379,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-3551",
+      "massive_id": "3551",
+      "lang": "sw",
+      "category": "play_music",
+      "request": "cheza albamu ya nne ya otile brown",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "otile brown"
+          }
+        }
+      ],
+      "ms": 144,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "otile brown"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\notile brown\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 381,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-3637",
+      "massive_id": "3637",
+      "lang": "sw",
+      "category": "play_music",
+      "request": "bidii yangu kiasi ya jua kali",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "jua kali",
+            "song": "kiasi"
+          }
+        }
+      ],
+      "ms": 137,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "jua kali"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\njua kali\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 380,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "play_music: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-3496",
+      "massive_id": "3496",
+      "lang": "sw",
+      "category": "play_music",
+      "request": "cheza muziki ya lava lava",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "lava lava"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "leva"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nleva\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 377,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "artist: expected \"lava lava\", got \"leva\""
+      ],
+      "notesStrict": [
+        "play_music: artist: expected \"lava lava\", got \"leva\"",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-9642",
+      "massive_id": "9642",
+      "lang": "sw",
+      "category": "play_radio",
+      "request": "cheza b. b. c. radio four",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "b. b. c. radio four"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "radio four"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_radio>\n<parameter=station>\nradio four\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 380,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [
+        "station: expected \"b. b. c. radio four\", got \"radio four\""
+      ],
+      "notesStrict": [
+        "play_radio: station: expected \"b. b. c. radio four\", got \"radio four\"",
+        "unmatched predicted call(s): play_radio"
+      ]
+    },
+    {
+      "id": "massive-9518",
+      "massive_id": "9518",
+      "lang": "sw",
+      "category": "play_radio",
+      "request": "cheza habari kwenye f. m.",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "f. m."
+          }
+        }
+      ],
+      "ms": 146,
+      "calls": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "f. m."
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_radio>\n<parameter=station>\nf. m.\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 381,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-9615",
+      "massive_id": "9615",
+      "lang": "sw",
+      "category": "play_radio",
+      "request": "cheza kituo cha taarab",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "kituo cha taarab"
+          }
+        }
+      ],
+      "ms": 154,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "kituo cha taarab"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nkituo cha taarab\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 378,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-9375",
+      "massive_id": "9375",
+      "lang": "sw",
+      "category": "play_radio",
+      "request": "cheza mia tisa na sabini na moja",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "mia tisa na sabini na moja"
+          }
+        }
+      ],
+      "ms": 146,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "sabini na moja"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nsabini na moja\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 380,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-9228",
+      "massive_id": "9228",
+      "lang": "sw",
+      "category": "play_radio",
+      "request": "weka kituo cha redio wa vicheshi nzuri",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "vicheshi nzuri"
+          }
+        }
+      ],
+      "ms": 170,
+      "calls": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "kituo cha redio wa vicheshi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_radio>\n<parameter=station>\nkituo cha redio wa vicheshi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 384,
+      "generatedTokens": 35,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "station: expected \"vicheshi nzuri\", got \"kituo cha redio wa vicheshi\""
+      ],
+      "notesStrict": [
+        "play_radio: station: expected \"vicheshi nzuri\", got \"kituo cha redio wa vicheshi\"",
+        "unmatched predicted call(s): play_radio"
+      ]
+    },
+    {
+      "id": "massive-9599",
+      "massive_id": "9599",
+      "lang": "sw",
+      "category": "play_radio",
+      "request": "k. b. c. radio",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "k. b. c. radio"
+          }
+        }
+      ],
+      "ms": 137,
+      "calls": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "radio"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_radio>\n<parameter=station>\nradio\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 377,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [
+        "station: expected \"k. b. c. radio\", got \"radio\""
+      ],
+      "notesStrict": [
+        "play_radio: station: expected \"k. b. c. radio\", got \"radio\"",
+        "unmatched predicted call(s): play_radio"
+      ]
+    },
+    {
+      "id": "massive-9253",
+      "massive_id": "9253",
+      "lang": "sw",
+      "category": "play_radio",
+      "request": "redio mseto",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "redio mseto"
+          }
+        }
+      ],
+      "ms": 151,
+      "calls": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "redio mseto"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_radio>\n<parameter=station>\nredio mseto\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 375,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-9340",
+      "massive_id": "9340",
+      "lang": "sw",
+      "category": "play_radio",
+      "request": "washa kituo mia tisa na hamsini na moja",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "mia tisa na hamsini na moja"
+          }
+        }
+      ],
+      "ms": 159,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "mia tisa na hamsini na moja"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nmia tisa na hamsini na moja\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 383,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: create_event"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-16493",
+      "massive_id": "16493",
+      "lang": "sw",
+      "category": "read_email",
+      "request": "mama yangu alinitumia barua pepe",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "mama"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "mama"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\nmama\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 381,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: send_email"
+      ],
+      "notesStrict": [
+        "read_email: not called",
+        "unmatched predicted call(s): send_email"
+      ]
+    },
+    {
+      "id": "massive-15786",
+      "massive_id": "15786",
+      "lang": "sw",
+      "category": "read_email",
+      "request": "kuna barua pepe yoyote kutoka kwa asha",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "asha"
+          }
+        }
+      ],
+      "ms": 133,
+      "calls": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "asha"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=read_email>\n<parameter=sender>\nasha\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 383,
+      "generatedTokens": 25,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-16745",
+      "massive_id": "16745",
+      "lang": "sw",
+      "category": "read_email",
+      "request": "je mike alinitumia barua pepe",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "mike"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "mike"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=read_email>\n<parameter=sender>\nmike\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 379,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-16825",
+      "massive_id": "16825",
+      "lang": "sw",
+      "category": "read_email",
+      "request": "angalia barua pepe zote kutoka kwa asha",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "asha"
+          }
+        }
+      ],
+      "ms": 133,
+      "calls": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "asha"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=read_email>\n<parameter=sender>\nasha\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 382,
+      "generatedTokens": 25,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-15973",
+      "massive_id": "15973",
+      "lang": "sw",
+      "category": "read_email",
+      "request": "angalia na uone ikiwa nimepokea barua pepe zozote kutoka ngugi wa thiongo zinazohusiana na bajeti",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "ngugi wa thiongo"
+          }
+        }
+      ],
+      "ms": 144,
+      "calls": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "jazeti"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=read_email>\n<parameter=sender>\njazeti\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 403,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "sender: expected \"ngugi wa thiongo\", got \"jazeti\""
+      ],
+      "notesStrict": [
+        "read_email: sender: expected \"ngugi wa thiongo\", got \"jazeti\"",
+        "unmatched predicted call(s): read_email"
+      ]
+    },
+    {
+      "id": "massive-17046",
+      "massive_id": "17046",
+      "lang": "sw",
+      "category": "read_email",
+      "request": "tafadhali nijulishe barua pepe mpya kutoka kwa juma",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "juma"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "juma"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=read_email>\n<parameter=sender>\njuma\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 388,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-16726",
+      "massive_id": "16726",
+      "lang": "sw",
+      "category": "read_email",
+      "request": "nataka kutafuta barua pepe kutoka kwa bakari zinazohusu mkutano",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "bakari"
+          }
+        }
+      ],
+      "ms": 139,
+      "calls": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "bakari"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=read_email>\n<parameter=sender>\nbakari\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 390,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-15863",
+      "massive_id": "15863",
+      "lang": "sw",
+      "category": "read_email",
+      "request": "angalia barua pepe kwa barua pepe ambazo hazijasomwa kutoka kwa mama",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "mama"
+          }
+        }
+      ],
+      "ms": 138,
+      "calls": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "mama"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=read_email>\n<parameter=sender>\nmama\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 389,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-16081",
+      "massive_id": "16081",
+      "lang": "sw",
+      "category": "send_email",
+      "request": "tuma barua pepe kwa meneja wangu",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "meneja"
+          }
+        }
+      ],
+      "ms": 139,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "meneja"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\n meneja\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 380,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-16744",
+      "massive_id": "16744",
+      "lang": "sw",
+      "category": "send_email",
+      "request": "tafadhali tuma barua pepe kwa mama yangu",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "mama"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "mama"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\nmama\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 383,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-16423",
+      "massive_id": "16423",
+      "lang": "sw",
+      "category": "send_email",
+      "request": "tuma barua pepe kwa robert saa ngapi ni chakula cha jioni",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "robert saa ngapi ni chakula cha jioni"
+          }
+        }
+      ],
+      "ms": 143,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "robert"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\nrobert\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [
+        "to: expected \"robert saa ngapi ni chakula cha jioni\", got \"robert\""
+      ],
+      "notesStrict": [
+        "send_email: to: expected \"robert saa ngapi ni chakula cha jioni\", got \"robert\"",
+        "unmatched predicted call(s): send_email"
+      ]
+    },
+    {
+      "id": "massive-16479",
+      "massive_id": "16479",
+      "lang": "sw",
+      "category": "send_email",
+      "request": "jibu barua pepe ya mutinda",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "mutinda"
+          }
+        }
+      ],
+      "ms": 140,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "mutinda"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\nmutinda\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 378,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-16768",
+      "massive_id": "16768",
+      "lang": "sw",
+      "category": "send_email",
+      "request": "fungua barua pepe ya abdi",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "abdi"
+          }
+        }
+      ],
+      "ms": 136,
+      "calls": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "abdi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=read_email>\n<parameter=sender>\nabdi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 378,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: read_email"
+      ],
+      "notesStrict": [
+        "send_email: not called",
+        "unmatched predicted call(s): read_email"
+      ]
+    },
+    {
+      "id": "massive-16173",
+      "massive_id": "16173",
+      "lang": "sw",
+      "category": "send_email",
+      "request": "tuma barua pepe kwa fatma mwambie gma anampenda na anatumai kuwa na wikendi njema",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "fatma"
+          }
+        }
+      ],
+      "ms": 143,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "fatma"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\nfatma\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 397,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-16929",
+      "massive_id": "16929",
+      "lang": "sw",
+      "category": "send_email",
+      "request": "jibu barua pepe ya juma na jibu saa sita na nusu",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "juma"
+          }
+        }
+      ],
+      "ms": 143,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "juma"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\njuma\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-16454",
+      "massive_id": "16454",
+      "lang": "sw",
+      "category": "send_email",
+      "request": "tuma barua pepe kwa bosi wangu ukisema nitachelewa",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "bosi"
+          }
+        }
+      ],
+      "ms": 143,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "bosi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\nbosi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-534",
+      "massive_id": "534",
+      "lang": "sw",
+      "category": "set_alarm",
+      "request": "weka kengele ya kuamka ya saa nne asubuhi",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa nne asubuhi"
+          }
+        }
+      ],
+      "ms": 154,
+      "calls": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa nne asubuhi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=set_alarm>\n<parameter=time>\nsaa nne asubuhi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 386,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-9049",
+      "massive_id": "9049",
+      "lang": "sw",
+      "category": "set_alarm",
+      "request": "weka kengele ya saa kumi jioni jumanne",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa kumi jioni",
+            "date": "jumanne"
+          }
+        }
+      ],
+      "ms": 148,
+      "calls": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa kumi jioni"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=set_alarm>\n<parameter=time>\nsaa kumi jioni\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 384,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: missing (expected \"jumanne\")"
+      ],
+      "notesStrict": [
+        "set_alarm: date: missing (expected \"jumanne\")",
+        "unmatched predicted call(s): set_alarm"
+      ]
+    },
+    {
+      "id": "massive-3599",
+      "massive_id": "3599",
+      "lang": "sw",
+      "category": "set_alarm",
+      "request": "weka saa ya kengele saa saba mchana",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa saba mchana"
+          }
+        }
+      ],
+      "ms": 151,
+      "calls": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa saba mchana"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=set_alarm>\n<parameter=time>\nsaa saba mchana\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 383,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-3956",
+      "massive_id": "3956",
+      "lang": "sw",
+      "category": "set_alarm",
+      "request": "nijulishe katika masaa matatu",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "masaa matatu"
+          }
+        }
+      ],
+      "ms": 139,
+      "calls": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "masaa matatu"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=set_alarm>\n<parameter=time>\nmasaa matatu\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 379,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-5567",
+      "massive_id": "5567",
+      "lang": "sw",
+      "category": "set_alarm",
+      "request": "weka kengele tarehe ishirini na tano mwezi wa mei saa kumi na moja jioni",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa kumi na moja jioni",
+            "date": "tarehe ishirini na tano mwezi wa mei"
+          }
+        }
+      ],
+      "ms": 304,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "tarehe ishirini na tano mwezi wa mei",
+            "date": "kumi na moja jioni",
+            "time": "saa kumi na moja jioni"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\ntarehe ishirini na tano mwezi wa mei\n</parameter>\n<parameter=date>\nkumi na moja jioni\n</parameter>\n<parameter=time>\nsaa kumi na moja jioni\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 395,
+      "generatedTokens": 70,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: create_event"
+      ],
+      "notesStrict": [
+        "set_alarm: not called",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-4850",
+      "massive_id": "4850",
+      "lang": "sw",
+      "category": "set_alarm",
+      "request": "weka kengele ya dakika tano kutoka sasa hivi",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "dakika tano kutoka sasa hivi"
+          }
+        }
+      ],
+      "ms": 158,
+      "calls": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "dakika tano kutoka sasa"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=set_alarm>\n<parameter=time>\ndakika tano kutoka sasa\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 385,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": [
+        "set_alarm: time: expected \"dakika tano kutoka sasa hivi\", got \"dakika tano kutoka sasa\"",
+        "unmatched predicted call(s): set_alarm"
+      ]
+    },
+    {
+      "id": "massive-536",
+      "massive_id": "536",
+      "lang": "sw",
+      "category": "set_alarm",
+      "request": "weka kengele ya saa tisa jioni",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa tisa jioni"
+          }
+        }
+      ],
+      "ms": 147,
+      "calls": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa tisa jioni"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=set_alarm>\n<parameter=time>\nsaa tisa jioni\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 381,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-173",
+      "massive_id": "173",
+      "lang": "sw",
+      "category": "set_alarm",
+      "request": "weka kengele kesho saa kumi na mbili asubuhi",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa kumi na mbili asubuhi",
+            "date": "kesho"
+          }
+        }
+      ],
+      "ms": 166,
+      "calls": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "saa kumi na mbili asubuhi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=set_alarm>\n<parameter=time>\nsaa kumi na mbili asubuhi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: missing (expected \"kesho\")"
+      ],
+      "notesStrict": [
+        "set_alarm: date: missing (expected \"kesho\")",
+        "unmatched predicted call(s): set_alarm"
+      ]
+    },
+    {
+      "id": "massive-13271",
+      "massive_id": "13271",
+      "lang": "sw",
+      "category": "web_search",
+      "request": "nyumbani kwa kina diamond platnumz ni wapi",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "nyumbani kwa kina diamond platnumz ni wapi"
+          }
+        }
+      ],
+      "ms": 177,
+      "calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "nyumbani kwa kina diamond platnumz ni wapi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=web_search>\n<parameter=query>\nnyumbani kwa kina diamond platnumz ni wapi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 383,
+      "generatedTokens": 37,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-13519",
+      "massive_id": "13519",
+      "lang": "sw",
+      "category": "web_search",
+      "request": "ni nani alikua katika sauti sol",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "ni nani alikua katika sauti sol"
+          }
+        }
+      ],
+      "ms": 170,
+      "calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "ni nani alikua katika sauti sol"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=web_search>\n<parameter=query>\nni nani alikua katika sauti sol\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 381,
+      "generatedTokens": 35,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-14574",
+      "massive_id": "14574",
+      "lang": "sw",
+      "category": "web_search",
+      "request": "nani aliyekuwa rais wa ishirini na tano wa kenya",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "nani aliyekuwa rais wa ishirini na tano wa kenya"
+          }
+        }
+      ],
+      "ms": 196,
+      "calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "nani aliyekuwa rais wa ishirini na tano wa kenya"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=web_search>\n<parameter=query>\nnani aliyekuwa rais wa ishirini na tano wa kenya\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 41,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-13875",
+      "massive_id": "13875",
+      "lang": "sw",
+      "category": "web_search",
+      "request": "raila odinga ana miaka mingapi",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "raila odinga ana miaka mingapi"
+          }
+        }
+      ],
+      "ms": 166,
+      "calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "raila odinga ana miaka mingapi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=web_search>\n<parameter=query>\nraila odinga ana miaka mingapi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 380,
+      "generatedTokens": 34,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-13076",
+      "massive_id": "13076",
+      "lang": "sw",
+      "category": "web_search",
+      "request": "niambie jina la kati ya edie gathie",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "niambie jina la kati ya edie gathie"
+          }
+        }
+      ],
+      "ms": 148,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "edie gathie"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\nedie gathie\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 384,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_news"
+      ],
+      "notesStrict": [
+        "web_search: not called",
+        "unmatched predicted call(s): get_news"
+      ]
+    },
+    {
+      "id": "massive-13797",
+      "massive_id": "13797",
+      "lang": "sw",
+      "category": "web_search",
+      "request": "ni watu wangapi huishi nairobi",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "ni watu wangapi huishi nairobi"
+          }
+        }
+      ],
+      "ms": 162,
+      "calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "ni watu wangapi huishi nairobi"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=web_search>\n<parameter=query>\nni watu wangapi huishi nairobi\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 379,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-14397",
+      "massive_id": "14397",
+      "lang": "sw",
+      "category": "web_search",
+      "request": "diamond platnumz alizaliwa lini",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "diamond platnumz alizaliwa lini"
+          }
+        }
+      ],
+      "ms": 163,
+      "calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "diamond platnumz alizaliwa lini"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=web_search>\n<parameter=query>\ndiamond platnumz alizaliwa lini\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 379,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-14989",
+      "massive_id": "14989",
+      "lang": "sw",
+      "category": "web_search",
+      "request": "kisiwa kipi ndicho kisiwa kidogo zaidi duniani",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "kisiwa kipi ndicho kisiwa kidogo zaidi duniani"
+          }
+        }
+      ],
+      "ms": 195,
+      "calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "kisiwa kipi ndicho kisiwa kidogo zaidi duniani"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=web_search>\n<parameter=query>\nkisiwa kipi ndicho kisiwa kidogo zaidi duniani\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 41,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    }
+  ],
+  "loadMs": 962,
+  "summary": {
+    "cases": 107,
+    "toolCases": 104,
+    "semantic": 58,
+    "semanticPct": 55.8,
+    "semanticCI95": [
+      46.2,
+      64.9
+    ],
+    "strict": 54,
+    "strictPct": 51.9,
+    "strictCI95": [
+      42.4,
+      61.3
+    ],
+    "lenient": 64,
+    "rightTool": 79,
+    "rightToolPct": 76,
+    "viaAlternative": 0,
+    "outcomes": {
+      "correct": 58,
+      "wrong_args": 21,
+      "wrong_tool": 25,
+      "clarify": 0,
+      "no_call": 0
+    },
+    "clarifyPct": 0,
+    "saysNoLanguage": 0,
+    "noToolCases": 3,
+    "noToolCorrect": 3,
+    "medianLatencyMs": 140,
+    "p90LatencyMs": 177,
+    "medianGeneratedTokens": 27,
+    "hitTokenCap": 0,
+    "toolErrors": 0,
+    "peakRssGB": 1.38,
+    "peakSwapAddedGB": 0,
+    "wallS": 17
+  },
+  "byCategory": {
+    "create_event": "0/8",
+    "find_recipe": "3/8",
+    "get_news": "5/8",
+    "get_route": "3/8",
+    "get_time": "8/8",
+    "get_weather": "8/8",
+    "list_events": "1/8",
+    "no_tool": "3/3",
+    "play_music": "4/8",
+    "play_radio": "2/8",
+    "read_email": "6/8",
+    "send_email": "6/8",
+    "set_alarm": "5/8",
+    "web_search": "7/8"
+  },
+  "finishedAt": "2026-12-09T16:27:04.298Z"
+}

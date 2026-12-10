@@ -1,0 +1,755 @@
+{
+  "stats": {
+    "baseCompact": {
+      "n": 327,
+      "k": 12,
+      "pct": 3.7,
+      "ci": [
+        2.1,
+        6.3
+      ],
+      "strictPct": 2.1,
+      "rightToolPct": 4,
+      "clarifyPct": 6.1,
+      "joke": "9/9",
+      "web": 5,
+      "medianS": 0.156,
+      "peakRssGB": 1.38
+    },
+    "night": {
+      "n": 327,
+      "k": 146,
+      "pct": 44.6,
+      "ci": [
+        39.4,
+        50.1
+      ],
+      "strictPct": 36.1,
+      "rightToolPct": 74,
+      "clarifyPct": 0,
+      "joke": "9/9",
+      "web": 20,
+      "medianS": 0.172,
+      "peakRssGB": 1.38
+    },
+    "nightEn": {
+      "n": 327,
+      "k": 21,
+      "pct": 6.4,
+      "ci": [
+        4.2,
+        9.6
+      ],
+      "strictPct": 6.4,
+      "rightToolPct": 74,
+      "clarifyPct": 0,
+      "joke": "9/9",
+      "web": 20,
+      "medianS": 0.172,
+      "peakRssGB": 1.38
+    },
+    "nightEither": {
+      "n": 327,
+      "k": 146,
+      "pct": 44.6,
+      "ci": [
+        39.4,
+        50.1
+      ],
+      "strictPct": 36.1,
+      "rightToolPct": 74,
+      "clarifyPct": 0,
+      "joke": "9/9",
+      "web": 20,
+      "medianS": 0.172,
+      "peakRssGB": 1.38
+    },
+    "baseOff": {
+      "n": 327,
+      "k": 8,
+      "pct": 2.4,
+      "ci": [
+        1.2,
+        4.8
+      ],
+      "strictPct": 1.5,
+      "rightToolPct": 2.4,
+      "clarifyPct": 83.5,
+      "joke": "9/9",
+      "web": 5,
+      "medianS": 0.6415,
+      "peakRssGB": 1.38
+    },
+    "baseCtx": {
+      "n": 327,
+      "k": 12,
+      "pct": 3.7,
+      "ci": [
+        2.1,
+        6.3
+      ],
+      "strictPct": 3.4,
+      "rightToolPct": 4,
+      "clarifyPct": 81.7,
+      "joke": "9/9",
+      "web": 9,
+      "medianS": 0.625,
+      "peakRssGB": 1.38
+    },
+    "swAdapter": {
+      "n": 327,
+      "k": 51,
+      "pct": 15.6,
+      "ci": [
+        12.1,
+        19.9
+      ],
+      "strictPct": 10.7,
+      "rightToolPct": 29.4,
+      "clarifyPct": 0,
+      "joke": "0/9",
+      "web": 1,
+      "medianS": 0.251,
+      "peakRssGB": 1.38
+    },
+    "enCtrl": {
+      "n": 327,
+      "k": 50,
+      "pct": 15.3,
+      "ci": [
+        11.8,
+        19.6
+      ],
+      "strictPct": 10.7,
+      "rightToolPct": 22,
+      "clarifyPct": 0,
+      "joke": "0/9",
+      "web": 30,
+      "medianS": 0.322,
+      "peakRssGB": 1.38
+    },
+    "pipe": {
+      "n": 327,
+      "k": 143,
+      "pct": 43.7,
+      "ci": [
+        38.5,
+        49.1
+      ],
+      "strictPct": 30.9,
+      "rightToolPct": 86.5,
+      "clarifyPct": 0,
+      "joke": "0/9",
+      "web": 28,
+      "medianS": 0.274,
+      "peakRssGB": 1.38
+    },
+    "pipeSrc": {
+      "n": 327,
+      "k": 115,
+      "pct": 35.2,
+      "ci": [
+        30.2,
+        40.5
+      ],
+      "strictPct": 8.9,
+      "rightToolPct": 86.5,
+      "clarifyPct": 0,
+      "joke": "0/9",
+      "web": 28,
+      "medianS": 0.274,
+      "peakRssGB": 1.38
+    },
+    "pipeEither": {
+      "n": 327,
+      "k": 149,
+      "pct": 45.6,
+      "ci": [
+        40.3,
+        51
+      ],
+      "strictPct": 30.9,
+      "rightToolPct": 86.5,
+      "clarifyPct": 0,
+      "joke": "0/9",
+      "web": 28,
+      "medianS": 0.274,
+      "peakRssGB": 1.38
+    },
+    "enBaseCompact": {
+      "n": 327,
+      "k": 100,
+      "pct": 30.6,
+      "ci": [
+        25.8,
+        35.8
+      ],
+      "strictPct": 19.9,
+      "rightToolPct": 57.2,
+      "clarifyPct": 11.6,
+      "joke": "8/9",
+      "web": 0,
+      "medianS": 0.13,
+      "peakRssGB": 1.37
+    },
+    "enNight": {
+      "n": 327,
+      "k": 262,
+      "pct": 80.1,
+      "ci": [
+        75.5,
+        84.1
+      ],
+      "strictPct": 74,
+      "rightToolPct": 96.6,
+      "clarifyPct": 0,
+      "joke": "0/9",
+      "web": 35,
+      "medianS": 0.142,
+      "peakRssGB": 1.37
+    },
+    "enBaseCtx": {
+      "n": 327,
+      "k": 161,
+      "pct": 49.2,
+      "ci": [
+        43.9,
+        54.6
+      ],
+      "strictPct": 37.9,
+      "rightToolPct": 58.1,
+      "clarifyPct": 28.4,
+      "joke": "7/9",
+      "web": 16,
+      "medianS": 0.203,
+      "peakRssGB": 1.38
+    },
+    "enEnCtrl": {
+      "n": 327,
+      "k": 284,
+      "pct": 86.9,
+      "ci": [
+        82.8,
+        90.1
+      ],
+      "strictPct": 78,
+      "rightToolPct": 96,
+      "clarifyPct": 0,
+      "joke": "0/9",
+      "web": 35,
+      "medianS": 0.231,
+      "peakRssGB": 1.38
+    },
+    "enSwAdapter": {
+      "n": 327,
+      "k": 174,
+      "pct": 53.2,
+      "ci": [
+        47.8,
+        58.6
+      ],
+      "strictPct": 44.6,
+      "rightToolPct": 69.4,
+      "clarifyPct": 0,
+      "joke": "0/9",
+      "web": 5,
+      "medianS": 0.224,
+      "peakRssGB": 1.41
+    }
+  },
+  "pairs": [
+    {
+      "a": "baseCompact",
+      "b": "night",
+      "what": "night adapter vs prompt-only control, same compact prompt (the training effect)",
+      "n": 327,
+      "both": 8,
+      "neither": 177,
+      "onlyA": 4,
+      "onlyB": 138,
+      "p": 5.995078227646343e-36,
+      "diffPts": 41,
+      "diffCI95": [
+        35.4,
+        46.6
+      ]
+    },
+    {
+      "a": "swAdapter",
+      "b": "night",
+      "what": "night adapter vs Amharic adapter v2 (325 real rows, context prompt)",
+      "n": 327,
+      "both": 32,
+      "neither": 162,
+      "onlyA": 19,
+      "onlyB": 114,
+      "p": 1.0551613780244054e-17,
+      "diffPts": 29.1,
+      "diffCI95": [
+        22.9,
+        35.2
+      ]
+    },
+    {
+      "a": "enCtrl",
+      "b": "night",
+      "what": "night adapter vs English control adapter on Amharic requests",
+      "n": 327,
+      "both": 29,
+      "neither": 160,
+      "onlyA": 21,
+      "onlyB": 117,
+      "p": 2.3754434345635966e-17,
+      "diffPts": 29.4,
+      "diffCI95": [
+        23.1,
+        35.6
+      ]
+    },
+    {
+      "a": "pipe",
+      "b": "night",
+      "what": "night adapter (source gold) vs translate first + English control (en gold, the 43.7% headline)",
+      "n": 327,
+      "both": 75,
+      "neither": 113,
+      "onlyA": 68,
+      "onlyB": 71,
+      "p": 0.865373510902723,
+      "diffPts": 0.9,
+      "diffCI95": [
+        -6.1,
+        8
+      ]
+    },
+    {
+      "a": "pipeSrc",
+      "b": "night",
+      "what": "night adapter vs translate first + English control, both on the source gold",
+      "n": 327,
+      "both": 59,
+      "neither": 125,
+      "onlyA": 56,
+      "onlyB": 87,
+      "p": 0.011849894881018393,
+      "diffPts": 9.5,
+      "diffCI95": [
+        2.4,
+        16.6
+      ]
+    },
+    {
+      "a": "pipe",
+      "b": "nightEn",
+      "what": "night adapter vs translate first + English control, both on the en-US twin gold",
+      "n": 327,
+      "both": 15,
+      "neither": 178,
+      "onlyA": 128,
+      "onlyB": 6,
+      "p": 6.910695671005422e-31,
+      "diffPts": -37.3,
+      "diffCI95": [
+        -42.9,
+        -31.7
+      ]
+    },
+    {
+      "a": "pipeEither",
+      "b": "nightEither",
+      "what": "night adapter vs translate first + English control, both on either gold",
+      "n": 327,
+      "both": 76,
+      "neither": 108,
+      "onlyA": 73,
+      "onlyB": 70,
+      "p": 0.8672499070976071,
+      "diffPts": -0.9,
+      "diffCI95": [
+        -8.1,
+        6.2
+      ]
+    },
+    {
+      "a": "baseCompact",
+      "b": "night",
+      "what": "training effect, without the 39 web_search cases",
+      "n": 288,
+      "both": 5,
+      "neither": 160,
+      "onlyA": 2,
+      "onlyB": 121,
+      "p": 1.4344792661954435e-33,
+      "diffPts": 41.3,
+      "diffCI95": [
+        35.5,
+        47.2
+      ]
+    },
+    {
+      "a": "swAdapter",
+      "b": "night",
+      "what": "night adapter vs Amharic adapter v2, without web_search",
+      "n": 288,
+      "both": 31,
+      "neither": 143,
+      "onlyA": 19,
+      "onlyB": 95,
+      "p": 2.421352244602035e-13,
+      "diffPts": 26.4,
+      "diffCI95": [
+        19.8,
+        33
+      ]
+    },
+    {
+      "a": "enCtrl",
+      "b": "night",
+      "what": "night adapter vs English control adapter, without web_search",
+      "n": 288,
+      "both": 11,
+      "neither": 153,
+      "onlyA": 9,
+      "onlyB": 115,
+      "p": 1.4454106072298348e-24,
+      "diffPts": 36.8,
+      "diffCI95": [
+        30.5,
+        43.1
+      ]
+    },
+    {
+      "a": "pipe",
+      "b": "night",
+      "what": "night adapter (source gold) vs translate first (en gold), without web_search",
+      "n": 288,
+      "both": 61,
+      "neither": 108,
+      "onlyA": 54,
+      "onlyB": 65,
+      "p": 0.3593582639051139,
+      "diffPts": 3.8,
+      "diffCI95": [
+        -3.6,
+        11.2
+      ]
+    },
+    {
+      "a": "pipeEither",
+      "b": "nightEither",
+      "what": "night adapter vs translate first, both on either gold, without web_search",
+      "n": 288,
+      "both": 62,
+      "neither": 103,
+      "onlyA": 59,
+      "onlyB": 64,
+      "p": 0.7185088365549627,
+      "diffPts": 1.7,
+      "diffCI95": [
+        -5.8,
+        9.3
+      ]
+    },
+    {
+      "a": "enBaseCompact",
+      "b": "enNight",
+      "what": "English twins: night adapter vs prompt-only control, compact prompt",
+      "n": 327,
+      "both": 93,
+      "neither": 58,
+      "onlyA": 7,
+      "onlyB": 169,
+      "p": 2.0025540679723073e-41,
+      "diffPts": 49.5,
+      "diffCI95": [
+        43.7,
+        55.4
+      ]
+    },
+    {
+      "a": "enEnCtrl",
+      "b": "enNight",
+      "what": "English twins: night adapter vs English control adapter",
+      "n": 327,
+      "both": 244,
+      "neither": 25,
+      "onlyA": 40,
+      "onlyB": 18,
+      "p": 0.005354859650800261,
+      "diffPts": -6.7,
+      "diffCI95": [
+        -11.2,
+        -2.2
+      ]
+    },
+    {
+      "a": "enSwAdapter",
+      "b": "enNight",
+      "what": "English twins: night adapter vs Amharic adapter v2",
+      "n": 327,
+      "both": 151,
+      "neither": 42,
+      "onlyA": 23,
+      "onlyB": 111,
+      "p": 5.036722408450597e-15,
+      "diffPts": 26.9,
+      "diffCI95": [
+        20.6,
+        33.2
+      ]
+    }
+  ],
+  "perTool": [
+    {
+      "tool": "create_event",
+      "baseCompact": "0/30",
+      "night": "8/30",
+      "swAdapter": "1/30",
+      "enCtrl": "0/30",
+      "pipe": "16/30",
+      "pipeEither": "19/30"
+    },
+    {
+      "tool": "find_recipe",
+      "baseCompact": "0/16",
+      "night": "6/16",
+      "swAdapter": "0/16",
+      "enCtrl": "2/16",
+      "pipe": "8/16",
+      "pipeEither": "8/16"
+    },
+    {
+      "tool": "get_news",
+      "baseCompact": "0/17",
+      "night": "9/17",
+      "swAdapter": "9/17",
+      "enCtrl": "10/17",
+      "pipe": "9/17",
+      "pipeEither": "9/17"
+    },
+    {
+      "tool": "get_route",
+      "baseCompact": "2/14",
+      "night": "8/14",
+      "swAdapter": "1/14",
+      "enCtrl": "4/14",
+      "pipe": "4/14",
+      "pipeEither": "4/14"
+    },
+    {
+      "tool": "get_time",
+      "baseCompact": "1/11",
+      "night": "10/11",
+      "swAdapter": "7/11",
+      "enCtrl": "0/11",
+      "pipe": "1/11",
+      "pipeEither": "1/11"
+    },
+    {
+      "tool": "get_weather",
+      "baseCompact": "2/47",
+      "night": "25/47",
+      "swAdapter": "14/47",
+      "enCtrl": "1/47",
+      "pipe": "22/47",
+      "pipeEither": "22/47"
+    },
+    {
+      "tool": "list_events",
+      "baseCompact": "1/37",
+      "night": "7/37",
+      "swAdapter": "0/37",
+      "enCtrl": "2/37",
+      "pipe": "17/37",
+      "pipeEither": "17/37"
+    },
+    {
+      "tool": "play_music",
+      "baseCompact": "0/34",
+      "night": "8/34",
+      "swAdapter": "4/34",
+      "enCtrl": "0/34",
+      "pipe": "9/34",
+      "pipeEither": "9/34"
+    },
+    {
+      "tool": "play_radio",
+      "baseCompact": "0/14",
+      "night": "2/14",
+      "swAdapter": "5/14",
+      "enCtrl": "0/14",
+      "pipe": "0/14",
+      "pipeEither": "0/14"
+    },
+    {
+      "tool": "read_email",
+      "baseCompact": "0/16",
+      "night": "13/16",
+      "swAdapter": "0/16",
+      "enCtrl": "0/16",
+      "pipe": "5/16",
+      "pipeEither": "5/16"
+    },
+    {
+      "tool": "send_email",
+      "baseCompact": "1/35",
+      "night": "23/35",
+      "swAdapter": "0/35",
+      "enCtrl": "1/35",
+      "pipe": "13/35",
+      "pipeEither": "13/35"
+    },
+    {
+      "tool": "set_alarm",
+      "baseCompact": "0/17",
+      "night": "7/17",
+      "swAdapter": "9/17",
+      "enCtrl": "0/17",
+      "pipe": "11/17",
+      "pipeEither": "14/17"
+    },
+    {
+      "tool": "web_search",
+      "baseCompact": "5/39",
+      "night": "20/39",
+      "swAdapter": "1/39",
+      "enCtrl": "30/39",
+      "pipe": "28/39",
+      "pipeEither": "28/39"
+    }
+  ],
+  "split": [
+    {
+      "key": "baseCompact",
+      "templateSeen": {
+        "k": 2,
+        "n": 49,
+        "pct": 4.1
+      },
+      "templateUnseen": {
+        "k": 10,
+        "n": 278,
+        "pct": 3.6
+      },
+      "valuesSeen": {
+        "k": 4,
+        "n": 139,
+        "pct": 2.9
+      },
+      "valuesUnseen": {
+        "k": 3,
+        "n": 149,
+        "pct": 2
+      },
+      "nearDuplicate": {
+        "k": 0,
+        "n": 11,
+        "pct": 0
+      },
+      "notNearDuplicate": {
+        "k": 12,
+        "n": 316,
+        "pct": 3.8
+      }
+    },
+    {
+      "key": "night",
+      "templateSeen": {
+        "k": 30,
+        "n": 49,
+        "pct": 61.2
+      },
+      "templateUnseen": {
+        "k": 116,
+        "n": 278,
+        "pct": 41.7
+      },
+      "valuesSeen": {
+        "k": 74,
+        "n": 139,
+        "pct": 53.2
+      },
+      "valuesUnseen": {
+        "k": 52,
+        "n": 149,
+        "pct": 34.9
+      },
+      "nearDuplicate": {
+        "k": 8,
+        "n": 11,
+        "pct": 72.7
+      },
+      "notNearDuplicate": {
+        "k": 138,
+        "n": 316,
+        "pct": 43.7
+      }
+    },
+    {
+      "key": "swAdapter",
+      "templateSeen": {
+        "k": 15,
+        "n": 49,
+        "pct": 30.6
+      },
+      "templateUnseen": {
+        "k": 36,
+        "n": 278,
+        "pct": 12.9
+      },
+      "valuesSeen": {
+        "k": 30,
+        "n": 139,
+        "pct": 21.6
+      },
+      "valuesUnseen": {
+        "k": 20,
+        "n": 149,
+        "pct": 13.4
+      },
+      "nearDuplicate": {
+        "k": 6,
+        "n": 11,
+        "pct": 54.5
+      },
+      "notNearDuplicate": {
+        "k": 45,
+        "n": 316,
+        "pct": 14.2
+      }
+    },
+    {
+      "key": "pipe",
+      "templateSeen": {
+        "k": 17,
+        "n": 49,
+        "pct": 34.7
+      },
+      "templateUnseen": {
+        "k": 126,
+        "n": 278,
+        "pct": 45.3
+      },
+      "valuesSeen": {
+        "k": 71,
+        "n": 139,
+        "pct": 51.1
+      },
+      "valuesUnseen": {
+        "k": 44,
+        "n": 149,
+        "pct": 29.5
+      },
+      "nearDuplicate": {
+        "k": 4,
+        "n": 11,
+        "pct": 36.4
+      },
+      "notNearDuplicate": {
+        "k": 139,
+        "n": 316,
+        "pct": 44
+      }
+    }
+  ]
+}

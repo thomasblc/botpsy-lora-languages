@@ -1,0 +1,27 @@
+{
+  "translator": "TranslatePsy-AfriSLM-0.8B Q8_0",
+  "modelSrc": "~/.qvac/models/8571bdd28c51f74d_TranslatePsy-AfriSLM-0.8B-Q8_0-imat.gguf",
+  "sdk": "@qvac/sdk 0.26.0",
+  "api": "translate()",
+  "from": "en",
+  "to": "sw",
+  "settings": {
+    "load": {
+      "ctxSize": 2048,
+      "device": "gpu",
+      "reasoningBudget": 0
+    },
+    "generation": "TranslatePsy family params applied by translate(): temp 0, top_k 1, top_p 1, repeat_penalty 1, predict 256, seed 0, reasoning budget 0; model card prompt"
+  },
+  "source": "Amazon MASSIVE 1.1 en-US, train split only, rows whose intent maps to one of the 13 tools; rows equal to an English held-out request skipped",
+  "candidateRows": 2828,
+  "sentences": 2828,
+  "slotValues": 1253,
+  "loadMs": 1124,
+  "medianSentenceMs": 56,
+  "p90SentenceMs": 85,
+  "peakRssGB": 1.66,
+  "wallS": 207,
+  "finishedAt": "2026-12-09T07:23:25.309Z",
+  "error": null
+}

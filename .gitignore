@@ -1,0 +1,6 @@
+node_modules/
+logs/
+runs/
+adapters/*.gguf
+data/massive/
+.DS_Store

@@ -1,0 +1,249 @@
+[
+  {
+    "type": "function",
+    "name": "set_alarm",
+    "description": "Set an alarm",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "time": {
+          "type": "string",
+          "description": "Time, exactly as the user said it"
+        },
+        "date": {
+          "type": "string",
+          "description": "Day or date, exactly as the user said it, only if given"
+        }
+      },
+      "required": [
+        "time"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "get_weather",
+    "description": "Get the weather forecast",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "place": {
+          "type": "string",
+          "description": "Place, exactly as the user said it, only if given"
+        },
+        "date": {
+          "type": "string",
+          "description": "Day or date, exactly as the user said it, only if given"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "type": "function",
+    "name": "create_event",
+    "description": "Add an event or reminder to the calendar",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "What the event is, exactly as the user said it"
+        },
+        "date": {
+          "type": "string",
+          "description": "Day or date, exactly as the user said it, only if given"
+        },
+        "time": {
+          "type": "string",
+          "description": "Time, exactly as the user said it, only if given"
+        }
+      },
+      "required": [
+        "title"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "list_events",
+    "description": "List calendar events",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "type": "string",
+          "description": "Day or date, exactly as the user said it, only if given"
+        },
+        "event": {
+          "type": "string",
+          "description": "Which event, exactly as the user said it, only if given"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "type": "function",
+    "name": "play_music",
+    "description": "Play music",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "artist": {
+          "type": "string",
+          "description": "Artist, exactly as the user said it, only if given"
+        },
+        "song": {
+          "type": "string",
+          "description": "Song, exactly as the user said it, only if given"
+        },
+        "genre": {
+          "type": "string",
+          "description": "Genre, exactly as the user said it, only if given"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "type": "function",
+    "name": "play_radio",
+    "description": "Play a radio station",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "station": {
+          "type": "string",
+          "description": "Station name, exactly as the user said it"
+        }
+      },
+      "required": [
+        "station"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "send_email",
+    "description": "Write an email to someone",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "to": {
+          "type": "string",
+          "description": "Person, relation or email address, exactly as the user said it"
+        }
+      },
+      "required": [
+        "to"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "read_email",
+    "description": "Read emails from someone",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "sender": {
+          "type": "string",
+          "description": "Person or relation, exactly as the user said it"
+        }
+      },
+      "required": [
+        "sender"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "get_time",
+    "description": "Get the current time in a place",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "place": {
+          "type": "string",
+          "description": "Place or time zone, exactly as the user said it"
+        }
+      },
+      "required": [
+        "place"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "get_route",
+    "description": "Get directions or traffic to a place",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "destination": {
+          "type": "string",
+          "description": "Place, exactly as the user said it"
+        },
+        "mode": {
+          "type": "string",
+          "description": "Means of transport, exactly as the user said it, only if given"
+        }
+      },
+      "required": [
+        "destination"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "get_news",
+    "description": "Get the latest news on a topic",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "topic": {
+          "type": "string",
+          "description": "Topic, exactly as the user said it"
+        }
+      },
+      "required": [
+        "topic"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "web_search",
+    "description": "Search the web for a fact",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "The question to search"
+        }
+      },
+      "required": [
+        "query"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "find_recipe",
+    "description": "Find a recipe or cooking advice for a food",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "dish": {
+          "type": "string",
+          "description": "Food, exactly as the user said it"
+        }
+      },
+      "required": [
+        "dish"
+      ]
+    }
+  }
+]

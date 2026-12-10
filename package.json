@@ -1,0 +1,21 @@
+{
+  "name": "botpsy-lora-languages",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LoRA adapters that make BotPsy-0.8B call tools from requests in Swahili and Amharic, with no translator at inference. Trained and evaluated on one laptop with the QVAC SDK, measured on 327 held-out Amazon MASSIVE tool requests per language.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node scripts/test-score.mjs && node scripts/test-align-am.mjs",
+    "compare": "node scripts/compare-night.mjs --locale sw-KE && node scripts/compare-night.mjs --locale am-ET",
+    "chart": "node scripts/chart.mjs",
+    "night:sw": "bash run-night.sh full --locale sw-KE",
+    "night:am": "bash run-night.sh full --locale am-ET"
+  },
+  "dependencies": {
+    "@qvac/sdk": "^0.26.0"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "model": "~/.qvac/models/f3560e7c7d301dc6_botpsy-0.8b-q8_0.gguf",
+  "prompt": "compact",
+  "systemPrompt": "You are a helpful assistant in a phone app. Requests may be written in a language other than English: understand them in that language. The app resolves the user's location, contacts, dates and times on its own, so do not ask for optional details. Call the right tool with what the user said: copy argument values word for word from the request, and leave out optional arguments the user did not give. If no tool fits, answer briefly.\n\nTools (* marks a required argument):\nset_alarm(time*: string, date: string): set an alarm\nget_weather(place: string, date: string): weather forecast\ncreate_event(title*: string, date: string, time: string): add an event or reminder to the calendar\nlist_events(date: string, event: string): list calendar events\nplay_music(artist: string, song: string, genre: string): play music\nplay_radio(station*: string): play a radio station\nsend_email(to*: string): write an email to a person, relation or email address\nread_email(sender*: string): read emails from a person or relation\nget_time(place*: string): current time in a place or time zone\nget_route(destination*: string, mode: string): directions or traffic to a place; mode is the means of transport\nget_news(topic*: string): latest news on a topic\nweb_search(query*: string): search the web for a fact; query is the whole question\nfind_recipe(dish*: string): recipe or cooking advice for a food\n\nTo call a tool, reply only with the call. Example for \"weather in Paris\":\n<tool_call>\n<function=get_weather>\n<parameter=place>\nParis\n</parameter>\n</function>\n</tool_call>",
+  "checks": [
+    {
+      "name": "A tools in the prompt text: no tools block rendered, prompt text present",
+      "pass": true,
+      "diff": null,
+      "nativeHead": "<|im_start|>system\nYou are a helpful assistant in a phone app. Requests may be written in a language other than English: understand them in that language. The app resolves the user's location, contacts, dates and times on its own, so do not ask for optional details. Call the right tool with what the"
+    },
+    {
+      "name": "C inference prompt is a prefix of the training text (1 call)",
+      "pass": true,
+      "diff": null,
+      "generationPromptTail": "all><|im_end|>\n<|im_start|>user\nweka kengele saa tatu kamili asubuhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    },
+    {
+      "name": "B native render starts with training text (1 call)",
+      "pass": true,
+      "diff": null,
+      "expectedTail": "/function>\n</tool_call><|im_end|>\n<|im_start|>user\nweka kengele saa tatu kamili asubuhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=set_alarm>\n<parameter=time>\nsaa tatu kamili asubuhi\n</parameter>\n</function>\n</tool_call><|im_end|>",
+      "nativeAround": "/function>\n</tool_call><|im_end|>\n<|im_start|>user\nweka kengele saa tatu kamili asubuhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=set_alarm>\n<parameter=time>\nsaa tatu kamili asubuhi\n</parameter>\n</function>\n</tool_call><|im_end|>\n\n"
+    },
+    {
+      "name": "B training row rendered by the template == training text (1 call)",
+      "pass": true,
+      "diff": null
+    },
+    {
+      "name": "C inference prompt is a prefix of the training text (1 call)",
+      "pass": true,
+      "diff": null,
+      "generationPromptTail": "_end|>\n<|im_start|>user\nongeza mkutano wa bodi kesho saa nne asubuhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    },
+    {
+      "name": "B native render starts with training text (1 call)",
+      "pass": true,
+      "diff": null,
+      "expectedTail": "e asubuhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=create_event>\n<parameter=title>\nmkutano wa bodi\n</parameter>\n<parameter=date>\nkesho\n</parameter>\n<parameter=time>\nsaa nne asubuhi\n</parameter>\n</function>\n</tool_call><|im_end|>",
+      "nativeAround": "e asubuhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=create_event>\n<parameter=title>\nmkutano wa bodi\n</parameter>\n<parameter=date>\nkesho\n</parameter>\n<parameter=time>\nsaa nne asubuhi\n</parameter>\n</function>\n</tool_call><|im_end|>\n\n"
+    },
+    {
+      "name": "B training row rendered by the template == training text (1 call)",
+      "pass": true,
+      "diff": null
+    },
+    {
+      "name": "C inference prompt is a prefix of the training text (2 call)",
+      "pass": true,
+      "diff": null,
+      "generationPromptTail": "|>user\ncheza muziki wa sauti sol na uniambie hali ya hewa ya nairobi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    },
+    {
+      "name": "B native render starts with training text (2 call)",
+      "pass": true,
+      "diff": null,
+      "expectedTail": "|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=play_music>\n<parameter=artist>\nsauti sol\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_weather>\n<parameter=place>\nnairobi\n</parameter>\n</function>\n</tool_call><|im_end|>",
+      "nativeAround": "|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=play_music>\n<parameter=artist>\nsauti sol\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_weather>\n<parameter=place>\nnairobi\n</parameter>\n</function>\n</tool_call><|im_end|>\n\n"
+    },
+    {
+      "name": "B training row rendered by the template == training text (2 call)",
+      "pass": true,
+      "diff": null
+    },
+    {
+      "name": "C inference prompt is a prefix of the training text (0 call)",
+      "pass": true,
+      "diff": null,
+      "generationPromptTail": "r>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\nniambie utani<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    },
+    {
+      "name": "B native render starts with training text (0 call)",
+      "pass": true,
+      "diff": null,
+      "expectedTail": "ply only with the call. Example for \"weather in Paris\":\n<tool_call>\n<function=get_weather>\n<parameter=place>\nParis\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\nniambie utani<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nSawa!<|im_end|>",
+      "nativeAround": "ply only with the call. Example for \"weather in Paris\":\n<tool_call>\n<function=get_weather>\n<parameter=place>\nParis\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\nniambie utani<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nSawa!<|im_end|>\n\n"
+    },
+    {
+      "name": "B training row rendered by the template == training text (0 call)",
+      "pass": true,
+      "diff": null
+    }
+  ],
+  "info": {
+    "sdkAddsDefaultSystemPrompt": false,
+    "nativeWithoutSystemHead": "l with your current knowledge and do not tell the user about function calls\n</IMPORTANT><|im_end|>\n<|im_start|>user\nhali ya hewa iko aje arusha leo<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n\n"
+  },
+  "example": {
+    "trainingRow": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant in a phone app. Requests may be written in a language other than English: understand them in that language. The app resolves the user's location, contacts, dates and times on its own, so do not ask for optional details. Call the right tool with what the user said: copy argument values word for word from the request, and leave out optional arguments the user did not give. If no tool fits, answer briefly.\n\nTools (* marks a required argument):\nset_alarm(time*: string, date: string): set an alarm\nget_weather(place: string, date: string): weather forecast\ncreate_event(title*: string, date: string, time: string): add an event or reminder to the calendar\nlist_events(date: string, event: string): list calendar events\nplay_music(artist: string, song: string, genre: string): play music\nplay_radio(station*: string): play a radio station\nsend_email(to*: string): write an email to a person, relation or email address\nread_email(sender*: string): read emails from a person or relation\nget_time(place*: string): current time in a place or time zone\nget_route(destination*: string, mode: string): directions or traffic to a place; mode is the means of transport\nget_news(topic*: string): latest news on a topic\nweb_search(query*: string): search the web for a fact; query is the whole question\nfind_recipe(dish*: string): recipe or cooking advice for a food\n\nTo call a tool, reply only with the call. Example for \"weather in Paris\":\n<tool_call>\n<function=get_weather>\n<parameter=place>\nParis\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "user",
+          "content": "weka kengele saa tatu kamili asubuhi"
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=set_alarm>\n<parameter=time>\nsaa tatu kamili asubuhi\n</parameter>\n</function>\n</tool_call>"
+        }
+      ]
+    },
+    "renderedTail": " a tool, reply only with the call. Example for \"weather in Paris\":\n<tool_call>\n<function=get_weather>\n<parameter=place>\nParis\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\nweka kengele saa tatu kamili asubuhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=set_alarm>\n<parameter=time>\nsaa tatu kamili asubuhi\n</parameter>\n</function>\n</tool_call><|im_end|>"
+  },
+  "pass": true
+}

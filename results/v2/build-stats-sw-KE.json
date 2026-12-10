@@ -1,0 +1,86 @@
+{
+  "locale": "sw-KE",
+  "pools": {
+    "sw-KE test": {
+      "surviving": 507,
+      "drops": {
+        "notJudged": 1098,
+        "unmapped": 1337,
+        "seenInTrain": 29,
+        "enMismatch": 3
+      }
+    },
+    "am-ET test": {
+      "surviving": 527,
+      "drops": {
+        "notJudged": 1053,
+        "unmapped": 1375,
+        "seenInTrain": 18,
+        "enMismatch": 1
+      }
+    },
+    "es-ES test": {
+      "surviving": 593,
+      "drops": {
+        "notJudged": 766,
+        "unmapped": 1596,
+        "seenInTrain": 19,
+        "enMismatch": 0
+      }
+    }
+  },
+  "sharedHeldout": {
+    "ids": 336,
+    "toolCases": 327,
+    "noToolCases": 9,
+    "byTool": {
+      "set_alarm": 17,
+      "get_news": 17,
+      "get_weather": 47,
+      "play_music": 34,
+      "no_tool": 9,
+      "get_time": 11,
+      "web_search": 39,
+      "create_event": 30,
+      "find_recipe": 16,
+      "list_events": 37,
+      "play_radio": 14,
+      "get_route": 14,
+      "read_email": 16,
+      "send_email": 35
+    }
+  },
+  "train": {
+    "availableAfterFilters": {
+      "create_event": 194,
+      "find_recipe": 103,
+      "get_news": 103,
+      "get_route": 75,
+      "get_time": 108,
+      "get_weather": 256,
+      "list_events": 230,
+      "play_music": 222,
+      "play_radio": 93,
+      "read_email": 109,
+      "send_email": 151,
+      "set_alarm": 75,
+      "web_search": 189
+    },
+    "perTool": 28,
+    "rows": 364,
+    "fit": 325,
+    "val": 39,
+    "prompt": "context"
+  },
+  "dev": {
+    "surviving": 349,
+    "drops": {
+      "notJudged": 735,
+      "unmapped": 925,
+      "seenInTrain": 22,
+      "enMismatch": 2
+    },
+    "selected": 107,
+    "toolCases": 104
+  }
+}

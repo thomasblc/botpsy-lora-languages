@@ -1,0 +1,359 @@
+{
+  "builtAt": "2026-12-10T04:52:34.158Z",
+  "locale": "am-ET",
+  "prompt": "compact",
+  "params": {
+    "AM_TARGET": 400,
+    "EN_SHARE": 0.2,
+    "NO_TOOL": 40,
+    "VAL_SHARE": 0.1,
+    "SYNTH_MAX": 0
+  },
+  "forbidden": {
+    "ids": 523,
+    "texts": 883
+  },
+  "translation": {
+    "translator": "TranslatePsy-AfriSLM-0.8B Q8_0",
+    "candidateRows": 2828,
+    "sentences": 2828,
+    "medianSentenceMs": 125,
+    "wallS": 450
+  },
+  "amReal": {
+    "available": 1980,
+    "drops": {
+      "notJudged": 4192,
+      "unmapped": 5298,
+      "forbidden": 0,
+      "duplicate": 44
+    },
+    "fit": 1781,
+    "val": 199,
+    "byTool": {
+      "set_alarm": 76,
+      "play_music": 255,
+      "get_time": 76,
+      "get_weather": 249,
+      "get_news": 92,
+      "list_events": 230,
+      "web_search": 292,
+      "create_event": 194,
+      "play_radio": 79,
+      "find_recipe": 74,
+      "get_route": 108,
+      "send_email": 147,
+      "read_email": 108
+    }
+  },
+  "synthetic": {
+    "translated": 2828,
+    "survived": 1982,
+    "survivalPct": 70.1,
+    "dropReasons": {
+      "time not found in the sentence": 88,
+      "artist_name not found in the sentence": 57,
+      "duplicate of another training request": 91,
+      "song_name not found in the sentence": 45,
+      "music_genre not found in the sentence": 23,
+      "news_topic not found in the sentence": 49,
+      "place_name not found in the sentence": 52,
+      "untranslated": 25,
+      "artist_name translated, not respelled": 11,
+      "date not found in the sentence": 58,
+      "song_name translated, not respelled": 16,
+      "length ratio": 2,
+      "time_zone not found in the sentence": 2,
+      "equals a held-out or dev request": 1,
+      "event_name not found in the sentence": 133,
+      "radio_name not found in the sentence": 60,
+      "radio_name translated, not respelled": 10,
+      "food_type not found in the sentence": 44,
+      "person not found in the sentence": 29,
+      "person translated, not respelled": 5,
+      "email_address not found in the sentence": 6,
+      "relation not found in the sentence": 39
+    },
+    "survivedByTool": {
+      "set_alarm": 42,
+      "play_music": 171,
+      "get_time": 121,
+      "get_news": 82,
+      "get_weather": 261,
+      "list_events": 207,
+      "web_search": 533,
+      "create_event": 105,
+      "play_radio": 45,
+      "find_recipe": 80,
+      "get_route": 100,
+      "send_email": 133,
+      "read_email": 102
+    },
+    "selected": 1487,
+    "selectedByTool": {
+      "create_event": 105,
+      "find_recipe": 80,
+      "get_news": 82,
+      "get_route": 100,
+      "get_time": 121,
+      "get_weather": 176,
+      "list_events": 193,
+      "play_music": 171,
+      "play_radio": 45,
+      "read_email": 102,
+      "send_email": 133,
+      "set_alarm": 42,
+      "web_search": 137
+    },
+    "selectedNewRequests": 511,
+    "selectedSecondRenderings": 976,
+    "valueForms": {
+      "title:translated-exact": 58,
+      "date:translated-exact": 218,
+      "time:translated-affix": 14,
+      "title:translated-affix": 39,
+      "title:translated-bare": 8,
+      "date:translated-affix": 105,
+      "time:translated-exact": 47,
+      "time:translated-bare": 2,
+      "dish:translated-exact": 30,
+      "dish:translated-affix": 46,
+      "dish:translated-bare": 4,
+      "topic:translated-affix": 36,
+      "topic:translated-exact": 35,
+      "topic:translated-bare": 9,
+      "topic:original-exact": 2,
+      "destination:translated-exact": 55,
+      "mode:translated-affix": 20,
+      "mode:translated-exact": 22,
+      "destination:translated-affix": 40,
+      "destination:translated-bare": 2,
+      "destination:translated-joined": 2,
+      "destination:original-exact": 1,
+      "place:translated-affix": 166,
+      "place:translated-exact": 10,
+      "place:translated-bare": 3,
+      "place:translated-joined": 2,
+      "date:translated-bare": 15,
+      "event:translated-exact": 44,
+      "event:translated-affix": 39,
+      "event:translated-bare": 1,
+      "genre:translated-affix": 60,
+      "genre:translated-exact": 38,
+      "artist:translated-affix": 57,
+      "genre:original-exact": 1,
+      "song:original-affix": 2,
+      "song:translated-affix": 7,
+      "artist:original-exact": 3,
+      "song:translated-bare": 1,
+      "song:original-exact": 1,
+      "artist:translated-exact": 2,
+      "song:translated-exact": 4,
+      "station:translated-exact": 22,
+      "station:translated-affix": 20,
+      "station:original-exact": 2,
+      "station:translated-joined": 1,
+      "sender:translated-affix": 78,
+      "sender:translated-exact": 23,
+      "sender:translated-bare": 1,
+      "to:translated-bare": 6,
+      "to:translated-affix": 107,
+      "to:translated-exact": 17,
+      "to:original-exact": 3
+    },
+    "lengthRatio": {
+      "p01": 0.42,
+      "p05": 0.5,
+      "median": 0.71,
+      "p95": 1,
+      "p99": 1.17,
+      "bounds": [
+        0.3,
+        2
+      ]
+    }
+  },
+  "enReal": {
+    "available": 2818,
+    "selected": 827,
+    "target": 827,
+    "byTool": {
+      "create_event": 64,
+      "find_recipe": 64,
+      "get_news": 64,
+      "get_route": 64,
+      "get_time": 64,
+      "get_weather": 64,
+      "list_events": 64,
+      "play_music": 64,
+      "play_radio": 64,
+      "read_email": 64,
+      "send_email": 64,
+      "set_alarm": 64,
+      "web_search": 59
+    }
+  },
+  "noTool": {
+    "available": 43,
+    "selected": 40,
+    "replies": [
+      "እንቆቅልሽ፦ ቤቴ በር የለውም። መልስ፦ እንቁላል።",
+      "እንቆቅልሽ፦ የትም ብሄድ ይከተለኛል፡፡ መልስ፡- ጥላዬ፡፡",
+      "እንቆቅልሽ፦ ይበልጥ እየደረቀ ሲሄድ እርጥብ እየሆነ ይሄዳል። መልስ፦ ፎጣ።",
+      "እንቆቅልሽ፦ በየዓመቱ ከፍ ያለ ይሆናል፤ ወደ ታችም አይወርድም። መልስ፦ ዕድሜህ።"
+    ]
+  },
+  "fit": {
+    "rows": 4132,
+    "bySource": {
+      "en-real": 827,
+      "am-real": 1781,
+      "am-synthetic": 1484,
+      "am-no-tool": 40
+    },
+    "byTool": {
+      "get_weather": 464,
+      "get_route": 261,
+      "list_events": 464,
+      "play_music": 464,
+      "web_search": 456,
+      "find_recipe": 211,
+      "get_time": 253,
+      "get_news": 229,
+      "play_radio": 180,
+      "read_email": 263,
+      "send_email": 329,
+      "create_event": 344,
+      "set_alarm": 174,
+      "no_tool": 40
+    },
+    "amByTool": {
+      "list_events": 400,
+      "web_search": 397,
+      "find_recipe": 147,
+      "get_time": 189,
+      "play_music": 400,
+      "get_news": 165,
+      "get_weather": 400,
+      "play_radio": 116,
+      "read_email": 199,
+      "send_email": 265,
+      "create_event": 280,
+      "set_alarm": 110,
+      "get_route": 197,
+      "no_tool": 40
+    },
+    "enSharePct": 20,
+    "syntheticSharePct": 35.9
+  },
+  "val": {
+    "rows": 199,
+    "bySource": {
+      "am-real": 199
+    }
+  },
+  "lengthCap": {
+    "maxTokens": 608,
+    "medianTokens": 436,
+    "maxTokensBefore": 774,
+    "maxTokensAfter": 584,
+    "fits": [
+      {
+        "contextLength": 512,
+        "maxTokens": 480,
+        "stepsPerRow": 4,
+        "fitPct": 95.2,
+        "dropped": 207,
+        "droppedBySource": {
+          "am-real": 131,
+          "am-synthetic": 72,
+          "am-no-tool": 4
+        }
+      },
+      {
+        "contextLength": 640,
+        "maxTokens": 608,
+        "stepsPerRow": 5,
+        "fitPct": 99.9,
+        "dropped": 3,
+        "droppedBySource": {
+          "am-synthetic": 3
+        }
+      },
+      {
+        "contextLength": 768,
+        "maxTokens": 736,
+        "stepsPerRow": 6,
+        "fitPct": 100,
+        "dropped": 1,
+        "droppedBySource": {
+          "am-synthetic": 1
+        }
+      },
+      {
+        "contextLength": 1024,
+        "maxTokens": 992,
+        "stepsPerRow": 8,
+        "fitPct": 100,
+        "dropped": 0,
+        "droppedBySource": {}
+      }
+    ],
+    "distribution": {
+      "all": {
+        "rows": 4334,
+        "median": 436,
+        "p90": 467,
+        "p95": 480,
+        "max": 774
+      },
+      "bySource": {
+        "en-real": {
+          "rows": 827,
+          "median": 407,
+          "p90": 420,
+          "p95": 424,
+          "max": 450
+        },
+        "am-real": {
+          "rows": 1980,
+          "median": 441,
+          "p90": 470,
+          "p95": 486,
+          "max": 552
+        },
+        "am-synthetic": {
+          "rows": 1487,
+          "median": 440,
+          "p90": 469,
+          "p95": 480,
+          "max": 774
+        },
+        "am-no-tool": {
+          "rows": 40,
+          "median": 455.5,
+          "p90": 471,
+          "p95": 485,
+          "max": 488
+        }
+      }
+    },
+    "dropped": [
+      {
+        "id": "synth-13179",
+        "source": "am-synthetic",
+        "tokens": 774
+      },
+      {
+        "id": "synth-13091",
+        "source": "am-synthetic",
+        "tokens": 656
+      },
+      {
+        "id": "synth-15071",
+        "source": "am-synthetic",
+        "tokens": 664
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Semantic accuracy, Swahili and Amharic: prompt only, LoRA, translate first">
+<rect width="1200" height="675" fill="#ffffff"/>
+<text x="60" y="70" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="500" fill="#1a1d21" text-anchor="start">Tool calls right on requests in Swahili and Amharic</text>
+<rect x="60" y="112" width="18" height="18" rx="4" fill="#257de0"/>
+<text x="88" y="127" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#5b6470" text-anchor="start">BotPsy-0.8B, prompt only</text>
+<rect x="358.4" y="112" width="18" height="18" rx="4" fill="#00b894"/>
+<text x="386.4" y="127" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#5b6470" text-anchor="start">BotPsy-0.8B + language LoRA</text>
+<rect x="685.5999999999999" y="112" width="18" height="18" rx="4" fill="#f47230"/>
+<text x="713.5999999999999" y="127" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#5b6470" text-anchor="start">Translate first, then BotPsy-0.8B + English LoRA</text>
+<line x1="110" x2="1140" y1="570" y2="570" stroke="#c3c8cf" stroke-width="1"/>
+<text x="96" y="576" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#5b6470" text-anchor="end">0%</text>
+<line x1="110" x2="1140" y1="475" y2="475" stroke="#e6e8eb" stroke-width="1"/>
+<text x="96" y="481" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#5b6470" text-anchor="end">20%</text>
+<line x1="110" x2="1140" y1="380" y2="380" stroke="#e6e8eb" stroke-width="1"/>
+<text x="96" y="386" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#5b6470" text-anchor="end">40%</text>
+<line x1="110" x2="1140" y1="285" y2="285" stroke="#e6e8eb" stroke-width="1"/>
+<text x="96" y="291" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#5b6470" text-anchor="end">60%</text>
+<line x1="110" x2="1140" y1="190" y2="190" stroke="#e6e8eb" stroke-width="1"/>
+<text x="96" y="196" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#5b6470" text-anchor="end">80%</text>
+<path d="M221.5,570 V531.725 Q221.5,527.725 225.5,527.725 H313.5 Q317.5,527.725 317.5,531.725 V570 Z" fill="#257de0"><title>Swahili, BotPsy-0.8B, prompt only: 8.9% (29/327), 95% CI 6.2 to 12.4</title></path>
+<line x1="269.5" x2="269.5" y1="511.1" y2="540.55" stroke="#1a1d21" stroke-width="2"/>
+<line x1="260.5" x2="278.5" y1="540.55" y2="540.55" stroke="#1a1d21" stroke-width="2"/>
+<line x1="260.5" x2="278.5" y1="511.1" y2="511.1" stroke="#1a1d21" stroke-width="2"/>
+<text x="269.5" y="499.1" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#1a1d21" text-anchor="middle">8.9%</text>
+<path d="M319.5,570 V280.45 Q319.5,276.45 323.5,276.45 H411.5 Q415.5,276.45 415.5,280.45 V570 Z" fill="#00b894"><title>Swahili, BotPsy-0.8B + language LoRA: 61.8% (202/327), 95% CI 56.4 to 66.9</title></path>
+<line x1="367.5" x2="367.5" y1="252.22499999999997" y2="302.1" stroke="#1a1d21" stroke-width="2"/>
+<line x1="358.5" x2="376.5" y1="302.1" y2="302.1" stroke="#1a1d21" stroke-width="2"/>
+<line x1="358.5" x2="376.5" y1="252.22499999999997" y2="252.22499999999997" stroke="#1a1d21" stroke-width="2"/>
+<text x="367.5" y="240.22499999999997" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#1a1d21" text-anchor="middle">61.8%</text>
+<path d="M417.5,570 V286.15 Q417.5,282.15 421.5,282.15 H509.5 Q513.5,282.15 513.5,286.15 V570 Z" fill="#f47230"><title>Swahili, Translate first, then BotPsy-0.8B + English LoRA: 60.6% (198/327), 95% CI 55.2 to 65.7</title></path>
+<line x1="465.5" x2="465.5" y1="257.925" y2="307.79999999999995" stroke="#1a1d21" stroke-width="2"/>
+<line x1="456.5" x2="474.5" y1="307.79999999999995" y2="307.79999999999995" stroke="#1a1d21" stroke-width="2"/>
+<line x1="456.5" x2="474.5" y1="257.925" y2="257.925" stroke="#1a1d21" stroke-width="2"/>
+<text x="465.5" y="245.925" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#1a1d21" text-anchor="middle">60.6%</text>
+<text x="367.5" y="608" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#1a1d21" text-anchor="middle">Swahili</text>
+<path d="M736.5,570 V556.425 Q736.5,552.425 740.5,552.425 H828.5 Q832.5,552.425 832.5,556.425 V570 Z" fill="#257de0"><title>Amharic, BotPsy-0.8B, prompt only: 3.7% (12/327), 95% CI 2.1 to 6.3</title></path>
+<line x1="784.5" x2="784.5" y1="540.075" y2="560.025" stroke="#1a1d21" stroke-width="2"/>
+<line x1="775.5" x2="793.5" y1="560.025" y2="560.025" stroke="#1a1d21" stroke-width="2"/>
+<line x1="775.5" x2="793.5" y1="540.075" y2="540.075" stroke="#1a1d21" stroke-width="2"/>
+<text x="784.5" y="528.075" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#1a1d21" text-anchor="middle">3.7%</text>
+<path d="M834.5,570 V362.15 Q834.5,358.15 838.5,358.15 H926.5 Q930.5,358.15 930.5,362.15 V570 Z" fill="#00b894"><title>Amharic, BotPsy-0.8B + language LoRA: 44.6% (146/327), 95% CI 39.4 to 50.1</title></path>
+<line x1="882.5" x2="882.5" y1="332.025" y2="382.85" stroke="#1a1d21" stroke-width="2"/>
+<line x1="873.5" x2="891.5" y1="382.85" y2="382.85" stroke="#1a1d21" stroke-width="2"/>
+<line x1="873.5" x2="891.5" y1="332.025" y2="332.025" stroke="#1a1d21" stroke-width="2"/>
+<text x="882.5" y="320.025" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#1a1d21" text-anchor="middle">44.6%</text>
+<path d="M932.5,570 V357.4 Q932.5,353.4 936.5,353.4 H1024.5 Q1028.5,353.4 1028.5,357.4 V570 Z" fill="#f47230"><title>Amharic, Translate first, then BotPsy-0.8B + English LoRA: 45.6% (149/327), 95% CI 40.3 to 51</title></path>
+<line x1="980.5" x2="980.5" y1="327.75" y2="378.57500000000005" stroke="#1a1d21" stroke-width="2"/>
+<line x1="971.5" x2="989.5" y1="378.57500000000005" y2="378.57500000000005" stroke="#1a1d21" stroke-width="2"/>
+<line x1="971.5" x2="989.5" y1="327.75" y2="327.75" stroke="#1a1d21" stroke-width="2"/>
+<text x="980.5" y="315.75" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#1a1d21" text-anchor="middle">45.6%</text>
+<text x="882.5" y="608" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#1a1d21" text-anchor="middle">Amharic</text>
+<text x="60" y="649" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#5b6470" text-anchor="start">Semantic accuracy on 327 held-out MASSIVE tool requests per language. Whiskers: 95% Wilson intervals. One training seed.</text>
+</svg>

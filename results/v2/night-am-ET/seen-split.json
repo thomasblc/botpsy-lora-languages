@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "massive-174",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-177",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-279",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-334",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-344",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-348",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-362",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-397",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-412",
+    "tool": "no_tool",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-451",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-494",
+    "tool": "no_tool",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-527",
+    "tool": "no_tool",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-764",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-768",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1007",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1120",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1123",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1144",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1256",
+    "tool": "no_tool",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1372",
+    "tool": "no_tool",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1404",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1458",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1489",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1537",
+    "tool": "get_time",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1547",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1589",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1607",
+    "tool": "get_time",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-1617",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1692",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1722",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1760",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1904",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-1982",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2062",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2167",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2258",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2265",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2320",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2322",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2330",
+    "tool": "get_time",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2396",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2438",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2564",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2594",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2615",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2639",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2703",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2717",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2721",
+    "tool": "no_tool",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2777",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2781",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2798",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2859",
+    "tool": "get_time",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-2962",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3002",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3091",
+    "tool": "get_time",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-3264",
+    "tool": "play_music",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3305",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-3338",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3398",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3401",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3407",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3408",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3433",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3503",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3516",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3546",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3586",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3614",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3694",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3695",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3784",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3822",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3852",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3859",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3980",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-3986",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4001",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4058",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4104",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4132",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4178",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4205",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4216",
+    "tool": "no_tool",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4227",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4232",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4266",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4273",
+    "tool": "play_music",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4312",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4313",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4319",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4383",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4439",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4502",
+    "tool": "get_time",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-4524",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4601",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4654",
+    "tool": "set_alarm",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4692",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4772",
+    "tool": "get_time",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4848",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4882",
+    "tool": "get_time",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-4913",
+    "tool": "no_tool",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4953",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4968",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-4982",
+    "tool": "no_tool",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5009",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5016",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5062",
+    "tool": "play_music",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5082",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5085",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5131",
+    "tool": "get_time",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5159",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5160",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5176",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5301",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5365",
+    "tool": "set_alarm",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5370",
+    "tool": "get_news",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5557",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5568",
+    "tool": "set_alarm",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5623",
+    "tool": "set_alarm",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-5627",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5658",
+    "tool": "play_music",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5722",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5774",
+    "tool": "get_time",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-5970",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6024",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6039",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6116",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-6118",
+    "tool": "get_time",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-6151",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6172",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6289",
+    "tool": "get_weather",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-6372",
+    "tool": "get_news",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6411",
+    "tool": "get_weather",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6539",
+    "tool": "create_event",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6542",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6746",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6764",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6801",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6850",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6892",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6901",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6946",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-6959",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7014",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7098",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7181",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7219",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7232",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7262",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7316",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7449",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7450",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7455",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7496",
+    "tool": "list_events",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7499",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7528",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7549",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7565",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7569",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7662",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7693",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7777",
+    "tool": "list_events",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7908",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7927",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-7981",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8013",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8029",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8043",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8056",
+    "tool": "list_events",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8058",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8073",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8079",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8116",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8125",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8126",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8150",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8245",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8345",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8347",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8390",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8461",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8469",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8494",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8535",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8559",
+    "tool": "list_events",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8579",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8585",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8635",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8672",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8679",
+    "tool": "list_events",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8730",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8741",
+    "tool": "set_alarm",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": true
+  },
+  {
+    "id": "massive-8766",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8846",
+    "tool": "list_events",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8880",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8914",
+    "tool": "list_events",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-8916",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9107",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9110",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9116",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9124",
+    "tool": "create_event",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9138",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9197",
+    "tool": "list_events",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9236",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9237",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9269",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9270",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9275",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9380",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9384",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9426",
+    "tool": "play_radio",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9569",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9577",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9591",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9601",
+    "tool": "play_radio",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9617",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9630",
+    "tool": "play_radio",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9738",
+    "tool": "play_music",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-9940",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10016",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10023",
+    "tool": "find_recipe",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10048",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10049",
+    "tool": "find_recipe",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10053",
+    "tool": "find_recipe",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10055",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10090",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10097",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10099",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10107",
+    "tool": "find_recipe",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10132",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10156",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10206",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-10213",
+    "tool": "find_recipe",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12252",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12254",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12419",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12430",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12436",
+    "tool": "get_route",
+    "templateSeen": true,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12473",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12623",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12634",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12817",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12818",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12824",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12839",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12851",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12908",
+    "tool": "get_route",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12951",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-12972",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13074",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13154",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13255",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13473",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13487",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13546",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13591",
+    "tool": "web_search",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13681",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13683",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13717",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13758",
+    "tool": "web_search",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13888",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13895",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13926",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-13974",
+    "tool": "web_search",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14033",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14083",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14118",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14126",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14283",
+    "tool": "web_search",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14306",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14330",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14440",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14442",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14444",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14490",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14504",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14545",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14605",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14653",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14661",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14770",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-14912",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-15062",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-15094",
+    "tool": "web_search",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": false,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-15809",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-15849",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-15862",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-15906",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-15911",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-15950",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-15957",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16005",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16024",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16029",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16038",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16049",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16082",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16096",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16098",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16148",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16201",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16266",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16297",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16320",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16353",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16354",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16375",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16376",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16413",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16437",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16518",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16535",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16560",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16605",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16613",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16701",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16717",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16730",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16813",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16872",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16891",
+    "tool": "send_email",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16892",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16938",
+    "tool": "send_email",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16944",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-16992",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-17023",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-17043",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-17081",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-17087",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-17113",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-17119",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-17143",
+    "tool": "send_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-17156",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-17170",
+    "tool": "read_email",
+    "templateSeen": false,
+    "templateSeenInRealRows": false,
+    "valuesSeen": false,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  },
+  {
+    "id": "massive-17179",
+    "tool": "read_email",
+    "templateSeen": true,
+    "templateSeenInRealRows": true,
+    "valuesSeen": true,
+    "hasScoredValues": true,
+    "nearDuplicate": false
+  }
+]

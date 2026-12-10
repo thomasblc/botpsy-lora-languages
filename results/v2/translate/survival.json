@@ -1,0 +1,473 @@
+{
+  "sw-KE afrislm-0.8b-q8": {
+    "values": 132,
+    "keptVerbatim": 57,
+    "pct": 43.2,
+    "lostExamples": [
+      {
+        "id": "massive-362",
+        "arg": "artist",
+        "value": "fadhili williams",
+        "english": "play the second song from kindness williams"
+      },
+      {
+        "id": "massive-397",
+        "arg": "artist",
+        "value": "bahati",
+        "english": "play any song of luck"
+      },
+      {
+        "id": "massive-1007",
+        "arg": "artist",
+        "value": "wanavokali",
+        "english": "Play the violins from my rock playing list"
+      },
+      {
+        "id": "massive-1123",
+        "arg": "song",
+        "value": "kristina dada",
+        "english": "Next play justin muturi kristina sister"
+      },
+      {
+        "id": "massive-1404",
+        "arg": "place",
+        "value": "nakuru",
+        "english": "I can get tomorrow's weather forecast."
+      },
+      {
+        "id": "massive-2265",
+        "arg": "place",
+        "value": "grand rapids mi",
+        "english": "Tell me what the weather is doing in Grand Rapids right now."
+      },
+      {
+        "id": "massive-2717",
+        "arg": "song",
+        "value": "pete yangu",
+        "english": "I want to wear my ring"
+      },
+      {
+        "id": "massive-2859",
+        "arg": "place",
+        "value": "mji huu",
+        "english": "olly what time is it in this city"
+      },
+      {
+        "id": "massive-2962",
+        "arg": "artist",
+        "value": "rose muhando",
+        "english": "please play the rose song"
+      },
+      {
+        "id": "massive-3002",
+        "arg": "artist",
+        "value": "sauti sol",
+        "english": "play songs of the band sound sol"
+      },
+      {
+        "id": "massive-3091",
+        "arg": "place",
+        "value": "pasifiki",
+        "english": "when is it in the pacific standard time"
+      },
+      {
+        "id": "massive-3338",
+        "arg": "place",
+        "value": "largo",
+        "english": "longo weather report"
+      },
+      {
+        "id": "massive-3401",
+        "arg": "artist",
+        "value": "dola kabari",
+        "english": "play the most famous dollar song"
+      },
+      {
+        "id": "massive-3980",
+        "arg": "artist",
+        "value": "kakai kilinzo",
+        "english": "Please play the kanai kilinzo."
+      },
+      {
+        "id": "massive-3980",
+        "arg": "song",
+        "value": "ndabasie",
+        "english": "Please play the kanai kilinzo."
+      },
+      {
+        "id": "massive-4205",
+        "arg": "song",
+        "value": "nakuwaza",
+        "english": "I want to thank you for thinking of Reuben Kagame."
+      },
+      {
+        "id": "massive-4232",
+        "arg": "artist",
+        "value": "oliver ngoma",
+        "english": "play the oliver drum"
+      },
+      {
+        "id": "massive-4232",
+        "arg": "song",
+        "value": "lusa",
+        "english": "play the oliver drum"
+      },
+      {
+        "id": "massive-4273",
+        "arg": "song",
+        "value": "tunakuabudu",
+        "english": "play the song we worship"
+      },
+      {
+        "id": "massive-4772",
+        "arg": "place",
+        "value": "saa",
+        "english": "tell me the time in this time zone"
+      },
+      {
+        "id": "massive-4882",
+        "arg": "place",
+        "value": "mjini",
+        "english": "what time is it in town"
+      },
+      {
+        "id": "massive-5131",
+        "arg": "place",
+        "value": "nakuru",
+        "english": "please tell me what time it is in the morning"
+      },
+      {
+        "id": "massive-5627",
+        "arg": "artist",
+        "value": "yamoto band",
+        "english": "nichezee music of the fire band"
+      },
+      {
+        "id": "massive-5658",
+        "arg": "artist",
+        "value": "sauti sol",
+        "english": "nichezee acoustic music sol"
+      },
+      {
+        "id": "massive-5774",
+        "arg": "place",
+        "value": "kisumu",
+        "english": "current time in the mosque"
+      }
+    ]
+  },
+  "sw-KE afrislm-2b-q8": {
+    "values": 132,
+    "keptVerbatim": 69,
+    "pct": 52.3,
+    "lostExamples": [
+      {
+        "id": "massive-362",
+        "arg": "artist",
+        "value": "fadhili williams",
+        "english": "play the second song from kindness williams"
+      },
+      {
+        "id": "massive-397",
+        "arg": "artist",
+        "value": "bahati",
+        "english": "play any song of your choice"
+      },
+      {
+        "id": "massive-1007",
+        "arg": "artist",
+        "value": "wanavokali",
+        "english": "play the vocals from my rock playlist"
+      },
+      {
+        "id": "massive-1123",
+        "arg": "song",
+        "value": "kristina dada",
+        "english": "Next play justin muturi kristina sister"
+      },
+      {
+        "id": "massive-1404",
+        "arg": "place",
+        "value": "nakuru",
+        "english": "I can find out tomorrow's weather."
+      },
+      {
+        "id": "massive-1607",
+        "arg": "place",
+        "value": "los angels",
+        "english": "Tell me about the present at Los Angeles"
+      },
+      {
+        "id": "massive-2265",
+        "arg": "place",
+        "value": "grand rapids mi",
+        "english": "Tell me what the weather is like in Grand Rapids right now."
+      },
+      {
+        "id": "massive-2717",
+        "arg": "song",
+        "value": "pete yangu",
+        "english": "I want to wear my ring"
+      },
+      {
+        "id": "massive-2798",
+        "arg": "song",
+        "value": "malaika",
+        "english": "Alexa plays the song angel"
+      },
+      {
+        "id": "massive-2859",
+        "arg": "place",
+        "value": "mji huu",
+        "english": "olly what time is it in this city"
+      },
+      {
+        "id": "massive-3002",
+        "arg": "artist",
+        "value": "sauti sol",
+        "english": "play songs by bands sound sol"
+      },
+      {
+        "id": "massive-3091",
+        "arg": "place",
+        "value": "pasifiki",
+        "english": "what time is it in standard pacific time"
+      },
+      {
+        "id": "massive-3401",
+        "arg": "artist",
+        "value": "dola kabari",
+        "english": "play the most popular country song"
+      },
+      {
+        "id": "massive-4205",
+        "arg": "song",
+        "value": "nakuwaza",
+        "english": "I want to hear what Reuben Kagame thinks."
+      },
+      {
+        "id": "massive-4273",
+        "arg": "song",
+        "value": "tunakuabudu",
+        "english": "play the song of our worship"
+      },
+      {
+        "id": "massive-4772",
+        "arg": "place",
+        "value": "saa",
+        "english": "tell me the time in this time zone"
+      },
+      {
+        "id": "massive-4882",
+        "arg": "place",
+        "value": "mjini",
+        "english": "What time is it in the city?"
+      },
+      {
+        "id": "massive-5658",
+        "arg": "artist",
+        "value": "sauti sol",
+        "english": "nichezee music audio sol"
+      },
+      {
+        "id": "massive-5774",
+        "arg": "place",
+        "value": "kisumu",
+        "english": "the present time in the past"
+      },
+      {
+        "id": "massive-5970",
+        "arg": "song",
+        "value": "mwamba wangu",
+        "english": "play my rock song"
+      },
+      {
+        "id": "massive-9236",
+        "arg": "station",
+        "value": "mia moja na sita nukta tisa",
+        "english": "go to station one hundred and six point nine"
+      },
+      {
+        "id": "massive-9237",
+        "arg": "station",
+        "value": "mia moja na sita nukta tisa",
+        "english": "turn on the radio and play station one hundred and sixty nine"
+      },
+      {
+        "id": "massive-9269",
+        "arg": "station",
+        "value": "mia nane na tisini na saba f. m.",
+        "english": "set the amount to 897 f. m."
+      },
+      {
+        "id": "massive-9270",
+        "arg": "station",
+        "value": "mia tisa na thelathini na saba f.m.",
+        "english": "Just play 937 f.m."
+      },
+      {
+        "id": "massive-9275",
+        "arg": "station",
+        "value": "mia tisa na tisini na tisa f.m.",
+        "english": "Ninety-nine and ninety-nine f.m. should be played only on the radio"
+      }
+    ]
+  },
+  "es-ES bergamot": {
+    "values": 132,
+    "keptVerbatim": 70,
+    "pct": 53,
+    "lostExamples": [
+      {
+        "id": "massive-362",
+        "arg": "artist",
+        "value": "de anirudh",
+        "english": "put the second song of the song of anirudh"
+      },
+      {
+        "id": "massive-1404",
+        "arg": "place",
+        "value": "sevilla",
+        "english": "Please I can have the time for tomorrow here in Seville"
+      },
+      {
+        "id": "massive-1458",
+        "arg": "place",
+        "value": "extremadura",
+        "english": "how hot it is in extreme hard"
+      },
+      {
+        "id": "massive-1537",
+        "arg": "place",
+        "value": "españa",
+        "english": "Show me the current time in Spain"
+      },
+      {
+        "id": "massive-1722",
+        "arg": "place",
+        "value": "alicante",
+        "english": "what is the minimum incentive temperature"
+      },
+      {
+        "id": "massive-2265",
+        "arg": "place",
+        "value": "ciudad real",
+        "english": "Tell me what time is going in real city right now"
+      },
+      {
+        "id": "massive-2717",
+        "arg": "song",
+        "value": "neblina púrpura",
+        "english": "I want to hear purple fog"
+      },
+      {
+        "id": "massive-3002",
+        "arg": "artist",
+        "value": "el barrio",
+        "english": "put songs of the band the neighborhood"
+      },
+      {
+        "id": "massive-3091",
+        "arg": "place",
+        "value": "pacifico",
+        "english": "what time is in the standard time zone of the Pacific"
+      },
+      {
+        "id": "massive-3401",
+        "arg": "artist",
+        "value": "david bustamante",
+        "english": "put the most well-known song of david bustante"
+      },
+      {
+        "id": "massive-4205",
+        "arg": "artist",
+        "value": "david bisbal",
+        "english": "I want to hear bisbal david bulería"
+      },
+      {
+        "id": "massive-4232",
+        "arg": "artist",
+        "value": "las ketchup",
+        "english": "put seer shaft of the ketchup"
+      },
+      {
+        "id": "massive-4232",
+        "arg": "song",
+        "value": "asereje",
+        "english": "put seer shaft of the ketchup"
+      },
+      {
+        "id": "massive-4313",
+        "arg": "place",
+        "value": "burgos",
+        "english": "There will be rain tomorrow in boroughs"
+      },
+      {
+        "id": "massive-4502",
+        "arg": "place",
+        "value": "londres",
+        "english": "Hey what time it is in London now"
+      },
+      {
+        "id": "massive-4772",
+        "arg": "place",
+        "value": "esta zona horaria",
+        "english": "Tell me the time in this time zone"
+      },
+      {
+        "id": "massive-5658",
+        "arg": "artist",
+        "value": "el barrio",
+        "english": "Play for me the music of the neighborhood"
+      },
+      {
+        "id": "massive-5970",
+        "arg": "song",
+        "value": "rapsodia bohemia",
+        "english": "I want you to put bohemian rapsody"
+      },
+      {
+        "id": "massive-6118",
+        "arg": "place",
+        "value": "barcelona españa",
+        "english": "Hey what time is it in Barcelona Spain"
+      },
+      {
+        "id": "massive-9236",
+        "arg": "station",
+        "value": "la sexta",
+        "english": "Go to the channel the sixth"
+      },
+      {
+        "id": "massive-9237",
+        "arg": "station",
+        "value": "ciento seis punto nueve",
+        "english": "Turn on the radio and put the station a hundred and six point nine"
+      },
+      {
+        "id": "massive-9275",
+        "arg": "station",
+        "value": "novecientos noventa y nueve f. m.",
+        "english": "Only nine hundred and ninety-nine f.m. will be played on the radio"
+      },
+      {
+        "id": "massive-9380",
+        "arg": "station",
+        "value": "flaix f. m. en ciento cinco punto siete",
+        "english": "I want you to go to the flaix f.m. in a hundred and five point seven"
+      },
+      {
+        "id": "massive-9426",
+        "arg": "station",
+        "value": "una emisora que ponga r. n b.",
+        "english": "I want to hear a station that puts r. n b."
+      },
+      {
+        "id": "massive-9569",
+        "arg": "station",
+        "value": "ciento seis punto siete",
+        "english": "ok google play one hundred six point seven"
+      }
+    ]
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "rows": 4270,
+  "fit": 4079,
+  "val": 191,
+  "bySource": {
+    "sw-real": 1905,
+    "sw-synthetic": 1508,
+    "en-real": 817,
+    "sw-no-tool": 40
+  },
+  "filesMatchTrainJsonl": true,
+  "rowsFromWrongMassiveSplit": [],
+  "massiveIdOverlapWithHeldoutOrDev": [],
+  "heldoutSwahiliRequestInTrainingRows": [],
+  "heldoutEnglishRequestInTrainingRows": [],
+  "devRequestInTrainingRows": [],
+  "nearDuplicates": {
+    "rule": "token Jaccard >= 0.8 or character similarity >= 0.9 to a training row of the same language",
+    "heldoutSwahili": {
+      "count": 35,
+      "byClosestSource": {
+        "sw-real": 32,
+        "sw-synthetic": 3
+      },
+      "byTool": {
+        "get_weather": 9,
+        "get_time": 2,
+        "play_music": 2,
+        "set_alarm": 5,
+        "list_events": 3,
+        "play_radio": 1,
+        "find_recipe": 1,
+        "web_search": 3,
+        "read_email": 6,
+        "send_email": 3
+      },
+      "cases": [
+        {
+          "id": "massive-344",
+          "tool": "get_weather",
+          "request": "kutakuwa na mvua kesho",
+          "closest": "massive-4627",
+          "source": "sw-real",
+          "jaccard": 0.8,
+          "similarity": 0.88
+        },
+        {
+          "id": "massive-764",
+          "tool": "get_weather",
+          "request": "nini utabiri wa hali ya hewa ya wiki hii",
+          "closest": "synth-1689",
+          "source": "sw-synthetic",
+          "jaccard": 0.89,
+          "similarity": 0.91
+        },
+        {
+          "id": "massive-1537",
+          "tool": "get_time",
+          "request": "nionyeshe wakati wa sasa katika nairobi",
+          "closest": "massive-1923",
+          "source": "sw-real",
+          "jaccard": 0.83,
+          "similarity": 0.87
+        },
+        {
+          "id": "massive-1589",
+          "tool": "get_weather",
+          "request": "kutakuwa na jua jumanne ijayo",
+          "closest": "massive-6088",
+          "source": "sw-real",
+          "jaccard": 0.83,
+          "similarity": 0.85
+        },
+        {
+          "id": "massive-2703",
+          "tool": "play_music",
+          "request": "tafadhali cheza muziki wa folk",
+          "closest": "massive-2875",
+          "source": "sw-real",
+          "jaccard": 0.67,
+          "similarity": 0.93
+        },
+        {
+          "id": "massive-3264",
+          "tool": "play_music",
+          "request": "cheza muziki wa lingala",
+          "closest": "massive-3545",
+          "source": "sw-real",
+          "jaccard": 0.8,
+          "similarity": 0
+        },
+        {
+          "id": "massive-3398",
+          "tool": "set_alarm",
+          "request": "tafadhali weka kengele yangu ya saa kumi na moja jioni",
+          "closest": "massive-1772",
+          "source": "sw-real",
+          "jaccard": 0.9,
+          "similarity": 0.89
+        },
+        {
+          "id": "massive-3516",
+          "tool": "get_weather",
+          "request": "je kuna uwezekano wa mvua kunyesha leo",
+          "closest": "massive-13004",
+          "source": "sw-real",
+          "jaccard": 0.88,
+          "similarity": 0.88
+        },
+        {
+          "id": "massive-3586",
+          "tool": "get_weather",
+          "request": "hali ya hewa iko aje huko beijing",
+          "closest": "massive-206",
+          "source": "sw-real",
+          "jaccard": 0.63,
+          "similarity": 0.94
+        },
+        {
+          "id": "massive-3694",
+          "tool": "set_alarm",
+          "request": "nahitaji kengele iwekwe ya saa kumi na moja na nusu asubuhi kesho",
+          "closest": "massive-3693",
+          "source": "sw-real",
+          "jaccard": 0.92,
+          "similarity": 0.93
+        },
+        {
+          "id": "massive-3986",
+          "tool": "set_alarm",
+          "request": "weka kengele ya saa kumi na mbili asubuhi",
+          "closest": "massive-5083",
+          "source": "sw-real",
+          "jaccard": 0.78,
+          "similarity": 0.93
+        },
+        {
+          "id": "massive-4266",
+          "tool": "get_weather",
+          "request": "hali ya hewa ya leo ni ipi",
+          "closest": "massive-1691",
+          "source": "sw-real",
+          "jaccard": 0.71,
+          "similarity": 0.93
+        },
+        {
+          "id": "massive-4383",
+          "tool": "get_weather",
+          "request": "hali ya hewa itakuwaje kesho",
+          "closest": "massive-343",
+          "source": "sw-real",
+          "jaccard": 0.57,
+          "similarity": 0.93
+        },
+        {
+          "id": "massive-4502",
+          "tool": "get_time",
+          "request": "hey saa ngapi huko nairobi sasa",
+          "closest": "massive-976",
+          "source": "sw-real",
+          "jaccard": 0.83,
+          "similarity": 0.87
+        },
+        {
+          "id": "massive-4654",
+          "tool": "set_alarm",
+          "request": "weka kengele ya saa kumi na mbili na nusu asubuhi",
+          "closest": "massive-5474",
+          "source": "sw-real",
+          "jaccard": 0.8,
+          "similarity": 0.71
+        },
+        {
+          "id": "massive-5623",
+          "tool": "set_alarm",
+          "request": "kengele saa nne asubuhi",
+          "closest": "massive-2277",
+          "source": "sw-real",
+          "jaccard": 0.8,
+          "similarity": 0.88
+        },
+        {
+          "id": "massive-6039",
+          "tool": "get_weather",
+          "request": "je kesho kutakuwa na mvua",
+          "closest": "massive-4627",
+          "source": "sw-real",
+          "jaccard": 1,
+          "similarity": 0.52
+        },
+        {
+          "id": "massive-6289",
+          "tool": "get_weather",
+          "request": "jambo hali ya hewa iko aje leo",
+          "closest": "massive-1891",
+          "source": "sw-real",
+          "jaccard": 0.86,
+          "similarity": 0.53
+        },
+        {
+          "id": "massive-7232",
+          "tool": "list_events",
+          "request": "ni matukio gani wiki ijayo",
+          "closest": "synth-7599",
+          "source": "sw-synthetic",
+          "jaccard": 0.83,
+          "similarity": 0
+        },
+        {
+          "id": "massive-8469",
+          "tool": "list_events",
+          "request": "nini kilichopangwa kwenye kalenda yangu leo",
+          "closest": "synth-7973",
+          "source": "sw-synthetic",
+          "jaccard": 0.83,
+          "similarity": 0
+        },
+        {
+          "id": "massive-8916",
+          "tool": "list_events",
+          "request": "ratiba yangu kwa leo ikoje",
+          "closest": "massive-8492",
+          "source": "sw-real",
+          "jaccard": 0.8,
+          "similarity": 0.62
+        },
+        {
+          "id": "massive-9577",
+          "tool": "play_radio",
+          "request": "badilisha kituo hadi themanini na mbili nukta nne",
+          "closest": "massive-9578",
+          "source": "sw-real",
+          "jaccard": 0.78,
+          "similarity": 0.92
+        },
+        {
+          "id": "massive-9940",
+          "tool": "find_recipe",
+          "request": "nitafutie resipe ya keki ya chokoleti",
+          "closest": "massive-10151",
+          "source": "sw-real",
+          "jaccard": 0.8,
+          "similarity": 0
+        },
+        {
+          "id": "massive-13487",
+          "tool": "web_search",
+          "request": "olly mji mkuu wa kenya ni upi",
+          "closest": "massive-12948",
+          "source": "sw-real",
+          "jaccard": 0.86,
+          "similarity": 0.55
+        },
+        {
+          "id": "massive-14440",
+          "tool": "web_search",
+          "request": "mji mkuu wa tanzania ni upi",
+          "closest": "massive-13512",
+          "source": "sw-real",
+          "jaccard": 1,
+          "similarity": 0.48
+        },
+        {
+          "id": "massive-14770",
+          "tool": "web_search",
+          "request": "niambie bahari kubwa zaidi duniani",
+          "closest": "massive-14769",
+          "source": "sw-real",
+          "jaccard": 0.83,
+          "similarity": 0.85
+        },
+        {
+          "id": "massive-15862",
+          "tool": "read_email",
+          "request": "angalia barua pepe kwa kupokea kutoka kwa mama",
+          "closest": "massive-16477",
+          "source": "sw-real",
+          "jaccard": 0.86,
+          "similarity": 0
+        },
+        {
+          "id": "massive-16005",
+          "tool": "send_email",
+          "request": "tuma barua pepe kwa joseph at gmail dot com",
+          "closest": "massive-16458",
+          "source": "sw-real",
+          "jaccard": 0.8,
+          "similarity": 0.84
+        },
+        {
+          "id": "massive-16096",
+          "tool": "read_email",
+          "request": "fatma amenitumia barua pepe zozote mpya",
+          "closest": "massive-16671",
+          "source": "sw-real",
+          "jaccard": 0.71,
+          "similarity": 0.92
+        },
+        {
+          "id": "massive-16353",
+          "tool": "read_email",
+          "request": "angalia barua pepe kutoka kwa emma",
+          "closest": "massive-16477",
+          "source": "sw-real",
+          "jaccard": 0.71,
+          "similarity": 0.94
+        },
+        {
+          "id": "massive-16730",
+          "tool": "read_email",
+          "request": "tafadhali angalia barua pepe mpya kutoka kwa juma",
+          "closest": "massive-15922",
+          "source": "sw-real",
+          "jaccard": 0.88,
+          "similarity": 0
+        },
+        {
+          "id": "massive-17087",
+          "tool": "read_email",
+          "request": "niangalie barua pepe mpya nilizopokea kutoka kwa asha",
+          "closest": "massive-17088",
+          "source": "sw-real",
+          "jaccard": 0.78,
+          "similarity": 0.94
+        },
+        {
+          "id": "massive-17113",
+          "tool": "send_email",
+          "request": "tengeneza barua pepe kwa kamau",
+          "closest": "massive-16143",
+          "source": "sw-real",
+          "jaccard": 0.67,
+          "similarity": 0.9
+        },
+        {
+          "id": "massive-17143",
+          "tool": "send_email",
+          "request": "hey tuma barua pepe kwa juma",
+          "closest": "massive-15960",
+          "source": "sw-real",
+          "jaccard": 0.83,
+          "similarity": 0.86
+        },
+        {
+          "id": "massive-17179",
+          "tool": "read_email",
+          "request": "amenitumia barua pepe asha",
+          "closest": "massive-16747",
+          "source": "sw-real",
+          "jaccard": 1,
+          "similarity": 0.62
+        }
+      ]
+    },
+    "heldoutEnglish": {
+      "count": 12,
+      "byClosestSource": {
+        "en-real": 12
+      },
+      "cases": [
+        {
+          "id": "massive-3986",
+          "tool": "set_alarm",
+          "request": "set an alarm at six am",
+          "closest": "en-3985",
+          "source": "en-real",
+          "jaccard": 0.86,
+          "similarity": 0
+        },
+        {
+          "id": "massive-4266",
+          "tool": "get_weather",
+          "request": "what is todays weather",
+          "closest": "en-4265",
+          "source": "en-real",
+          "jaccard": 0.8,
+          "similarity": 0
+        },
+        {
+          "id": "massive-4502",
+          "tool": "get_time",
+          "request": "hey what time is it in london now",
+          "closest": "en-4503",
+          "source": "en-real",
+          "jaccard": 0.89,
+          "similarity": 0.87
+        },
+        {
+          "id": "massive-4524",
+          "tool": "get_weather",
+          "request": "olly what is the weather forecast for today",
+          "closest": "en-4525",
+          "source": "en-real",
+          "jaccard": 0.88,
+          "similarity": 0.88
+        },
+        {
+          "id": "massive-5301",
+          "tool": "get_weather",
+          "request": "what is the weather going to be like on march twentieth two thousand and seventeen",
+          "closest": "en-5303",
+          "source": "en-real",
+          "jaccard": 0.94,
+          "similarity": 0.93
+        },
+        {
+          "id": "massive-6289",
+          "tool": "get_weather",
+          "request": "hey what is the weather like today",
+          "closest": "en-3252",
+          "source": "en-real",
+          "jaccard": 0.86,
+          "similarity": 0.88
+        },
+        {
+          "id": "massive-7316",
+          "tool": "list_events",
+          "request": "do i have any appointments",
+          "closest": "en-8080",
+          "source": "en-real",
+          "jaccard": 0.83,
+          "similarity": 0
+        },
+        {
+          "id": "massive-7496",
+          "tool": "list_events",
+          "request": "do i have appointments today",
+          "closest": "en-8915",
+          "source": "en-real",
+          "jaccard": 0.83,
+          "similarity": 0.48
+        },
+        {
+          "id": "massive-8741",
+          "tool": "set_alarm",
+          "request": "set an alert for two p. m.",
+          "closest": "en-8740",
+          "source": "en-real",
+          "jaccard": 0.75,
+          "similarity": 0.92
+        },
+        {
+          "id": "massive-15809",
+          "tool": "read_email",
+          "request": "has robert emails me yet",
+          "closest": "en-15808",
+          "source": "en-real",
+          "jaccard": 0.83,
+          "similarity": 0
+        },
+        {
+          "id": "massive-16038",
+          "tool": "read_email",
+          "request": "hey has john sent me any email lately",
+          "closest": "en-16039",
+          "source": "en-real",
+          "jaccard": 0.89,
+          "similarity": 0.88
+        },
+        {
+          "id": "massive-17023",
+          "tool": "send_email",
+          "request": "email mom and ask how the weather is there",
+          "closest": "en-17022",
+          "source": "en-real",
+          "jaccard": 0.9,
+          "similarity": 0.88
+        }
+      ]
+    }
+  },
+  "seenSplit": {
+    "against": "Swahili rows of train_fit (real, synthetic and no-tool)",
+    "toolCases": 327,
+    "templateSeen": 60,
+    "templateUnseen": 267,
+    "templateSeenInRealRowsOnly": 56,
+    "valuesSeen": 171,
+    "valuesUnseen": 117,
+    "noScoredValues": 39
+  },
+  "pass": true
+}

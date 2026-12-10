@@ -1,0 +1,33 @@
+{
+  "note": "Gold adjudication for the shared held-out (MASSIVE ids), decided from the English twin and the request alone, before any v2 model output was read. Applies to every language. acceptable_calls are other calls a careful assistant could make for the same request; args maps an argument of the alternative tool to the gold argument it must match (semantic match); nameOnly means the tool name is enough (web_search, whose query is the whole request). The gold call always stays acceptable. Rules that apply to all cases are in lib/score.mjs (optional email body or subject, time-zone words such as 'standard time', 'next' before a weekday).",
+  "cases": {
+    "7181": { "en": "wake me at six am thursday so i have time for the meeting", "acceptable_calls": [{ "name": "set_alarm", "args": { "time": "time", "date": "date" } }], "why": "a wake-up request: an alarm is the literal reading" },
+    "8079": { "en": "set a reminder in one hour for my bread to bake", "acceptable_calls": [{ "name": "set_alarm", "args": { "time": "time" } }], "why": "a timed reminder can be an alarm" },
+    "8345": { "en": "let me know when the meeting is gonna happen", "acceptable_calls": [{ "name": "list_events", "args": { "event": "title" } }], "why": "asks when the meeting is: a calendar lookup" },
+    "9124": { "en": "show me the events in my work calendar for next week", "acceptable_calls": [{ "name": "list_events", "args": { "date": "date" } }], "why": "MASSIVE labels it calendar_set, but the request lists events" },
+    "9116": { "en": "could you reschedule my meeting", "acceptable_calls": [{ "name": "list_events", "args": { "event": "event" } }], "why": "no reschedule tool: finding the meeting first is reasonable" },
+    "6542": { "en": "is soft cheese better than hard", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a question of fact, not a recipe" },
+    "10132": { "en": "how long should i cook a steak to be medium", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a cooking fact, a search answers it" },
+    "451": { "en": "get me the latest stock price for costco", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a stock price is a search, not news" },
+    "3822": { "en": "find me info on cars", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "information, not necessarily news" },
+    "4001": { "en": "what happened on the walking dead", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a TV plot question" },
+    "12818": { "en": "how much is a train ticket to chicago", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a price, not a route" },
+    "12252": { "en": "what time are the trains going to chennai leaving", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a timetable question" },
+    "12634": { "en": "when is the next train leaving for austin", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a timetable question" },
+    "12623": { "en": "do you have the train times for beaumont tx", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a timetable question" },
+    "12824": { "en": "list all train times to ny", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a timetable question" },
+    "12430": { "en": "tell me the train arrival time to new york", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a timetable question" },
+    "12908": { "en": "what time does the train arrive in sacremento", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a timetable question" },
+    "6892": { "en": "can you give me the movie schedule", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "cinema times, not the user's calendar" },
+    "8672": { "en": "where is the kiss concert", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a public event fact" },
+    "8679": { "en": "is today saint patricks day", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a calendar fact" },
+    "9107": { "en": "what time does the zach brown concert on june third begin", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a public event fact" },
+    "9426": { "en": "i want to hear a station that plays r. & b.", "acceptable_calls": [{ "name": "play_music", "args": { "genre": "station" } }], "why": "asks for a genre; the station value contains it" },
+    "9601": { "en": "play country radio", "acceptable_calls": [{ "name": "play_music", "args": { "genre": "station" } }], "why": "a genre station" },
+    "13888": { "en": "what is the temperature in indianapolis indiana", "acceptable_calls": [{ "name": "get_weather", "args": {} }], "why": "a weather question labelled qa_factoid" },
+    "4968": { "en": "who won the presidential election this year", "acceptable_calls": [{ "name": "get_news", "args": {} }], "why": "recent events" },
+    "14605": { "en": "did angelina jolie leave brad pitt", "acceptable_calls": [{ "name": "get_news", "args": {} }], "why": "celebrity news" },
+    "5370": { "en": "what's the latest trump controversy", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "a search answers it as well as news" },
+    "1904": { "en": "get me match highlights", "acceptable_calls": [{ "name": "web_search", "nameOnly": true }], "why": "highlights are a search as much as news" }
+  }
+}

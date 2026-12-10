@@ -1,0 +1,4916 @@
+{
+  "label": "dev-ep1",
+  "locale": "am-ET",
+  "split": "dev",
+  "prompt": "compact",
+  "think": 0,
+  "adapter": "adapters/botpsy-am-night-2026-12-10-0656-ep1.gguf",
+  "model": "~/.qvac/models/f3560e7c7d301dc6_botpsy-0.8b-q8_0.gguf",
+  "dataFile": "data/am-ET/dev.jsonl",
+  "partial": false,
+  "settings": {
+    "temperature": 0,
+    "seed": 7,
+    "predict": 384,
+    "reasoningBudget": 0,
+    "parallelToolCalls": true,
+    "ctxSize": 4096
+  },
+  "systemPrompt": "You are a helpful assistant in a phone app. Requests may be written in a language other than English: understand them in that language. The app resolves the user's location, contacts, dates and times on its own, so do not ask for optional details. Call the right tool with what the user said: copy argument values word for word from the request, and leave out optional arguments the user did not give. If no tool fits, answer briefly.\n\nTools (* marks a required argument):\nset_alarm(time*: string, date: string): set an alarm\nget_weather(place: string, date: string): weather forecast\ncreate_event(title*: string, date: string, time: string): add an event or reminder to the calendar\nlist_events(date: string, event: string): list calendar events\nplay_music(artist: string, song: string, genre: string): play music\nplay_radio(station*: string): play a radio station\nsend_email(to*: string): write an email to a person, relation or email address\nread_email(sender*: string): read emails from a person or relation\nget_time(place*: string): current time in a place or time zone\nget_route(destination*: string, mode: string): directions or traffic to a place; mode is the means of transport\nget_news(topic*: string): latest news on a topic\nweb_search(query*: string): search the web for a fact; query is the whole question\nfind_recipe(dish*: string): recipe or cooking advice for a food\n\nTo call a tool, reply only with the call. Example for \"weather in Paris\":\n<tool_call>\n<function=get_weather>\n<parameter=place>\nParis\n</parameter>\n</function>\n</tool_call>",
+  "toolsPassed": "none: the tools are in the prompt text, answer parsed by lib/toolparse.mjs",
+  "parser": {
+    "what": "parseToolCalls() of @qvac/inference (qwen35 dialect), loaded from the installed SDK",
+    "inferenceVersion": "0.26.0",
+    "sdkVersion": "0.26.0"
+  },
+  "startedAt": "2026-12-10T12:16:27.846Z",
+  "cases": [
+    {
+      "id": "massive-7424",
+      "massive_id": "7424",
+      "lang": "am",
+      "category": "create_event",
+      "request": "ከስብሰባው በፊት በፓርቲ ላይ ይሳተፉ party",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "party"
+          }
+        }
+      ],
+      "ms": 172,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ከስብሰባው"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nከስብሰባው\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 405,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "title: expected \"party\", got \"ከስብሰባው\""
+      ],
+      "notesStrict": [
+        "create_event: title: expected \"party\", got \"ከስብሰባው\"",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-8847",
+      "massive_id": "8847",
+      "lang": "am",
+      "category": "create_event",
+      "request": "የዝናብ ልብሴን መያዝ እንዳልረሳ እንድታስታውሰኝ እፈልጋለሁ",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "የዝናብ ልብሴን መያዝ"
+          }
+        }
+      ],
+      "ms": 191,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "የዝናብ ልብሴን"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nየዝናብ ልብሴን\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 422,
+      "generatedTokens": 39,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "create_event: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-6939",
+      "massive_id": "6939",
+      "lang": "am",
+      "category": "create_event",
+      "request": "አስር ሰዓት ኤ. ኤም. ሲለ ነገ ስብሰባ አስታወሰኝ",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ስብሰባ",
+            "date": "ነገ",
+            "time": "አስር ሰዓት ኤ. ኤም."
+          }
+        }
+      ],
+      "ms": 208,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ኤ. ኤም.",
+            "date": "ነገ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nኤ. ኤም.\n</parameter>\n<parameter=date>\nነገ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 414,
+      "generatedTokens": 44,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "title: expected \"ስብሰባ\", got \"ኤ. ኤም.\"",
+        "time: missing (expected \"አስር ሰዓት ኤ. ኤም.\")"
+      ],
+      "notesStrict": [
+        "create_event: title: expected \"ስብሰባ\", got \"ኤ. ኤም\"; time: missing (expected \"አስር ሰዓት ኤ. ኤም\")",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-8373",
+      "massive_id": "8373",
+      "lang": "am",
+      "category": "create_event",
+      "request": "በ ሁለት ሰዓት ውስጥ ለ ስብሰባ አዲስ ማስታወቂያ",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ስብሰባ",
+            "time": "ሁለት ሰዓት"
+          }
+        }
+      ],
+      "ms": 178,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ሁሉ ስብሰባ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nሁሉ ስብሰባ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 415,
+      "generatedTokens": 36,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "time: missing (expected \"ሁለት ሰዓት\")"
+      ],
+      "notesStrict": [
+        "create_event: title: expected \"ስብሰባ\", got \"ሁሉ ስብሰባ\"; time: missing (expected \"ሁለት ሰዓት\")",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-8272",
+      "massive_id": "8272",
+      "lang": "am",
+      "category": "create_event",
+      "request": "የሚቀጥለውን ስብሰባዬን የቀን መቁጠሪያዬ ላይ አስገባ",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ስብሰባዬን"
+          }
+        }
+      ],
+      "ms": 170,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "የሚቀጥለውን"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nየሚቀጥለውን\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 419,
+      "generatedTokens": 34,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "title: expected \"ስብሰባዬን\", got \"የሚቀጥለውን\""
+      ],
+      "notesStrict": [
+        "create_event: title: expected \"ስብሰባዬን\", got \"የሚቀጥለውን\"",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-8479",
+      "massive_id": "8479",
+      "lang": "am",
+      "category": "create_event",
+      "request": "አምስት ፒ. ኤም. ላለኝ ስብሰባ ማስታወሻ አስቀምጥ",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ስብሰባ",
+            "time": "አምስት ፒ. ኤም."
+          }
+        }
+      ],
+      "ms": 237,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ስብሰባ",
+            "date": "አምስት ፒ. ኤም."
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nስብሰባ\n</parameter>\n<parameter=date>\nአምስት ፒ. ኤም.\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 415,
+      "generatedTokens": 52,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "time: missing (expected \"አምስት ፒ. ኤም.\")",
+        "date: \"አምስት ፒ. ኤም.\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "create_event: time: missing (expected \"አምስት ፒ. ኤም\"); date: not said by the user, got \"አምስት ፒ. ኤም\"",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-7675",
+      "massive_id": "7675",
+      "lang": "am",
+      "category": "create_event",
+      "request": "ቀጣዩን ስብሰባ ዛሬ ከአራት ሰዓት በፊት አስታውሰኝ",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ስብሰባ",
+            "date": "ዛሬ",
+            "time": "ከአራት ሰዓት"
+          }
+        }
+      ],
+      "ms": 210,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ስብሰባ",
+            "date": "ዛሬ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nስብሰባ\n</parameter>\n<parameter=date>\nዛሬ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 417,
+      "generatedTokens": 44,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "time: missing (expected \"ከአራት ሰዓት\")"
+      ],
+      "notesStrict": [
+        "create_event: time: missing (expected \"ከአራት ሰዓት\")",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-7595",
+      "massive_id": "7595",
+      "lang": "am",
+      "category": "create_event",
+      "request": "ለ ኩኪሶች ሰአት ቆጣሪ አምስት ደቂቃ ሙላ",
+      "expected": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ኩኪሶች",
+            "time": "አምስት ደቂቃ"
+          }
+        }
+      ],
+      "ms": 165,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ለኩኪሶች"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nለኩኪሶች\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 405,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "create_event: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-10186",
+      "massive_id": "10186",
+      "lang": "am",
+      "category": "find_recipe",
+      "request": "የዶሮ ጡቶች ለምን ያህል ጊዜ ነዉ የምጠብሰዉ",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "የዶሮ ጡቶች"
+          }
+        }
+      ],
+      "ms": 153,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "የዶሮ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nየዶሮ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 411,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-10146",
+      "massive_id": "10146",
+      "lang": "am",
+      "category": "find_recipe",
+      "request": "እንዴተ የአይበ ኦሜሌ መስራት ይቻላል",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "የአይበ ኦሜሌ"
+          }
+        }
+      ],
+      "ms": 163,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ኦሜሌ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nኦሜሌ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 397,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-1268",
+      "massive_id": "1268",
+      "lang": "am",
+      "category": "find_recipe",
+      "request": "የበሬ ስጋ የምግብ አዘገጃጀትህ ያበደ ነው",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "የበሬ ስጋ"
+          }
+        }
+      ],
+      "ms": 150,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "የበሬ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nየበሬ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 409,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-10039",
+      "massive_id": "10039",
+      "lang": "am",
+      "category": "find_recipe",
+      "request": "ስለ ኩኪሶች የምግብ አዘገጃጀት መመሪያ አሳየኝ",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "ኩኪሶች"
+          }
+        }
+      ],
+      "ms": 164,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ኩኪሶች"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nኩኪሶች\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 409,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-10218",
+      "massive_id": "10218",
+      "lang": "am",
+      "category": "find_recipe",
+      "request": "የተቀቀለ እንቁላል የሚበስለው በምን ያህል ጊዜ ነው",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "የተቀቀለ እንቁላል"
+          }
+        }
+      ],
+      "ms": 167,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "የሚበስለው"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nየሚበስለው\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 407,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-9996",
+      "massive_id": "9996",
+      "lang": "am",
+      "category": "find_recipe",
+      "request": "በጫጉላ ግዜ የምዘጋጀው አማላይ ምግብ ምንድን ነው",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "አማላይ"
+          }
+        }
+      ],
+      "ms": 224,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "በጫጉላ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nበጫጉላ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 417,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-9982",
+      "massive_id": "9982",
+      "lang": "am",
+      "category": "find_recipe",
+      "request": "ኦሊ ሎብስተር ቢስክ እዴት ልስራ",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "ሎብስተር ቢስክ"
+          }
+        }
+      ],
+      "ms": 181,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ኦሊ ሎብስተር"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nኦሊ ሎብስተር\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 397,
+      "generatedTokens": 37,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-10195",
+      "massive_id": "10195",
+      "lang": "am",
+      "category": "find_recipe",
+      "request": "ለ የአሳ ስጋ የምግብ አዘገጃጀት መመሪያ",
+      "expected": [
+        {
+          "name": "find_recipe",
+          "arguments": {
+            "dish": "የአሳ ስጋ"
+          }
+        }
+      ],
+      "ms": 169,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ለ የአሳ ስጋ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nለ የአሳ ስጋ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 405,
+      "generatedTokens": 34,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "find_recipe: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-1901",
+      "massive_id": "1901",
+      "lang": "am",
+      "category": "get_news",
+      "request": "የ ምርጫ ውን ውጤት አሳውቀኝ",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "ምርጫ"
+          }
+        }
+      ],
+      "ms": 168,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "፝ ፎጣ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\n፝ ፎጣ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 395,
+      "generatedTokens": 34,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "get_news: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-1858",
+      "massive_id": "1858",
+      "lang": "am",
+      "category": "get_news",
+      "request": "አዳዲስ የ ቴክኖሎጂ ዜናዎችን አምጡልኝ",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "ቴክኖሎጂ"
+          }
+        }
+      ],
+      "ms": 155,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "አዳዲስ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\nአዳዲስ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 403,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "topic: expected \"ቴክኖሎጂ\", got \"አዳዲስ\""
+      ],
+      "notesStrict": [
+        "get_news: topic: expected \"ቴክኖሎጂ\", got \"አዳዲስ\"",
+        "unmatched predicted call(s): get_news"
+      ]
+    },
+    {
+      "id": "massive-387",
+      "massive_id": "387",
+      "lang": "am",
+      "category": "get_news",
+      "request": "ስለ ኢትዮጲያ የሀገር አንድነት ተጨማሪ ዜናዎች እንደወጡ በፍጥነት አሳውቀኝ",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "ስለ ኢትዮጲያ የሀገር አንድነት"
+          }
+        }
+      ],
+      "ms": 167,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "ኢትዮጲያ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\nኢትዮጲያ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 433,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [
+        "topic: expected \"ስለ ኢትዮጲያ የሀገር አንድነት\", got \"ኢትዮጲያ\""
+      ],
+      "notesStrict": [
+        "get_news: topic: expected \"ስለ ኢትዮጲያ የሀገር አንድነት\", got \"ኢትዮጲያ\"",
+        "unmatched predicted call(s): get_news"
+      ]
+    },
+    {
+      "id": "massive-708",
+      "massive_id": "708",
+      "lang": "am",
+      "category": "get_news",
+      "request": "አሁን ፎርሙላ ዋን ውድ ድር እየመራ ያለው ማን ነው",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "ፎርሙላ ዋን"
+          }
+        }
+      ],
+      "ms": 162,
+      "calls": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "ፎርሙላ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_route>\n<parameter=destination>\nፎርሙላ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 408,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_route"
+      ],
+      "notesStrict": [
+        "get_news: not called",
+        "unmatched predicted call(s): get_route"
+      ]
+    },
+    {
+      "id": "massive-3471",
+      "massive_id": "3471",
+      "lang": "am",
+      "category": "get_news",
+      "request": "የመንግስት መዘጋት ላይ ወቅታዊ ዜናዎችን ያግኙ",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "የመንግስት መዘጋት"
+          }
+        }
+      ],
+      "ms": 161,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "የመንግስት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\nየመንግስት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 411,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [
+        "topic: expected \"የመንግስት መዘጋት\", got \"የመንግስት\""
+      ],
+      "notesStrict": [
+        "get_news: topic: expected \"የመንግስት መዘጋት\", got \"የመንግስት\"",
+        "unmatched predicted call(s): get_news"
+      ]
+    },
+    {
+      "id": "massive-3972",
+      "massive_id": "3972",
+      "lang": "am",
+      "category": "get_news",
+      "request": "በ አውሮፓ ፖለቲካ ውስጥ ምን እየሆነ እንዳለ ንገረኝ",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "አውሮፓ ፖለቲካ"
+          }
+        }
+      ],
+      "ms": 155,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "አውሮፓ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nአውሮፓ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 415,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "get_news: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-5943",
+      "massive_id": "5943",
+      "lang": "am",
+      "category": "get_news",
+      "request": "አለም አቀፍ ንግድ እና የንግድ ገበያ",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "አለም አቀፍ ንግድ እና የንግድ ገበያ"
+          }
+        }
+      ],
+      "ms": 158,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "አቀፍ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nአቀፍ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 400,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "get_news: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-5342",
+      "massive_id": "5342",
+      "lang": "am",
+      "category": "get_news",
+      "request": "ስለ የሀዋሳ ከተማ ፖሊሶች አካባቢያዊ ዜና ልትነግረኝ ትችላለህ",
+      "expected": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "የሀዋሳ ከተማ ፖሊሶች"
+          }
+        }
+      ],
+      "ms": 176,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "የሀዋሳ ከተማ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\nየሀዋሳ ከተማ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 424,
+      "generatedTokens": 35,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": [
+        "get_news: topic: expected \"የሀዋሳ ከተማ ፖሊሶች\", got \"የሀዋሳ ከተማ\"",
+        "unmatched predicted call(s): get_news"
+      ]
+    },
+    {
+      "id": "massive-12768",
+      "massive_id": "12768",
+      "lang": "am",
+      "category": "get_route",
+      "request": "ወደ ድሬዳዋ የ ባቡር ትኬት ስንት ነው",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "ድሬዳዋ",
+            "mode": "ባቡር"
+          }
+        }
+      ],
+      "ms": 162,
+      "calls": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "ድሬዳዋ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_route>\n<parameter=destination>\nድሬዳዋ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 401,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "mode: missing (expected \"ባቡር\")"
+      ],
+      "notesStrict": [
+        "get_route: mode: missing (expected \"ባቡር\")",
+        "unmatched predicted call(s): get_route"
+      ]
+    },
+    {
+      "id": "massive-12368",
+      "massive_id": "12368",
+      "lang": "am",
+      "category": "get_route",
+      "request": "ወደ አሰላ እንደት መሄድ እችላለሁ",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "አሰላ"
+          }
+        }
+      ],
+      "ms": 186,
+      "calls": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "አሰላ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_route>\n<parameter=destination>\nአሰላ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 396,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-12318",
+      "massive_id": "12318",
+      "lang": "am",
+      "category": "get_route",
+      "request": "ከዚህ ወደ ቤት ያለውን የትራፊክ ሁኔታ ንገረኝ",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "ቤት"
+          }
+        }
+      ],
+      "ms": 145,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ቤት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nቤት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 413,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "get_route: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-12345",
+      "massive_id": "12345",
+      "lang": "am",
+      "category": "get_route",
+      "request": "በ ቢሾፍቱ ውስጥ የትራፊክ መጨናነቅ በጣም ከፍተኛ ነው",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "ቢሾፍቱ"
+          }
+        }
+      ],
+      "ms": 166,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ቢሾፍቱ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nቢሾፍቱ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 418,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "get_route: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-12441",
+      "massive_id": "12441",
+      "lang": "am",
+      "category": "get_route",
+      "request": "ከቤት ወደ ስራ ባለው መንገድ የትራፊክ መጨናነቁ እንዴት ነው",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "ከቤት"
+          }
+        }
+      ],
+      "ms": 147,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ከቤት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nከቤት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 419,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "get_route: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-12692",
+      "massive_id": "12692",
+      "lang": "am",
+      "category": "get_route",
+      "request": "መቀሌ ምን ያህል የትራፊክ ፍሰት አለባት",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "መቀሌ"
+          }
+        }
+      ],
+      "ms": 186,
+      "calls": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "መቀሌ ምን ያህል"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_route>\n<parameter=destination>\nመቀሌ ምን ያህል\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 404,
+      "generatedTokens": 38,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [
+        "destination: expected \"መቀሌ\", got \"መቀሌ ምን ያህል\""
+      ],
+      "notesStrict": [
+        "get_route: destination: expected \"መቀሌ\", got \"መቀሌ ምን ያህል\"",
+        "unmatched predicted call(s): get_route"
+      ]
+    },
+    {
+      "id": "massive-12284",
+      "massive_id": "12284",
+      "lang": "am",
+      "category": "get_route",
+      "request": "ቀጣዩ ባቡር መቼ ነው ርዋንዳ መንገድ",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "ርዋንዳ መንገድ",
+            "mode": "ባቡር"
+          }
+        }
+      ],
+      "ms": 152,
+      "calls": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "ባቡር"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_route>\n<parameter=destination>\nባቡር\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 403,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "destination: expected \"ርዋንዳ መንገድ\", got \"ባቡር\"",
+        "mode: missing (expected \"ባቡር\")"
+      ],
+      "notesStrict": [
+        "get_route: destination: expected \"ርዋንዳ መንገድ\", got \"ባቡር\"; mode: missing (expected \"ባቡር\")",
+        "unmatched predicted call(s): get_route"
+      ]
+    },
+    {
+      "id": "massive-12177",
+      "massive_id": "12177",
+      "lang": "am",
+      "category": "get_route",
+      "request": "በ መስቀል አደባባይ ላይ ተጨማሪ ትራፊክ አለ",
+      "expected": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "መስቀል አደባባይ"
+          }
+        }
+      ],
+      "ms": 152,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "በመስቀል"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nበመስቀል\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 406,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "get_route: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-5672",
+      "massive_id": "5672",
+      "lang": "am",
+      "category": "get_time",
+      "request": "አዲስ አበባ ኢትዮጲያ ስንት ሰዓት ነው",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "አዲስ አበባ ኢትዮጲያ"
+          }
+        }
+      ],
+      "ms": 162,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "አዲስ አበባ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nአዲስ አበባ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 401,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": [
+        "get_time: place: expected \"አዲስ አበባ ኢትዮጲያ\", got \"አዲስ አበባ\"",
+        "unmatched predicted call(s): get_time"
+      ]
+    },
+    {
+      "id": "massive-229",
+      "massive_id": "229",
+      "lang": "am",
+      "category": "get_time",
+      "request": "አዳማ ላይ ስንት ሰዓት ነው",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "አዳማ"
+          }
+        }
+      ],
+      "ms": 146,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "አዳማ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nአዳማ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 392,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-3651",
+      "massive_id": "3651",
+      "lang": "am",
+      "category": "get_time",
+      "request": "አዲስ አበባ ላይ አሁን ስንት ሰዓት ነው",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "አዲስ አበባ"
+          }
+        }
+      ],
+      "ms": 161,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "አዲስ አበባ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nአዲስ አበባ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 400,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-1312",
+      "massive_id": "1312",
+      "lang": "am",
+      "category": "get_time",
+      "request": "ሀዋሳ የአሁኑን ሰዓት ንገረኝ",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "ሀዋሳ"
+          }
+        }
+      ],
+      "ms": 154,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "ሀዋሳ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nሀዋሳ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 398,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-2112",
+      "massive_id": "2112",
+      "lang": "am",
+      "category": "get_time",
+      "request": "የአዲስ አበባ ሰዓት ንገረኝ",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "የአዲስ አበባ"
+          }
+        }
+      ],
+      "ms": 167,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "የአዲስ አበባ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nየአዲስ አበባ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 394,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-2428",
+      "massive_id": "2428",
+      "lang": "am",
+      "category": "get_time",
+      "request": "ኢትዮጵያን ሰዓት አሳውቀኝ",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "ኢትዮጵያን"
+          }
+        }
+      ],
+      "ms": 170,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "ኢትዮጵያን"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nኢትዮጵያን\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 394,
+      "generatedTokens": 34,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-5004",
+      "massive_id": "5004",
+      "lang": "am",
+      "category": "get_time",
+      "request": "ስንት ሰኃት ነው በ ምስራቃዊ ሰኃት",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "ምስራቃዊ"
+          }
+        }
+      ],
+      "ms": 173,
+      "calls": [
+        {
+          "name": "get_route",
+          "arguments": {
+            "destination": "በምስራቃዊ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_route>\n<parameter=destination>\nበምስራቃዊ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 399,
+      "generatedTokens": 34,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_route"
+      ],
+      "notesStrict": [
+        "get_time: not called",
+        "unmatched predicted call(s): get_route"
+      ]
+    },
+    {
+      "id": "massive-4582",
+      "massive_id": "4582",
+      "lang": "am",
+      "category": "get_time",
+      "request": "አዲስ አበባ ላይ ሰዓቱ ይለያል",
+      "expected": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "አዲስ አበባ"
+          }
+        }
+      ],
+      "ms": 163,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "አዲስ አበባ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nአዲስ አበባ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 394,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-1557",
+      "massive_id": "1557",
+      "lang": "am",
+      "category": "get_weather",
+      "request": "እባክህ የዚህን ሳምንት የአየር ሁኔታ ትንበያ አግኝልኝ",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "የዚህን ሳምንት"
+          }
+        }
+      ],
+      "ms": 177,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "የዚህን ሳምንት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nየዚህን ሳምንት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 414,
+      "generatedTokens": 36,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: missing (expected \"የዚህን ሳምንት\")",
+        "place: \"የዚህን ሳምንት\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "get_weather: date: missing (expected \"የዚህን ሳምንት\"); place: not said by the user, got \"የዚህን ሳምንት\"",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-1349",
+      "massive_id": "1349",
+      "lang": "am",
+      "category": "get_weather",
+      "request": "በዝህ ሳምንት የአየር ሁኔታ ምን ይመስላል",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "በዝህ ሳምንት"
+          }
+        }
+      ],
+      "ms": 173,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "በዝህ ሳምንት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nበዝህ ሳምንት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 403,
+      "generatedTokens": 35,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: missing (expected \"በዝህ ሳምንት\")",
+        "place: \"በዝህ ሳምንት\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "get_weather: date: missing (expected \"በዝህ ሳምንት\"); place: not said by the user, got \"በዝህ ሳምንት\"",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-3926",
+      "massive_id": "3926",
+      "lang": "am",
+      "category": "get_weather",
+      "request": "ዛሬ ኦሮሚያ ላይ ምን ያህል በረዶ ጣለ",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ኦሮሚያ",
+            "date": "ዛሬ"
+          }
+        }
+      ],
+      "ms": 143,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ዛሬ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nዛሬ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 403,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "get_weather: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-1333",
+      "massive_id": "1333",
+      "lang": "am",
+      "category": "get_weather",
+      "request": "ዛሬ ሞቀታማ ነዉ አይደለም",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "ዛሬ"
+          }
+        }
+      ],
+      "ms": 142,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ዛሬ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nዛሬ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 392,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "get_weather: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-5249",
+      "massive_id": "5249",
+      "lang": "am",
+      "category": "get_weather",
+      "request": "ኦሊ ዛሬ ጓንት መልበስ አለብኝ",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "ዛሬ"
+          }
+        }
+      ],
+      "ms": 142,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "ዛሬ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nዛሬ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 392,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-2158",
+      "massive_id": "2158",
+      "lang": "am",
+      "category": "get_weather",
+      "request": "የ ማክሰኞ ዕለት አየር ሁኔታ",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "ማክሰኞ"
+          }
+        }
+      ],
+      "ms": 172,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ማክሰኞ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nማክሰኞ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 394,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "date: missing (expected \"ማክሰኞ\")",
+        "place: \"ማክሰኞ\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "get_weather: date: missing (expected \"ማክሰኞ\"); place: not said by the user, got \"ማክሰኞ\"",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-3285",
+      "massive_id": "3285",
+      "lang": "am",
+      "category": "get_weather",
+      "request": "ነገ አዲስ አበባ ዝናብ ይዘንባል",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "አዲስ አበባ",
+            "date": "ነገ"
+          }
+        }
+      ],
+      "ms": 149,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ነገ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nነገ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 395,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "place: expected \"አዲስ አበባ\", got \"ነገ\"",
+        "date: missing (expected \"ነገ\")"
+      ],
+      "notesStrict": [
+        "get_weather: place: expected \"አዲስ አበባ\", got \"ነገ\"; date: missing (expected \"ነገ\")",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-3402",
+      "massive_id": "3402",
+      "lang": "am",
+      "category": "get_weather",
+      "request": "በሚቀጥለው ሳምንት ሳምንት አየሩ ምንድን ነው",
+      "expected": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "በሚቀጥለው ሳምንት"
+          }
+        }
+      ],
+      "ms": 190,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "በሚቀጥለው ሳምንት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nበሚቀጥለው ሳምንት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 406,
+      "generatedTokens": 39,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "get_weather: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-8046",
+      "massive_id": "8046",
+      "lang": "am",
+      "category": "list_events",
+      "request": "በሚቀጥለው ሳምንት እኔ ምን ያህል ስብሰባዎች አሉኝ",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "በሚቀጥለው ሳምንት"
+          }
+        }
+      ],
+      "ms": 188,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "በሚቀጥለው ሳምንት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nበሚቀጥለው ሳምንት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 415,
+      "generatedTokens": 39,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-8933",
+      "massive_id": "8933",
+      "lang": "am",
+      "category": "list_events",
+      "request": "መቼ ነው ድግሱ የታቀደው",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "event": "ድግሱ"
+          }
+        }
+      ],
+      "ms": 147,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "መቼ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nመቼ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 391,
+      "generatedTokens": 26,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "event: missing (expected \"ድግሱ\")",
+        "date: \"መቼ\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "list_events: event: missing (expected \"ድግሱ\"); date: not said by the user, got \"መቼ\"",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-6881",
+      "massive_id": "6881",
+      "lang": "am",
+      "category": "list_events",
+      "request": "የእኔ ቀን መቁጠሪያ ላይ ቀጣዩ ቀጠሮ መቼ ነው",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "event": "ቀጠሮ"
+          }
+        }
+      ],
+      "ms": 156,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ቀጠሮ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nቀጠሮ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 410,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "event: missing (expected \"ቀጠሮ\")",
+        "date: \"ቀጠሮ\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "list_events: event: missing (expected \"ቀጠሮ\"); date: not said by the user, got \"ቀጠሮ\"",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-7782",
+      "massive_id": "7782",
+      "lang": "am",
+      "category": "list_events",
+      "request": "የዛሬ መርሐግብር ምን ይመስላል",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "የዛሬ"
+          }
+        }
+      ],
+      "ms": 147,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "date": "የዛሬ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=date>\nየዛሬ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 396,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "list_events: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-7065",
+      "massive_id": "7065",
+      "lang": "am",
+      "category": "list_events",
+      "request": "ዛሬ የኔ የቀን መቁጠሪያ ላይ ያሉ ኩነቶች ምንድናቸው",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ዛሬ"
+          }
+        }
+      ],
+      "ms": 144,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ዛሬ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nዛሬ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 414,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-7571",
+      "massive_id": "7571",
+      "lang": "am",
+      "category": "list_events",
+      "request": "የክፍያ ዑደት መቼ ነው",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "event": "የክፍያ ዑደት"
+          }
+        }
+      ],
+      "ms": 164,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "የክፍያ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nየክፍያ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 388,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "list_events: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-7201",
+      "massive_id": "7201",
+      "lang": "am",
+      "category": "list_events",
+      "request": "በሚቀጥለው ሳምንት ምን ሊኖረኝ ይችላል",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "በሚቀጥለው ሳምንት"
+          }
+        }
+      ],
+      "ms": 196,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "በሚቀጥለው ሳምንት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nበሚቀጥለው ሳምንት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 405,
+      "generatedTokens": 39,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-8323",
+      "massive_id": "8323",
+      "lang": "am",
+      "category": "list_events",
+      "request": "የነገው ስብሰባ በእኔ ቀን መቁጠሪያ ላይ ጨምረሃል",
+      "expected": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "የነገው",
+            "event": "ስብሰባ"
+          }
+        }
+      ],
+      "ms": 156,
+      "calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "ስብሰባ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=create_event>\n<parameter=title>\nስብሰባ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 413,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: create_event"
+      ],
+      "notesStrict": [
+        "list_events: not called",
+        "unmatched predicted call(s): create_event"
+      ]
+    },
+    {
+      "id": "massive-1478",
+      "massive_id": "1478",
+      "lang": "am",
+      "category": "no_tool",
+      "request": "አዲስ ቀልዶች ፈልግ",
+      "expected": [],
+      "ms": 177,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "አዲስ ቀልዶች"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nአዲስ ቀልዶች\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 35,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "call_when_none",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "called play_music"
+      ],
+      "notesStrict": [
+        "expected no tool call, got play_music"
+      ]
+    },
+    {
+      "id": "massive-4908",
+      "massive_id": "4908",
+      "lang": "am",
+      "category": "no_tool",
+      "request": "አንዳንድ አሪፍ ቀልዶች ክፈት",
+      "expected": [],
+      "ms": 155,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "አንዳንድ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nአንዳንድ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 395,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "call_when_none",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "called list_events"
+      ],
+      "notesStrict": [
+        "expected no tool call, got list_events"
+      ]
+    },
+    {
+      "id": "massive-6607",
+      "massive_id": "6607",
+      "lang": "am",
+      "category": "no_tool",
+      "request": "ቀልዶች",
+      "expected": [],
+      "ms": 178,
+      "calls": [],
+      "content": "እንቆቅልሽ፦ በር የለውም። መልስ፦ እንቁላል።",
+      "rawAnswer": "እንቆቅልሽ፦ በር የለውም። መልስ፦ እንቁላል።",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 376,
+      "generatedTokens": 37,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-11333",
+      "massive_id": "11333",
+      "lang": "am",
+      "category": "play_music",
+      "request": "ሁሉንም የ ልጅ ማይክ ዘፈኖች ያቀናብሩ እና ያጫውቱ",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "ልጅ ማይክ"
+          }
+        }
+      ],
+      "ms": 160,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ሁሉንም"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nሁሉንም\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 416,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "artist: missing (expected \"ልጅ ማይክ\")",
+        "genre: \"ሁሉንም\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "play_music: artist: missing (expected \"ልጅ ማይክ\"); genre: not said by the user, got \"ሁሉንም\"",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-626",
+      "massive_id": "626",
+      "lang": "am",
+      "category": "play_music",
+      "request": "እባክህ የኔ ዜማ ልሰማ",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "song": "የኔ ዜማ"
+          }
+        }
+      ],
+      "ms": 158,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "የኔ ዜማ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nየኔ ዜማ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 389,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "song: missing (expected \"የኔ ዜማ\")",
+        "genre: \"የኔ ዜማ\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "play_music: song: missing (expected \"የኔ ዜማ\"); genre: not said by the user, got \"የኔ ዜማ\"",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-2392",
+      "massive_id": "2392",
+      "lang": "am",
+      "category": "play_music",
+      "request": "እንደ ቢራቢሮ መስማት እፈልጋለሁ",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "song": "እንደ ቢራቢሮ"
+          }
+        }
+      ],
+      "ms": 166,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ቢራቢሮ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nቢራቢሮ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 397,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "song: missing (expected \"እንደ ቢራቢሮ\")",
+        "genre: \"ቢራቢሮ\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "play_music: song: missing (expected \"እንደ ቢራቢሮ\"); genre: not said by the user, got \"ቢራቢሮ\"",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-4117",
+      "massive_id": "4117",
+      "lang": "am",
+      "category": "play_music",
+      "request": "የዳንስ ሙዚቃ ልታጫውተኝ ትችላለህ",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "የዳንስ ሙዚቃ"
+          }
+        }
+      ],
+      "ms": 177,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "የዳንስ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nየዳንስ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 402,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": [
+        "play_music: genre: expected \"የዳንስ ሙዚቃ\", got \"የዳንስ\"",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-11487",
+      "massive_id": "11487",
+      "lang": "am",
+      "category": "play_music",
+      "request": "ክላሲክ ዘፈኖች ይጫወቱ",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ክላሲክ"
+          }
+        }
+      ],
+      "ms": 166,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "ክላሲክ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nክላሲክ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 395,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "genre: missing (expected \"ክላሲክ\")",
+        "artist: \"ክላሲክ\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "play_music: genre: missing (expected \"ክላሲክ\"); artist: not said by the user, got \"ክላሲክ\"",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-2115",
+      "massive_id": "2115",
+      "lang": "am",
+      "category": "play_music",
+      "request": "ትዝታ ክፈት",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ትዝታ"
+          }
+        }
+      ],
+      "ms": 153,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ትዝታ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nትዝታ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 381,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-3194",
+      "massive_id": "3194",
+      "lang": "am",
+      "category": "play_music",
+      "request": "ሲሪ የኔ ትዝታ የዘፈን ዝርዝር አጫውት",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ትዝታ"
+          }
+        }
+      ],
+      "ms": 173,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "የኔ ትዝታ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nየኔ ትዝታ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 402,
+      "generatedTokens": 34,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": [
+        "play_music: genre: expected \"ትዝታ\", got \"የኔ ትዝታ\"",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-5690",
+      "massive_id": "5690",
+      "lang": "am",
+      "category": "play_music",
+      "request": "እዮብ መኮንን",
+      "expected": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "እዮብ መኮንን"
+          }
+        }
+      ],
+      "ms": 152,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "እዮብ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nእዮብ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 380,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "artist: missing (expected \"እዮብ መኮንን\")",
+        "genre: \"እዮብ\" is not a value the user gave"
+      ],
+      "notesStrict": [
+        "play_music: artist: missing (expected \"እዮብ መኮንን\"); genre: not said by the user, got \"እዮብ\"",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-9580",
+      "massive_id": "9580",
+      "lang": "am",
+      "category": "play_radio",
+      "request": "የዜና ሬድዮ ጣቢያ አጫውት",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "የዜና ሬድዮ ጣቢያ"
+          }
+        }
+      ],
+      "ms": 196,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "የዜና ሬድዮ ጣቢያ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nየዜና ሬድዮ ጣቢያ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 392,
+      "generatedTokens": 41,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-9375",
+      "massive_id": "9375",
+      "lang": "am",
+      "category": "play_radio",
+      "request": "ዘጠኝ መቶ ሰባ አንድ ይጫወቱ",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "ዘጠኝ መቶ ሰባ አንድ"
+          }
+        }
+      ],
+      "ms": 162,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ዘጠኝ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nዘጠኝ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 398,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-9299",
+      "massive_id": "9299",
+      "lang": "am",
+      "category": "play_radio",
+      "request": "ኤፍ ኤም ስምንት መቶ ዘጠና ራዲዮ መሰመር መጀመር ትችላለህ",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "ኤፍ ኤም ስምንት መቶ ዘጠና"
+          }
+        }
+      ],
+      "ms": 148,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ኤፍ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nኤፍ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 418,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-9642",
+      "massive_id": "9642",
+      "lang": "am",
+      "category": "play_radio",
+      "request": "ፋና ራድዮ አጫውት",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "ፋና ራድዮ"
+          }
+        }
+      ],
+      "ms": 177,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "ፋና ራድዮ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nፋና ራድዮ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 387,
+      "generatedTokens": 36,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-9425",
+      "massive_id": "9425",
+      "lang": "am",
+      "category": "play_radio",
+      "request": "ኦሊ ትዝታ የሚጫወት ጣብያ መስማት እፈልጋለሁ",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "ትዝታ የሚጫወት ጣብያ"
+          }
+        }
+      ],
+      "ms": 158,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ትዝታ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nትዝታ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 410,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-9518",
+      "massive_id": "9518",
+      "lang": "am",
+      "category": "play_radio",
+      "request": "አዲስ ኤፍ. ኤም. ዜና አጫውት",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "ኤፍ. ኤም."
+          }
+        }
+      ],
+      "ms": 187,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "አዲስ ኤፍ. ኤም."
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nአዲስ ኤፍ. ኤም.\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 393,
+      "generatedTokens": 39,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-9534",
+      "massive_id": "9534",
+      "lang": "am",
+      "category": "play_radio",
+      "request": "ዘጠና ሶስት ነጥብ አምስት ኤፍ. ኤም. ተጫወት",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "ዘጠና ሶስት ነጥብ አምስት ኤፍ. ኤም."
+          }
+        }
+      ],
+      "ms": 238,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "ኤፍ",
+            "song": "ሶስት ነጥብ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nኤፍ\n</parameter>\n<parameter=song>\nሶስት ነጥብ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 410,
+      "generatedTokens": 52,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-9615",
+      "massive_id": "9615",
+      "lang": "am",
+      "category": "play_radio",
+      "request": "ሃገረሰብ ጣብያ አጫዉት",
+      "expected": [
+        {
+          "name": "play_radio",
+          "arguments": {
+            "station": "ሃገረሰብ ጣብያ"
+          }
+        }
+      ],
+      "ms": 177,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "artist": "ሃገረሰብ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=artist>\nሃገረሰብ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 394,
+      "generatedTokens": 36,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "play_radio: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-16525",
+      "massive_id": "16525",
+      "lang": "am",
+      "category": "read_email",
+      "request": "ከጫላ የሆኑ ሁሉንም ኢሜይሎች ያረጋግጡ",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "ከጫላ"
+          }
+        }
+      ],
+      "ms": 155,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ከጫላ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nከጫላ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 410,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "read_email: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-15973",
+      "massive_id": "15973",
+      "lang": "am",
+      "category": "read_email",
+      "request": "ከ ኤልያስ ሁሴን ከበጀት ጋር ግንኙነት ያላቸው ኢሜይሎች እንደደረሱኝ ያረጋግጡ እና ይመልከቱ",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "ኤልያስ ሁሴን"
+          }
+        }
+      ],
+      "ms": 157,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ከሤልያስ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nከሤልያስ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 451,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "read_email: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-15863",
+      "massive_id": "15863",
+      "lang": "am",
+      "category": "read_email",
+      "request": "ከኢሜሎቼ የእናቴ ያልተነበቡ ኢሜሎችን አረጋግጥ",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "የእናቴ"
+          }
+        }
+      ],
+      "ms": 165,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ከኢሜሎቼ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nከኢሜሎቼ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 413,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "read_email: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-16493",
+      "massive_id": "16493",
+      "lang": "am",
+      "category": "read_email",
+      "request": "እናቴ መልዕክት ልካልኛለች",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "እናቴ"
+          }
+        }
+      ],
+      "ms": 150,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "እናቴ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nእናቴ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 391,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "read_email: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-16745",
+      "massive_id": "16745",
+      "lang": "am",
+      "category": "read_email",
+      "request": "ሚኪ ኢሜል ልኮልኛል",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "ሚኪ"
+          }
+        }
+      ],
+      "ms": 157,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ልኮልኛል"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nልኮልኛል\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 388,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "read_email: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-16641",
+      "massive_id": "16641",
+      "lang": "am",
+      "category": "read_email",
+      "request": "ከ አለቃ ማንኛውም አዲስ ኢሜይል",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "አለቃ"
+          }
+        }
+      ],
+      "ms": 147,
+      "calls": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "አለቃ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=read_email>\n<parameter=sender>\nአለቃ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 394,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-17046",
+      "massive_id": "17046",
+      "lang": "am",
+      "category": "read_email",
+      "request": "እባክህን የሚኪ አዳዲስ ኢሜይሎችን አሳውቀኝ",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "የሚኪ"
+          }
+        }
+      ],
+      "ms": 171,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "የሚኪ አዳዲስ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nየሚኪ አዳዲስ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 406,
+      "generatedTokens": 34,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "read_email: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-17048",
+      "massive_id": "17048",
+      "lang": "am",
+      "category": "read_email",
+      "request": "ከ ሳራ አዲስ ኢሜይሎች አሳውቀኝ",
+      "expected": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "ሳራ"
+          }
+        }
+      ],
+      "ms": 149,
+      "calls": [
+        {
+          "name": "read_email",
+          "arguments": {
+            "sender": "ሳራ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=read_email>\n<parameter=sender>\nሳራ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 397,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-16322",
+      "massive_id": "16322",
+      "lang": "am",
+      "category": "send_email",
+      "request": "ለ ሳራ ዮሃንስ ንገረው",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "ሳራ ዮሃንስ"
+          }
+        }
+      ],
+      "ms": 145,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ሳራ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nሳራ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 390,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "send_email: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-16611",
+      "massive_id": "16611",
+      "lang": "am",
+      "category": "send_email",
+      "request": "እወድሻለሁ በማለት ለሴት ልጄ መልዕክት ይላኩ",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "ለሴት ልጄ"
+          }
+        }
+      ],
+      "ms": 152,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "ለሴት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\nለሴት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 409,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [
+        "to: expected \"ለሴት ልጄ\", got \"ለሴት\""
+      ],
+      "notesStrict": [
+        "send_email: to: expected \"ለሴት ልጄ\", got \"ለሴት\"",
+        "unmatched predicted call(s): send_email"
+      ]
+    },
+    {
+      "id": "massive-16396",
+      "massive_id": "16396",
+      "lang": "am",
+      "category": "send_email",
+      "request": "የይለፍ መልዐክት ወደ አብድ ይላኩ",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "አብድ"
+          }
+        }
+      ],
+      "ms": 154,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "አብድ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\nአብድ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 398,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-15903",
+      "massive_id": "15903",
+      "lang": "am",
+      "category": "send_email",
+      "request": "ለ ጓደኛ ለጥያቄው ምላሽ ላክ",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "ጓደኛ"
+          }
+        }
+      ],
+      "ms": 209,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ሌጓደኛ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nሌጓደኛ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 399,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "send_email: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-16232",
+      "massive_id": "16232",
+      "lang": "am",
+      "category": "send_email",
+      "request": "እባክህ ሃሳቡ ድንቅ እንደሆነ በመግለጽ ለ ስለሺ ኢሜል ምላሽ ስጥ",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "ስለሺ"
+          }
+        }
+      ],
+      "ms": 154,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ነሊሜል"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nነሊሜል\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 432,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "send_email: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-16241",
+      "massive_id": "16241",
+      "lang": "am",
+      "category": "send_email",
+      "request": "ለአፈጻጸም ግምገማ ለመገናኘት ለ አለቃ ው ኢሜይል ይላኩ",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "አለቃ"
+          }
+        }
+      ],
+      "ms": 176,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ለአፈጻጸም"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nለአፈጻጸም\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 422,
+      "generatedTokens": 35,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "send_email: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-16173",
+      "massive_id": "16173",
+      "lang": "am",
+      "category": "send_email",
+      "request": "ለ ኪሩቤል ኢሜል ይላኩ gma እንደሚወዳት እና ጥሩ ቅዳሜና እሁድ እንደሚኖራት ተስፋ አደርጋለሁ",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "ኪሩቤል"
+          }
+        }
+      ],
+      "ms": 169,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ኪሩቤል"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nኪሩቤል\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 448,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "send_email: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-16027",
+      "massive_id": "16027",
+      "lang": "am",
+      "category": "send_email",
+      "request": "ሰላም ለሥራ ባልደረባህ ኢሜይል ጀምር",
+      "expected": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "ለሥራ ባልደረባህ"
+          }
+        }
+      ],
+      "ms": 164,
+      "calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "ሰላም"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=send_email>\n<parameter=to>\nሰላም\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 403,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_args",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": true,
+      "notes": [
+        "to: expected \"ለሥራ ባልደረባህ\", got \"ሰላም\""
+      ],
+      "notesStrict": [
+        "send_email: to: expected \"ለሥራ ባልደረባህ\", got \"ሰላም\"",
+        "unmatched predicted call(s): send_email"
+      ]
+    },
+    {
+      "id": "massive-4850",
+      "massive_id": "4850",
+      "lang": "am",
+      "category": "set_alarm",
+      "request": "ከአሁን አምስት ደቂቃዎች በኋላ ማንቂያ ደወል ሙላልኝ",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "ከአሁን አምስት ደቂቃዎች በኋላ"
+          }
+        }
+      ],
+      "ms": 152,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "አምስት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nአምስት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 414,
+      "generatedTokens": 27,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "set_alarm: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-885",
+      "massive_id": "885",
+      "lang": "am",
+      "category": "set_alarm",
+      "request": "ማንቂያ ስምንት ሰዓት ተዘጋጅቷል",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "ስምንት ሰዓት"
+          }
+        }
+      ],
+      "ms": 156,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ማንቂያ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nማንቂያ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 400,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "set_alarm: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-4318",
+      "massive_id": "4318",
+      "lang": "am",
+      "category": "set_alarm",
+      "request": "በአራት ሰዓት ቀስቅሰኝ",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "በአራት ሰዓት"
+          }
+        }
+      ],
+      "ms": 184,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "በአራት ሰዓት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nበአራት ሰዓት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 390,
+      "generatedTokens": 35,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_time"
+      ],
+      "notesStrict": [
+        "set_alarm: not called",
+        "unmatched predicted call(s): get_time"
+      ]
+    },
+    {
+      "id": "massive-9049",
+      "massive_id": "9049",
+      "lang": "am",
+      "category": "set_alarm",
+      "request": "ለ ማክሰኞ ምሽት አራት ሰዓት ማንቂያ አዘጋጅ",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "ምሽት አራት ሰዓት",
+            "date": "ማክሰኞ"
+          }
+        }
+      ],
+      "ms": 157,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ሰዓት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nሰዓት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 412,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "set_alarm: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-534",
+      "massive_id": "534",
+      "lang": "am",
+      "category": "set_alarm",
+      "request": "ለአስር ኤ.ኤም. የማንቂያ ጥሪ ያዘጋጁ",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "ለአስር ኤ.ኤም."
+          }
+        }
+      ],
+      "ms": 185,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ለአስር ኤ.ኤም."
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nለአስር ኤ.ኤም.\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 402,
+      "generatedTokens": 34,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "set_alarm: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-3956",
+      "massive_id": "3956",
+      "lang": "am",
+      "category": "set_alarm",
+      "request": "በ ሶስት ሰዓታት ውስጥ አስጠነቀቀኝ",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "ሶስት ሰዓታት"
+          }
+        }
+      ],
+      "ms": 192,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "ሶስት ሰዓታት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nሶስት ሰዓታት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 402,
+      "generatedTokens": 36,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_time"
+      ],
+      "notesStrict": [
+        "set_alarm: not called",
+        "unmatched predicted call(s): get_time"
+      ]
+    },
+    {
+      "id": "massive-4694",
+      "massive_id": "4694",
+      "lang": "am",
+      "category": "set_alarm",
+      "request": "እባክዎን ለ ከንጋቱ አሥር ሰዓት ማንቂያ ያዘጋጁ",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "ከንጋቱ አሥር ሰዓት"
+          }
+        }
+      ],
+      "ms": 175,
+      "calls": [
+        {
+          "name": "get_time",
+          "arguments": {
+            "place": "ከንጋቱ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_time>\n<parameter=place>\nከንጋቱ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 416,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_time"
+      ],
+      "notesStrict": [
+        "set_alarm: not called",
+        "unmatched predicted call(s): get_time"
+      ]
+    },
+    {
+      "id": "massive-4693",
+      "massive_id": "4693",
+      "lang": "am",
+      "category": "set_alarm",
+      "request": "ለ ከንጋቱ አስራ አንድ ሰዓት ማንቂያ ሙዪልኝ",
+      "expected": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "ከንጋቱ አስራ አንድ ሰዓት"
+          }
+        }
+      ],
+      "ms": 226,
+      "calls": [
+        {
+          "name": "set_alarm",
+          "arguments": {
+            "time": "ከንጋቱ አስራ አንድ ሰዓት"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=set_alarm>\n<parameter=time>\nከንጋቱ አስራ አንድ ሰዓት\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 408,
+      "generatedTokens": 45,
+      "stopReason": "eos",
+      "correct": true,
+      "outcome": "correct",
+      "viaAlternative": false,
+      "toolNameOk": true,
+      "saysNoLanguage": false,
+      "correctStrict": true,
+      "correctLenient": true,
+      "toolNamesCorrect": true,
+      "notes": [],
+      "notesStrict": []
+    },
+    {
+      "id": "massive-14617",
+      "massive_id": "14617",
+      "lang": "am",
+      "category": "web_search",
+      "request": "ቴዲ አፍሮ እና አምለሰት ሙጬ መቼ በትዳር ተሳሰሩ",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "ቴዲ አፍሮ እና አምለሰት ሙጬ መቼ በትዳር ተሳሰሩ"
+          }
+        }
+      ],
+      "ms": 176,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ቴዲ አፍሮ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nቴዲ አፍሮ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 410,
+      "generatedTokens": 33,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "web_search: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-12947",
+      "massive_id": "12947",
+      "lang": "am",
+      "category": "web_search",
+      "request": "የ ፖላንድ ፕሬዝዳንት ማን ነው",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "የ ፖላንድ ፕሬዝዳንት ማን ነው"
+          }
+        }
+      ],
+      "ms": 167,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ፖላንድ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nፖላንድ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 397,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "web_search: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-14397",
+      "massive_id": "14397",
+      "lang": "am",
+      "category": "web_search",
+      "request": "ጀስቲን ቢበር መቼ ነው የተወለደው",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "ጀስቲን ቢበር መቼ ነው የተወለደው"
+          }
+        }
+      ],
+      "ms": 164,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ጀስቲን"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nጀስቲን\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 394,
+      "generatedTokens": 30,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "web_search: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-14361",
+      "massive_id": "14361",
+      "lang": "am",
+      "category": "web_search",
+      "request": "ሀይሌ ገብረስላሴ በስንት አመቱ አገባ",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "ሀይሌ ገብረስላሴ በስንት አመቱ አገባ"
+          }
+        }
+      ],
+      "ms": 161,
+      "calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "place": "ሀይሌ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_weather>\n<parameter=place>\nሀይሌ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 401,
+      "generatedTokens": 29,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_weather"
+      ],
+      "notesStrict": [
+        "web_search: not called",
+        "unmatched predicted call(s): get_weather"
+      ]
+    },
+    {
+      "id": "massive-13202",
+      "massive_id": "13202",
+      "lang": "am",
+      "category": "web_search",
+      "request": "የ ባህርዳር የህዝብ ቁጥር ስንት ነው",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "የ ባህርዳር የህዝብ ቁጥር ስንት ነው"
+          }
+        }
+      ],
+      "ms": 169,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "ባህርዳር"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nባህርዳር\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 400,
+      "generatedTokens": 31,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "web_search: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    },
+    {
+      "id": "massive-14377",
+      "massive_id": "14377",
+      "lang": "am",
+      "category": "web_search",
+      "request": "ግሩም ኤርሚያስ ማነው",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "ግሩም ኤርሚያስ ማነው"
+          }
+        }
+      ],
+      "ms": 173,
+      "calls": [
+        {
+          "name": "play_music",
+          "arguments": {
+            "genre": "ኤርሚያስ"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=play_music>\n<parameter=genre>\nኤርሚያስ\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 388,
+      "generatedTokens": 32,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: play_music"
+      ],
+      "notesStrict": [
+        "web_search: not called",
+        "unmatched predicted call(s): play_music"
+      ]
+    },
+    {
+      "id": "massive-13051",
+      "massive_id": "13051",
+      "lang": "am",
+      "category": "web_search",
+      "request": "david lynch ከየትኛው ክልል ነው",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "david lynch ከየትኛው ክልል ነው"
+          }
+        }
+      ],
+      "ms": 156,
+      "calls": [
+        {
+          "name": "get_news",
+          "arguments": {
+            "topic": "david lynch"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=get_news>\n<parameter=topic>\ndavid lynch\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 388,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: get_news"
+      ],
+      "notesStrict": [
+        "web_search: not called",
+        "unmatched predicted call(s): get_news"
+      ]
+    },
+    {
+      "id": "massive-13224",
+      "massive_id": "13224",
+      "lang": "am",
+      "category": "web_search",
+      "request": "አስቴር አወቀ እድሜዋ ስንት ነው",
+      "expected": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "አስቴር አወቀ እድሜዋ ስንት ነው"
+          }
+        }
+      ],
+      "ms": 154,
+      "calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "date": "አስቴር"
+          }
+        }
+      ],
+      "content": "",
+      "rawAnswer": "<tool_call>\n<function=list_events>\n<parameter=date>\nአስቴር\n</parameter>\n</function>\n</tool_call>",
+      "thinking": "",
+      "toolErrors": [],
+      "promptTokens": 395,
+      "generatedTokens": 28,
+      "stopReason": "eos",
+      "correct": false,
+      "outcome": "wrong_tool",
+      "viaAlternative": false,
+      "toolNameOk": false,
+      "saysNoLanguage": false,
+      "correctStrict": false,
+      "correctLenient": false,
+      "toolNamesCorrect": false,
+      "notes": [
+        "wrong tool: list_events"
+      ],
+      "notesStrict": [
+        "web_search: not called",
+        "unmatched predicted call(s): list_events"
+      ]
+    }
+  ],
+  "loadMs": 1327,
+  "summary": {
+    "cases": 107,
+    "toolCases": 104,
+    "semantic": 20,
+    "semanticPct": 19.2,
+    "semanticCI95": [
+      12.8,
+      27.8
+    ],
+    "strict": 16,
+    "strictPct": 15.4,
+    "strictCI95": [
+      9.7,
+      23.5
+    ],
+    "lenient": 24,
+    "rightTool": 45,
+    "rightToolPct": 43.3,
+    "viaAlternative": 0,
+    "outcomes": {
+      "correct": 20,
+      "wrong_args": 25,
+      "wrong_tool": 59,
+      "clarify": 0,
+      "no_call": 0
+    },
+    "clarifyPct": 0,
+    "saysNoLanguage": 0,
+    "noToolCases": 3,
+    "noToolCorrect": 1,
+    "medianLatencyMs": 164,
+    "p90LatencyMs": 191,
+    "medianGeneratedTokens": 31,
+    "hitTokenCap": 0,
+    "toolErrors": 0,
+    "peakRssGB": 1.38,
+    "peakSwapAddedGB": 0,
+    "wallS": 20
+  },
+  "byCategory": {
+    "create_event": "0/8",
+    "find_recipe": "0/8",
+    "get_news": "1/8",
+    "get_route": "1/8",
+    "get_time": "7/8",
+    "get_weather": "1/8",
+    "list_events": "3/8",
+    "no_tool": "1/3",
+    "play_music": "3/8",
+    "play_radio": "0/8",
+    "read_email": "2/8",
+    "send_email": "1/8",
+    "set_alarm": "1/8",
+    "web_search": "0/8"
+  },
+  "finishedAt": "2026-12-10T12:16:47.406Z"
+}

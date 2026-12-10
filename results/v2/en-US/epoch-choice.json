@@ -1,0 +1,29 @@
+{
+  "rule": "highest semantic accuracy on dev tool cases, ties to the earlier epoch",
+  "dev": [
+    {
+      "epoch": 1,
+      "adapter": "adapters/botpsy-en-v2-2026-12-09-0707-ep1.gguf",
+      "semantic": 80,
+      "toolCases": 104,
+      "strict": 68,
+      "noTool": "0/3"
+    },
+    {
+      "epoch": 2,
+      "adapter": "adapters/botpsy-en-v2-2026-12-09-0707-ep2.gguf",
+      "semantic": 82,
+      "toolCases": 104,
+      "strict": 69,
+      "noTool": "0/3"
+    }
+  ],
+  "chosen": {
+    "epoch": 2,
+    "adapter": "adapters/botpsy-en-v2-2026-12-09-0707-ep2.gguf",
+    "semantic": 82,
+    "toolCases": 104,
+    "strict": 69,
+    "noTool": "0/3"
+  }
+}

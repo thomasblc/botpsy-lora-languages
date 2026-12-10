@@ -1,0 +1,251 @@
+{
+  "rows": 4331,
+  "fit": 4132,
+  "val": 199,
+  "bySource": {
+    "en-real": 827,
+    "am-real": 1980,
+    "am-synthetic": 1484,
+    "am-no-tool": 40
+  },
+  "filesMatchTrainJsonl": true,
+  "rowsFromWrongMassiveSplit": [],
+  "massiveIdOverlapWithHeldoutOrDev": [],
+  "heldoutAmharicRequestInTrainingRows": [],
+  "heldoutEnglishRequestInTrainingRows": [],
+  "devRequestInTrainingRows": [],
+  "nearDuplicates": {
+    "rule": "token Jaccard >= 0.8 or character similarity >= 0.9 to a training row of the same language",
+    "heldoutAmharic": {
+      "count": 11,
+      "byClosestSource": {
+        "am-synthetic": 2,
+        "am-real": 9
+      },
+      "byTool": {
+        "get_weather": 4,
+        "get_time": 5,
+        "set_alarm": 2
+      },
+      "cases": [
+        {
+          "id": "massive-279",
+          "tool": "get_weather",
+          "request": "አሰላ የዛሬው የአየር ሁኔታ ምን ይመስላል",
+          "closest": "synth-1321",
+          "source": "am-synthetic",
+          "jaccard": 0.83,
+          "similarity": 0.85
+        },
+        {
+          "id": "massive-1607",
+          "tool": "get_time",
+          "request": "ሀዋሳ ላይ አሁን ስንት ሰዓት ነው",
+          "closest": "massive-4193",
+          "source": "am-real",
+          "jaccard": 0.83,
+          "similarity": 0.86
+        },
+        {
+          "id": "massive-3091",
+          "tool": "get_time",
+          "request": "በፓሲፊክ አቆጣጠር ስንት ሰዓት ነው",
+          "closest": "massive-3468",
+          "source": "am-real",
+          "jaccard": 0.83,
+          "similarity": 0.85
+        },
+        {
+          "id": "massive-3305",
+          "tool": "get_weather",
+          "request": "በዚህ ሳምንት አዋሳ የአየር ሁኔታው እንዴት ነው",
+          "closest": "massive-2065",
+          "source": "am-real",
+          "jaccard": 0.86,
+          "similarity": 0.87
+        },
+        {
+          "id": "massive-4502",
+          "tool": "get_time",
+          "request": "ሰላም ሀዋሳ ስንት ሰዓት ነው",
+          "closest": "massive-881",
+          "source": "am-real",
+          "jaccard": 0.8,
+          "similarity": 0
+        },
+        {
+          "id": "massive-4882",
+          "tool": "get_time",
+          "request": "ከተማ ላይ ስንት ሰዓት ነው",
+          "closest": "massive-4815",
+          "source": "am-real",
+          "jaccard": 0.83,
+          "similarity": 0.85
+        },
+        {
+          "id": "massive-5623",
+          "tool": "set_alarm",
+          "request": "አስር ሰዓት ኤ.ኤም. ማንቂያ",
+          "closest": "massive-2277",
+          "source": "am-real",
+          "jaccard": 0.83,
+          "similarity": 0.89
+        },
+        {
+          "id": "massive-6116",
+          "tool": "get_weather",
+          "request": "የዚህ ሳምንት የአየር ሁኔታ መረጃ",
+          "closest": "synth-3805",
+          "source": "am-synthetic",
+          "jaccard": 0.8,
+          "similarity": 0.81
+        },
+        {
+          "id": "massive-6118",
+          "tool": "get_time",
+          "request": "ሰላም አዲስ አበባ ስንት ሰዓት ነው",
+          "closest": "massive-3289",
+          "source": "am-real",
+          "jaccard": 0.83,
+          "similarity": 0.82
+        },
+        {
+          "id": "massive-6289",
+          "tool": "get_weather",
+          "request": "ሃይ ዛሬ የአየሩ ሁኔታ እንዴት ነው",
+          "closest": "massive-787",
+          "source": "am-real",
+          "jaccard": 0.83,
+          "similarity": 0.86
+        },
+        {
+          "id": "massive-8741",
+          "tool": "set_alarm",
+          "request": "ለ ሁለት ፒ.ኤም ማንቂያ ያዘጋጁ",
+          "closest": "massive-8740",
+          "source": "am-real",
+          "jaccard": 0.57,
+          "similarity": 0.95
+        }
+      ]
+    },
+    "heldoutEnglish": {
+      "count": 11,
+      "byClosestSource": {
+        "en-real": 11
+      },
+      "cases": [
+        {
+          "id": "massive-3408",
+          "tool": "get_weather",
+          "request": "is the weather going to be nice this weekend",
+          "closest": "en-1009",
+          "source": "en-real",
+          "jaccard": 0.8,
+          "similarity": 0.77
+        },
+        {
+          "id": "massive-3694",
+          "tool": "set_alarm",
+          "request": "i need an alarm set for five hundred and thirty am tomorrow",
+          "closest": "en-3693",
+          "source": "en-real",
+          "jaccard": 0.92,
+          "similarity": 0.92
+        },
+        {
+          "id": "massive-4502",
+          "tool": "get_time",
+          "request": "hey what time is it in london now",
+          "closest": "en-4503",
+          "source": "en-real",
+          "jaccard": 0.89,
+          "similarity": 0.87
+        },
+        {
+          "id": "massive-4524",
+          "tool": "get_weather",
+          "request": "olly what is the weather forecast for today",
+          "closest": "en-4525",
+          "source": "en-real",
+          "jaccard": 0.88,
+          "similarity": 0.88
+        },
+        {
+          "id": "massive-6289",
+          "tool": "get_weather",
+          "request": "hey what is the weather like today",
+          "closest": "en-3252",
+          "source": "en-real",
+          "jaccard": 0.86,
+          "similarity": 0.88
+        },
+        {
+          "id": "massive-8058",
+          "tool": "list_events",
+          "request": "do i have a sales meeting today",
+          "closest": "en-7512",
+          "source": "en-real",
+          "jaccard": 0.86,
+          "similarity": 0.81
+        },
+        {
+          "id": "massive-8741",
+          "tool": "set_alarm",
+          "request": "set an alert for two p. m.",
+          "closest": "en-8740",
+          "source": "en-real",
+          "jaccard": 0.75,
+          "similarity": 0.92
+        },
+        {
+          "id": "massive-15957",
+          "tool": "send_email",
+          "request": "email alice to let her know we are on the way",
+          "closest": "en-15956",
+          "source": "en-real",
+          "jaccard": 0.92,
+          "similarity": 0.9
+        },
+        {
+          "id": "massive-16038",
+          "tool": "read_email",
+          "request": "hey has john sent me any email lately",
+          "closest": "en-16039",
+          "source": "en-real",
+          "jaccard": 0.89,
+          "similarity": 0.88
+        },
+        {
+          "id": "massive-16938",
+          "tool": "send_email",
+          "request": "reply to johns email",
+          "closest": "en-16689",
+          "source": "en-real",
+          "jaccard": 0.6,
+          "similarity": 0.9
+        },
+        {
+          "id": "massive-17023",
+          "tool": "send_email",
+          "request": "email mom and ask how the weather is there",
+          "closest": "en-17022",
+          "source": "en-real",
+          "jaccard": 0.9,
+          "similarity": 0.88
+        }
+      ]
+    }
+  },
+  "seenSplit": {
+    "against": "Amharic rows of train_fit (real, synthetic and no-tool)",
+    "toolCases": 327,
+    "templateSeen": 49,
+    "templateUnseen": 278,
+    "templateSeenInRealRowsOnly": 41,
+    "valuesSeen": 139,
+    "valuesUnseen": 149,
+    "noScoredValues": 39
+  },
+  "pass": true
+}

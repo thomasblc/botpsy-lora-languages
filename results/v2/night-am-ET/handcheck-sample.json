@@ -1,0 +1,415 @@
+{
+  "total": 1487,
+  "selected": [
+    {
+      "n": 1,
+      "massive_id": "3619",
+      "tool": "get_weather",
+      "en_annot_utt": "what's the weather like in [place_name : sydney]",
+      "en": "what's the weather like in sydney",
+      "request": "በሲድኒ የአየር ሁኔታ ምን ይመስላል",
+      "arguments": {
+        "place": "በሲድኒ"
+      },
+      "valueForms": [
+        "place:translated-affix"
+      ]
+    },
+    {
+      "n": 2,
+      "massive_id": "327",
+      "tool": "get_weather",
+      "en_annot_utt": "[date : sunday]",
+      "en": "sunday",
+      "request": "እሁድ",
+      "arguments": {
+        "date": "እሁድ"
+      },
+      "valueForms": [
+        "date:translated-exact"
+      ]
+    },
+    {
+      "n": 3,
+      "massive_id": "15016",
+      "tool": "get_route",
+      "en_annot_utt": "what is the quickest route by boat to [place_name : japan]",
+      "en": "what is the quickest route by boat to japan",
+      "request": "ወደ ጃፓን በጀልባ ለመድረስ በጣም ፈጣኑ መንገድ ምንድነው",
+      "arguments": {
+        "destination": "ጃፓን"
+      },
+      "valueForms": [
+        "destination:translated-exact"
+      ]
+    },
+    {
+      "n": 4,
+      "massive_id": "2990",
+      "tool": "get_news",
+      "en_annot_utt": "new news [news_topic : tech]",
+      "en": "new news tech",
+      "request": "አዲስ ዜና ቴክ",
+      "arguments": {
+        "topic": "ቴክ"
+      },
+      "valueForms": [
+        "topic:translated-exact"
+      ]
+    },
+    {
+      "n": 5,
+      "massive_id": "8893",
+      "tool": "create_event",
+      "en_annot_utt": "add new event to calendar and name as [event_name : anna]",
+      "en": "add new event to calendar and name as anna",
+      "request": "አዲስ ክስተት ወደ የቀን መቁጠሪያው በመጨመር ስሙን አና ብሎ ይግለጹ",
+      "arguments": {
+        "title": "አና"
+      },
+      "valueForms": [
+        "title:translated-exact"
+      ]
+    },
+    {
+      "n": 6,
+      "massive_id": "3897",
+      "tool": "get_weather",
+      "en_annot_utt": "what will the weather be like in [place_name : austin] on [date : march sixteenth]",
+      "en": "what will the weather be like in austin on march sixteenth",
+      "request": "በመጋቢት 16 ቀን በኦስቲን የአየር ሁኔታ ምን ይመስላል",
+      "arguments": {
+        "place": "በኦስቲን",
+        "date": "በመጋቢት 16"
+      },
+      "valueForms": [
+        "place:translated-affix",
+        "date:translated-affix"
+      ]
+    },
+    {
+      "n": 7,
+      "massive_id": "13668",
+      "tool": "web_search",
+      "en_annot_utt": "how hilly is it in sacramento",
+      "en": "how hilly is it in sacramento",
+      "request": "በሳክራሜንቶ ምን ያህል ኮረብታዎች አሉ",
+      "arguments": {
+        "query": "በሳክራሜንቶ ምን ያህል ኮረብታዎች አሉ"
+      },
+      "valueForms": []
+    },
+    {
+      "n": 8,
+      "massive_id": "8581",
+      "tool": "list_events",
+      "en_annot_utt": "tell me the locations of my [event_name : meetings] for [date : today]",
+      "en": "tell me the locations of my meetings for today",
+      "request": "የዛሬ ስብሰባዎቼ የት እንደሚካሄዱ ንገረኝ",
+      "arguments": {
+        "date": "የዛሬ",
+        "event": "ስብሰባዎቼ"
+      },
+      "valueForms": [
+        "date:translated-affix",
+        "event:translated-affix"
+      ]
+    },
+    {
+      "n": 9,
+      "massive_id": "17122",
+      "tool": "send_email",
+      "en_annot_utt": "please start an email for my [relation : sister]",
+      "en": "please start an email for my sister",
+      "request": "እባካችሁ ለእህቴ ኢሜይል ላኩልኝ",
+      "arguments": {
+        "to": "ለእህቴ"
+      },
+      "valueForms": [
+        "to:translated-affix"
+      ]
+    },
+    {
+      "n": 10,
+      "massive_id": "16626",
+      "tool": "send_email",
+      "en_annot_utt": "use email to let [person : chris] know i will be late",
+      "en": "use email to let chris know i will be late",
+      "request": "ክሪስ እንደምዘገይ ለማሳወቅ ኢሜይል ይጠቀሙ",
+      "arguments": {
+        "to": "ክሪስ"
+      },
+      "valueForms": [
+        "to:translated-exact"
+      ]
+    },
+    {
+      "n": 11,
+      "massive_id": "742",
+      "tool": "play_music",
+      "en_annot_utt": "play all the latest [music_genre : pop] songs",
+      "en": "play all the latest pop songs",
+      "request": "የቅርብ ጊዜዎቹን የፖፕ ዘፈኖች ይጫወቱ",
+      "arguments": {
+        "genre": "የፖፕ"
+      },
+      "valueForms": [
+        "genre:translated-affix"
+      ]
+    },
+    {
+      "n": 12,
+      "massive_id": "7529",
+      "tool": "create_event",
+      "en_annot_utt": "please add my [event_name : birthday]",
+      "en": "please add my birthday",
+      "request": "እባክዎን የልደት ቀኔን ያክሉ",
+      "arguments": {
+        "title": "የልደት ቀኔን"
+      },
+      "valueForms": [
+        "title:translated-affix"
+      ]
+    },
+    {
+      "n": 13,
+      "massive_id": "16204",
+      "tool": "send_email",
+      "en_annot_utt": "send this message to the [relation : family] group",
+      "en": "send this message to the family group",
+      "request": "ይህን መልዕክት ለቤተሰብ ቡድን ይላኩ",
+      "arguments": {
+        "to": "ለቤተሰብ"
+      },
+      "valueForms": [
+        "to:translated-affix"
+      ]
+    },
+    {
+      "n": 14,
+      "massive_id": "12860",
+      "tool": "get_route",
+      "en_annot_utt": "what time does the next [transport_type : train] leave to [place_name : paris]",
+      "en": "what time does the next train leave to paris",
+      "request": "ቀጣዩ ባቡር ወደ ፓሪስ የሚነሳው ስንት ሰዓት ነው",
+      "arguments": {
+        "destination": "ፓሪስ",
+        "mode": "ባቡር"
+      },
+      "valueForms": [
+        "destination:translated-exact",
+        "mode:translated-exact"
+      ]
+    },
+    {
+      "n": 15,
+      "massive_id": "13866",
+      "tool": "web_search",
+      "en_annot_utt": "what is the highest mountain in asia",
+      "en": "what is the highest mountain in asia",
+      "request": "በእስያ ውስጥ ከፍተኛው ተራራ የትኛው ነው",
+      "arguments": {
+        "query": "በእስያ ውስጥ ከፍተኛው ተራራ የትኛው ነው"
+      },
+      "valueForms": []
+    },
+    {
+      "n": 16,
+      "massive_id": "13009",
+      "tool": "web_search",
+      "en_annot_utt": "can you give me the details of [place_name : indian] embassy",
+      "en": "can you give me the details of indian embassy",
+      "request": "የህንድ ኤምባሲን ዝርዝር መረጃ ሊሰጡኝ ይችላሉ",
+      "arguments": {
+        "query": "የህንድ ኤምባሲን ዝርዝር መረጃ ሊሰጡኝ ይችላሉ"
+      },
+      "valueForms": []
+    },
+    {
+      "n": 17,
+      "massive_id": "5846",
+      "tool": "get_weather",
+      "en_annot_utt": "should i bring [weather_descriptor : extra water] with me [date : today]",
+      "en": "should i bring extra water with me today",
+      "request": "ዛሬ ተጨማሪ ውሃ ይዤ መምጣት አለብኝ",
+      "arguments": {
+        "date": "ዛሬ"
+      },
+      "valueForms": [
+        "date:translated-exact"
+      ]
+    },
+    {
+      "n": 18,
+      "massive_id": "16240",
+      "tool": "send_email",
+      "en_annot_utt": "send email to [relation : husband] to ask for restaurant ideas",
+      "en": "send email to husband to ask for restaurant ideas",
+      "request": "የሬስቶራንት ሀሳቦችን ለመጠየቅ ለባልዎ ኢሜል ይላኩ",
+      "arguments": {
+        "to": "ለባልዎ"
+      },
+      "valueForms": [
+        "to:translated-affix"
+      ]
+    },
+    {
+      "n": 19,
+      "massive_id": "654",
+      "tool": "play_music",
+      "en_annot_utt": "i want to listen to some [music_genre : gospel] music",
+      "en": "i want to listen to some gospel music",
+      "request": "የወንጌል ሙዚቃ ማዳመጥ እፈልጋለሁ",
+      "arguments": {
+        "genre": "የወንጌል"
+      },
+      "valueForms": [
+        "genre:translated-affix"
+      ]
+    },
+    {
+      "n": 20,
+      "massive_id": "3109",
+      "tool": "play_music",
+      "en_annot_utt": "find me a good [music_genre : pop] song",
+      "en": "find me a good pop song",
+      "request": "ጥሩ የፖፕ ዘፈን ያግኙልኝ",
+      "arguments": {
+        "genre": "የፖፕ"
+      },
+      "valueForms": [
+        "genre:translated-affix"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "massive_id": "4690",
+      "en": "can you play music by pink floyd",
+      "request": "ሙዚቃውን በፒንክ ፍሎይድ መጫወት ትችላለህ?",
+      "reason": "artist_name not found in the sentence",
+      "detail": {
+        "value": "pink floyd",
+        "translated": "ሮዝ ፍሎይድ",
+        "sentence": "ሙዚቃውን በፒንክ ፍሎይድ መጫወት ትችላለህ"
+      }
+    },
+    {
+      "massive_id": "2217",
+      "en": "i want to hear play that funky music",
+      "request": "ያንን አስቂኝ ሙዚቃ መስማት እፈልጋለሁ",
+      "reason": "song_name not found in the sentence",
+      "detail": {
+        "value": "play that funky music",
+        "translated": "ያንን አስቂኝ ሙዚቃ ይጫወቱ",
+        "sentence": "ያንን አስቂኝ ሙዚቃ መስማት እፈልጋለሁ"
+      }
+    },
+    {
+      "massive_id": "7082",
+      "en": "i need a reminder for my five p. m. meeting",
+      "request": "የአምስት ሰዓት ምሽት ስብሰባዬን ለማስታወስ ማሳሰቢያ እፈልጋለሁ",
+      "reason": "time not found in the sentence",
+      "detail": {
+        "value": "five p. m.",
+        "translated": "አምስት ሰዓት ማለዳ",
+        "sentence": "የአምስት ሰዓት ምሽት ስብሰባዬን ለማስታወስ ማሳሰቢያ እፈልጋለሁ"
+      }
+    },
+    {
+      "massive_id": "5963",
+      "en": "could you play this song love for me please",
+      "request": "እባክህ ይህን ዘፈን ለእኔ ልትጫወትልኝ ትችላለህ?",
+      "reason": "song_name not found in the sentence",
+      "detail": {
+        "value": "love",
+        "translated": "ፍቅር",
+        "sentence": "እባክህ ይህን ዘፈን ለእኔ ልትጫወትልኝ ትችላለህ"
+      }
+    },
+    {
+      "massive_id": "9413",
+      "en": "can you put on the next i heart music radio show",
+      "request": "የሚቀጥለውን የአልጋ ሙዚቃ ሬዲዮ ፕሮግራም ማስጀመር ትችላለህ?",
+      "reason": "radio_name not found in the sentence",
+      "detail": {
+        "value": "next i heart music radio show",
+        "translated": "ቀጥሎ የልብ ሙዚቃ ሬዲዮ ፕሮግራም",
+        "sentence": "የሚቀጥለውን የአልጋ ሙዚቃ ሬዲዮ ፕሮግራም ማስጀመር ትችላለህ"
+      }
+    },
+    {
+      "massive_id": "10057",
+      "en": "what do i need to make pot roast",
+      "request": "የሸንኮራ አገዳ ለማዘጋጀት ምን ያስፈልገኛል?",
+      "reason": "food_type not found in the sentence",
+      "detail": {
+        "value": "pot roast",
+        "translated": "የሸንኮራ አተር",
+        "sentence": "የሸንኮራ አገዳ ለማዘጋጀት ምን ያስፈልገኛል"
+      }
+    },
+    {
+      "massive_id": "8671",
+      "en": "when is the kiss concert",
+      "request": "የፊቶ ሲስ ኮንሰርት መቼ ነው?",
+      "reason": "event_name not found in the sentence",
+      "detail": {
+        "value": "kiss concert",
+        "translated": "ኪስ ኮንሰርት",
+        "sentence": "የፊቶ ሲስ ኮንሰርት መቼ ነው"
+      }
+    },
+    {
+      "massive_id": "5391",
+      "en": "turn on music by seal",
+      "request": "ሙዚቃን በሴል ይክፈቱ",
+      "reason": "artist_name not found in the sentence",
+      "detail": {
+        "value": "seal",
+        "translated": "ፊርማ",
+        "sentence": "ሙዚቃን በሴል ይክፈቱ"
+      }
+    },
+    {
+      "massive_id": "9388",
+      "en": "find the nearest rock station",
+      "request": "በአቅራቢያዎ ያለውን የድንጋይ ጣቢያ ያግኙ",
+      "reason": "radio_name not found in the sentence",
+      "detail": {
+        "value": "rock station",
+        "translated": "ሮክ ስታሽን",
+        "sentence": "በአቅራቢያዎ ያለውን የድንጋይ ጣቢያ ያግኙ"
+      }
+    },
+    {
+      "massive_id": "9223",
+      "en": "turn radio to ninety eight point seven",
+      "request": "ሬዲዮውን ወደ ዘጠና ስምንት ሰባት ያዙ",
+      "reason": "radio_name not found in the sentence",
+      "detail": {
+        "value": "ninety eight point seven",
+        "translated": "ዘጠና ስምንት ሰባት ሴንቲ ግሬድ",
+        "sentence": "ሬዲዮውን ወደ ዘጠና ስምንት ሰባት ያዙ"
+      }
+    }
+  ],
+  "replies": [
+    {
+      "en": "Riddle: my house has no door. Answer: an egg.",
+      "text": "እንቆቅልሽ፦ ቤቴ በር የለውም። መልስ፦ እንቁላል።"
+    },
+    {
+      "en": "Riddle: wherever I go, it follows me. Answer: my shadow.",
+      "text": "እንቆቅልሽ፦ የትም ብሄድ ይከተለኛል፡፡ መልስ፡- ጥላዬ፡፡"
+    },
+    {
+      "en": "Riddle: the more it dries, the wetter it gets. Answer: a towel.",
+      "text": "እንቆቅልሽ፦ ይበልጥ እየደረቀ ሲሄድ እርጥብ እየሆነ ይሄዳል። መልስ፦ ፎጣ።"
+    },
+    {
+      "en": "Riddle: it goes up every year and never comes down. Answer: your age.",
+      "text": "እንቆቅልሽ፦ በየዓመቱ ከፍ ያለ ይሆናል፤ ወደ ታችም አይወርድም። መልስ፦ ዕድሜህ።"
+    }
+  ]
+}
